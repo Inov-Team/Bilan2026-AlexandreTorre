@@ -983,6 +983,7 @@ button.gr:hover{background:var(--sunk)}
 .tv-dot{width:8px;height:8px;border-radius:50%;background:var(--c);margin-top:6px}
 @media(max-width:1100px){.tv-grid{grid-template-columns:repeat(2,1fr)}.tv-leg{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:700px){.tv-grid,.tv-leg{grid-template-columns:1fr}}
+.dg-r .f.ok{stroke:#3DDC97}.dg.dg-ok{background:rgba(61,220,151,.16);border-color:rgba(61,220,151,.6)}.dg.dg-ok > b{color:#7CF0BE}.dg-st{display:inline-block;padding:3px 10px;border-radius:999px;background:#3DDC97;color:#0B3B26;font-size:12px;font-weight:700}
 /* Mes attentes */
 .achart{width:100%;height:auto;display:block}
 .achart .gl{stroke:var(--line)}
@@ -1795,7 +1796,7 @@ function accSlideBody(p){
 }
 const RP_SEC=[["bilan","Bilan 2026",0],["strat","Stratégie 2027",4],["plan","Plan d'action 2027",6]];
 /* ---------- Présentations v2 ---------- */
-const dRing=(v,t,lab,sub)=>{const p=Math.min(v/t,1.25),r=52,c=2*Math.PI*r;return `<div class="dg"><svg viewBox="0 0 130 130" class="dg-r"><circle cx="65" cy="65" r="${r}" class="b"/><circle cx="65" cy="65" r="${r}" class="f${v>=t?"":" w"}" stroke-dasharray="${c*Math.min(p,1)} ${c}" transform="rotate(-90 65 65)"/></svg><b>${Math.round(v/t*100)} %</b><span class="dg-l">${lab}</span><em>${sub}</em></div>`};
+const dRing=(v,t,lab,sub)=>{const p=Math.min(v/t,1.25),r=52,c=2*Math.PI*r;return `<div class="dg${v>=t?" dg-ok":""}"><svg viewBox="0 0 130 130" class="dg-r"><circle cx="65" cy="65" r="${r}" class="b"/><circle cx="65" cy="65" r="${r}" class="f${v>=t?" ok":" w"}" stroke-dasharray="${c*Math.min(p,1)} ${c}" transform="rotate(-90 65 65)"/></svg><b>${Math.round(v/t*100)} %</b>${v>=t?`<span class="dg-st">${v>t?"Dépassé":"Atteint"}</span>`:""}<span class="dg-l">${lab}</span><em>${sub}</em></div>`};
 function dPeople(n0,n1){return `<div class="dpeople">${Array.from({length:Math.max(n0,n1)},(_,i)=>`<span class="${i<n0?"h":"w"}">${PIC.person}</span>`).join("")}</div>`}
 function dBars(t){
   const mx=Math.max(...t.rows.map(r=>Math.max(r.m0,r.m1)))||1;
