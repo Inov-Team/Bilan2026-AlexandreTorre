@@ -608,6 +608,397 @@ ul.mlist.warn li::before{background:var(--warn)}ul.mlist.good li::before{backgro
 @media (max-width:1000px){.sl-orbit,.stage-orbit{width:100%}}
 @media (max-width:700px){.orbit .rl{display:none}.sl-orbit{margin:-96px 0 -70px}}
 .ob b{white-space:nowrap;font-size:clamp(20px,1.9vw,26px)}
+
+/* Plan d'action 2027 */
+.todo{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--c-com);background:var(--c-com-soft);border:1px dashed var(--c-com);padding:3px 10px;border-radius:999px;white-space:nowrap}
+.patabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.patabs::-webkit-scrollbar{display:none}
+.patab{flex:none;display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:6px 12px 6px 6px;font-weight:700;font-size:13px;color:var(--muted)}
+.patab:hover{border-color:var(--line-2);color:var(--fg)}
+.patab[aria-selected="true"]{border-color:transparent;background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.patab em{font-style:normal;font-size:11.5px;font-weight:600;opacity:.8}
+.pa-head{padding:20px 22px;display:flex;flex-direction:column;gap:18px;position:relative;overflow:hidden}
+.pa-head::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--grad)}
+.pa-id{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pa-id h2{font-size:22px}
+.pa-fill{margin-left:auto;display:flex;flex-direction:column;gap:4px;min-width:160px;font-size:12px;font-weight:700;color:var(--muted)}
+.psteps{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:stretch}
+.pstep{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg);display:flex;flex-direction:column;gap:2px}
+.pstep span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.pstep b{font-family:var(--font-display);font-size:30px;line-height:1.1}
+.pstep em{font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
+.pstep.goal{background:var(--accent-soft);border-color:transparent}.pstep.goal b{color:var(--accent)}
+.pstep.gap{background:var(--grad);border-color:transparent;color:#fff}.pstep.gap span,.pstep.gap em{color:rgba(255,255,255,.85)}
+.parrow{align-self:center;font-size:22px;font-weight:700;color:var(--faint)}
+.pa-cons{align-items:center}.pa-cons .muted{font-size:12.5px;font-weight:600;margin-right:2px}
+.rm{display:flex;flex-direction:column}
+.rm-row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(220px,1.2fr) 96px;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.rm-row:last-child{border-bottom:0}
+.rm-hd{padding-top:0;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.rm-t{font-size:13.5px;font-weight:600;line-height:1.4}
+.rm-hd .rm-t{font-size:11px}
+.rm-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;align-items:center}
+.rm-bar b{text-align:center;font-weight:700}
+.rm-bar i{height:14px;background:var(--sunk);border-radius:3px}
+.rm-bar i.on{background:var(--grad);background-size:400% 100%}
+.rm-bar i.on.cont{background:repeating-linear-gradient(135deg,var(--accent) 0 6px,color-mix(in srgb,var(--accent) 60%,#fff) 6px 12px)}
+.rm-bar i.first{border-radius:7px 3px 3px 7px}.rm-bar i.last{border-radius:3px 7px 7px 3px}.rm-bar i.first.last{border-radius:7px}
+.rm-none{grid-column:1/-1}
+.rm-s{text-align:right}
+.pa-contacts{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px}
+@media (max-width:900px){.psteps{grid-template-columns:minmax(0,1fr)}.parrow{display:none}.pa-fill{margin-left:0;width:100%}}
+@media (max-width:640px){.rm-row{grid-template-columns:minmax(0,1fr) auto}.rm-bar{grid-column:1/-1;grid-row:2}.rm-hd .rm-t,.rm-hd .rm-s{display:none}.rm-hd{grid-template-columns:minmax(0,1fr)}.rm-hd .rm-bar{grid-row:auto}}
+
+/* Plan visuel */
+.mring .rb{fill:none;stroke:var(--sunk);stroke-width:4}.mring .rf{fill:none;stroke:url(#none);stroke:var(--accent);stroke-width:4;stroke-linecap:round}
+.tring{position:relative;display:inline-grid;place-items:center;width:26px;height:26px}
+.tring em{position:absolute;font-size:8.5px;font-weight:800;font-style:normal}
+.patab{padding:6px 8px 6px 6px}
+.pa-hero{position:relative;overflow:hidden;border-radius:18px;color:#fff;padding:22px 24px;display:flex;flex-direction:column;gap:18px;box-shadow:var(--shadow-pop);isolation:isolate}
+.pa-hero-bg{position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,#0644FD,#5B4BE6 35%,#9A47CC 70%,#C23BAF);background-size:220% 220%;animation:gradmove 14s ease-in-out infinite alternate}
+.pa-hero .pa-id h2{color:#fff;font-size:26px}
+.pa-hero .eyebrow{color:rgba(255,255,255,.85)}
+.pa-hero .alogo{border:0}
+.pa-fill{margin-left:auto;display:flex;align-items:center;gap:10px;min-width:0;color:#fff}
+.pa-fill b{display:block;font-family:var(--font-display);font-size:20px;line-height:1}
+.pa-fill span{font-size:12px;opacity:.85}
+.pa-hero .mring .rb{stroke:rgba(255,255,255,.25)}.pa-hero .mring .rf{stroke:#fff}
+.pa-kpis{display:grid;grid-template-columns:1.2fr 1.2fr 1fr;gap:12px}
+.pk{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0;backdrop-filter:blur(4px)}
+.pk-l{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;opacity:.85}
+.pk-v{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.pk-v b{font-family:var(--font-display);font-size:22px;line-height:1}
+.pk-v span{font-size:12px;opacity:.85}.pk-v i{font-style:normal;opacity:.7;margin:0 4px}
+.pdots{display:flex;flex-wrap:wrap;gap:6px}
+.pdot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center}
+.pdot svg{width:18px;height:18px}
+.pdot.have{background:#fff}.pdot.have svg{fill:#5B4BE6}
+.pdot.want{border:2px dashed rgba(255,255,255,.7)}.pdot.want svg{fill:rgba(255,255,255,.55)}
+.mtrack{position:relative;height:12px;border-radius:999px;background:rgba(255,255,255,.22)}
+.mtrack .m-have{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:#fff}
+.mtrack .m-goal{position:absolute;top:-6px;bottom:-6px;width:3px;border-radius:2px;background:#FFD166;box-shadow:0 0 0 3px rgba(255,209,102,.3)}
+.pk-gap{background:#fff;color:var(--fg);border-color:transparent;justify-content:center}
+.pk-gap .pk-l{color:var(--faint);opacity:1}
+.pk-gap .big{font-family:var(--font-display);font-size:38px;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pk-gap span:last-child{font-size:13px;font-weight:600;color:var(--muted)}
+.pa-cons{display:flex;flex-wrap:wrap;gap:8px}
+.pchip{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 12px 3px 3px;font-size:13px;font-weight:600}
+.pchip em{font-style:normal;opacity:.75;font-size:11.5px}
+.gt-leg{display:flex;gap:14px;font-size:12px;color:var(--muted);font-weight:600}
+.gt-leg span{display:inline-flex;align-items:center;gap:6px}
+.gt-leg i{width:22px;height:8px;border-radius:4px}
+.lg-b{background:var(--grad)}.lg-c{background:repeating-linear-gradient(135deg,var(--accent) 0 5px,color-mix(in srgb,var(--accent) 55%,#fff) 5px 10px)}
+.gt{display:flex;flex-direction:column}
+.gt-row{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1.4fr) 92px;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.gt-row:last-child{border-bottom:0}
+.gt-t{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;font-weight:600;line-height:1.4}
+.gt-n{font-family:var(--font-mono);font-size:11px;color:var(--faint);margin-top:2px}
+.gt-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));height:30px;position:relative;background:linear-gradient(90deg,transparent calc(25% - 1px),var(--line) calc(25% - 1px) 25%,transparent 25% calc(50% - 1px),var(--line) calc(50% - 1px) 50%,transparent 50% calc(75% - 1px),var(--line) calc(75% - 1px) 75%,transparent 75%);border-radius:8px;background-color:var(--bg)}
+.gt-hd .gt-track{background:none;height:auto}
+.gt-hd .gt-track b{text-align:center;font-size:13px;display:flex;flex-direction:column}
+.gt-hd .gt-track small{font-size:10.5px;color:var(--faint);font-weight:600}
+.gt-bar{grid-row:1;margin:5px 4px;border-radius:999px;background:var(--grad);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 14px -8px rgba(36,69,244,.8);transform-origin:left}
+.gt-bar em{font-style:normal;font-size:10.5px;font-weight:800;color:#fff;letter-spacing:.04em;white-space:nowrap}
+.gt-bar.cont{background:repeating-linear-gradient(135deg,var(--accent) 0 8px,color-mix(in srgb,var(--accent) 60%,#fff) 8px 16px)}
+@media (prefers-reduced-motion:no-preference){.gt-bar{animation:grow .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:var(--d)}}
+@keyframes grow{from{transform:scaleX(0);opacity:0}}
+.gt-none{grid-column:1/-1;align-self:center;padding-left:6px}
+.gt-s{text-align:right}
+.tiles{display:flex;flex-direction:column;gap:8px}
+.tile{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--accent-soft);font-size:13.5px;font-weight:600}
+.tile .ti{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--grad);color:#fff;flex:none}
+.tile.warn{background:var(--warn-soft)}.tile.warn .ti{background:var(--warn)}
+.pros{display:flex;flex-wrap:wrap;gap:8px}
+.pro{display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:12px;background:var(--c-com-soft);color:var(--c-com);font-weight:700;font-size:13px}
+.pro svg{width:16px;height:16px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.ccard{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:16px 10px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.ccard .av{width:46px;height:46px;font-size:15px;margin-bottom:4px}
+.ccard b{font-size:13px}.ccard span:last-child{font-size:11.5px;color:var(--muted);line-height:1.35}
+.ccard.ghost{border-style:dashed;border-color:var(--c-com);background:var(--c-com-soft)}
+.ccard.ghost .av{background:var(--surface);color:var(--c-com);border:2px dashed var(--c-com)}
+.cdir{font-size:11px;font-weight:800;letter-spacing:.06em;color:#fff;background:var(--grad);padding:3px 10px;border-radius:999px;margin-bottom:6px}
+.cprog{display:inline-flex;align-items:center;gap:8px;font-size:13px}
+@media (max-width:900px){.pa-kpis{grid-template-columns:minmax(0,1fr)}.pa-fill{margin-left:0}}
+@media (max-width:640px){.gt-row{grid-template-columns:minmax(0,1fr) auto}.gt-track{grid-column:1/-1;grid-row:2}.gt-hd .gt-t,.gt-hd .gt-s{display:none}.gt-hd{grid-template-columns:minmax(0,1fr)}.gt-hd .gt-track{grid-row:auto}}
+
+/* Vue globale */
+.pglob .gi{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--grad);color:#fff}
+.pglob .gi svg{width:15px;height:15px}
+.lg-g{background:var(--accent-soft);border:2px solid var(--accent)}
+.gtab{display:flex;flex-direction:column}
+.gr{display:grid;grid-template-columns:minmax(170px,1.1fr) minmax(0,1fr) minmax(0,1.2fr) 140px;gap:18px;align-items:center;padding:12px 8px;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;border-radius:10px;color:var(--fg)}
+button.gr:hover{background:var(--sunk)}
+.gh{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding-top:0}
+.gf{border-bottom:0;border-top:2px solid var(--line-2);font-variant-numeric:tabular-nums}
+.gb{display:flex;flex-direction:column;gap:5px}
+.gb b{font-size:12.5px;font-variant-numeric:tabular-nums}
+.gb-t{position:relative;height:12px;border-radius:999px;background:var(--sunk)}
+.gb-h{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:var(--grad)}
+.gb-g{position:absolute;top:-4px;bottom:-4px;width:3px;margin-left:-1px;border-radius:2px;background:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.gdelta{display:flex;flex-direction:column;align-items:flex-end}
+.gdelta b{font-family:var(--font-display);font-size:18px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gdelta em{font-style:normal;font-size:12px;color:var(--muted);font-weight:600;font-variant-numeric:tabular-nums}
+.qgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.qcolx{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:14px;background:var(--bg);border:1px solid var(--line);min-width:0}
+.qh{display:flex;align-items:baseline;gap:8px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.qh b{font-family:var(--font-display);font-size:22px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.qh span{font-size:12px;color:var(--muted);font-weight:600}
+.qh em{margin-left:auto;font-style:normal;font-size:11.5px;font-weight:800;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:1px 8px}
+.qi{display:flex;gap:8px;align-items:flex-start;padding:8px;border-radius:10px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;font-weight:600;line-height:1.35;flex-wrap:wrap}
+.qi > span:not(.xlogo){flex:1 1 120px}
+.qi em{font-style:normal;font-size:11px;color:var(--c-com);font-weight:700;width:100%;padding-left:34px}
+.qcont{margin-top:4px}.qcont h3{margin-bottom:8px}
+.qwrap{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:8px}
+.gprof{display:flex;flex-direction:column}
+.gp{display:grid;grid-template-columns:minmax(0,1fr) auto 70px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.gp:last-child{border-bottom:0}
+.gp-l{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.gp em{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);text-align:right}
+.pdots{max-width:100%}
+.hr2 .hv{display:flex;gap:4px}
+@media (max-width:1100px){.qgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.gr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.gh{display:none}}
+@media (max-width:560px){.gp{grid-template-columns:minmax(0,1fr) auto}.gp em{display:none}.qgrid{grid-template-columns:minmax(0,1fr)}.gr{grid-template-columns:minmax(0,1fr)}.gdelta{align-items:flex-start}}
+
+/* Faits marquants v2 */
+.fm-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.fm{display:flex;flex-direction:column;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow-card);position:relative;overflow:hidden}
+.fm::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--grad)}
+.fm-side{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.fm-side .lplate{margin:0;border:1px solid var(--line);box-shadow:none}
+.fm-n{font-family:var(--font-display);font-size:34px;font-weight:700;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fm-stat{margin-left:auto;text-align:right;display:flex;flex-direction:column}
+.fm-stat b{font-family:var(--font-display);font-size:26px;line-height:1;color:var(--accent)}
+.fm-stat span{font-size:12px;color:var(--muted);font-weight:600}
+.fm-body{display:flex;flex-direction:column;gap:8px}
+.fm-body .eyebrow{color:var(--faint)}
+.fm-body h2{font-size:19px;line-height:1.3}
+.fm-body p{color:var(--muted);font-size:13.5px;line-height:1.55}
+.fm-top{grid-column:1/-1;flex-direction:row;align-items:center;gap:28px;color:#fff;border:0;background:linear-gradient(120deg,#0644FD,#5B4BE6 35%,#9A47CC 70%,#C23BAF);box-shadow:var(--shadow-pop)}
+.fm-top::before{display:none}
+.fm-top .fm-side{flex-direction:column;align-items:flex-start;flex:none;width:240px}
+.fm-top .fm-side .lplate{border:0}
+.fm-top .fm-n{-webkit-text-fill-color:#fff;color:#fff;background:none;opacity:.6}
+.fm-top .fm-stat{margin:0;text-align:left}
+.fm-top .fm-stat b{color:#fff;font-size:40px}.fm-top .fm-stat span{color:rgba(255,255,255,.85)}
+.fm-top .fm-body .eyebrow{color:rgba(255,255,255,.8)}
+.fm-top .fm-body h2{font-size:26px;color:#fff}.fm-top .fm-body p{color:rgba(255,255,255,.9);font-size:15px;max-width:70ch}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.fl{display:flex;flex-direction:column;gap:6px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.fl b{font-size:14px}.fl > span{font-size:12.5px;color:var(--muted)}
+.fl-chain{display:flex;align-items:center;gap:0;margin-bottom:6px}
+.fl-node{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font-size:10px;font-weight:800;flex:none}
+.fl-ln{flex:1;height:2px;min-width:10px;background:repeating-linear-gradient(90deg,var(--accent) 0 6px,transparent 6px 10px)}
+.fl .plogo.pl{height:32px;padding:4px 8px}.fl .plogo.pl img{max-height:20px;max-width:70px}
+.jan{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.jn{display:flex;align-items:center;gap:10px;padding:12px;border-radius:14px;background:var(--ok-soft)}
+.jn.out{background:var(--warn-soft)}
+.jn b{display:block;font-size:13px}.jn span:not(.jb):not(.xlogo){font-size:12px;color:var(--muted)}
+.jb{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--ok);flex:none}
+.jn.out .jb{background:var(--warn)}
+@media (max-width:1100px){.fm-list,.flow,.jan{grid-template-columns:repeat(2,minmax(0,1fr))}.fm-top{flex-direction:column;align-items:flex-start}.fm-top .fm-side{width:auto;flex-direction:row;align-items:center}}
+@media (max-width:640px){.fm-list,.flow,.jan{grid-template-columns:minmax(0,1fr)}}
+/* Présentations */
+.pa-ph{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.playbtn.grad{background:var(--grad);color:#fff;margin:0}
+.playbtn.grad svg{background:#fff;fill:#5B4BE6}
+.dk-gaps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.dk-gaps > div{display:flex;flex-direction:column;gap:4px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.dk-gaps b{font-size:14px}.dk-gaps span{font-size:12.5px;color:var(--muted)}
+.dk-gaps em{font-style:normal;font-weight:800;font-size:13px;color:var(--accent)}
+.dk-acc{display:flex;flex-direction:column;gap:14px}
+.dk-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.dk-nums > div{padding:12px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line);display:flex;flex-direction:column}
+.dk-nums span{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.dk-nums b{font-family:var(--font-display);font-size:26px;line-height:1.15}
+.dk-nums em{font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
+.dk-nums .g{background:var(--grad);border:0;color:#fff}.dk-nums .g span,.dk-nums .g em{color:rgba(255,255,255,.85)}
+.dk-acts{display:flex;flex-direction:column;gap:6px}
+.dk-act{display:flex;gap:10px;align-items:center;font-size:14px;font-weight:600}
+.dk-act .pill{min-width:72px;justify-content:center}
+.dk-risk{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:var(--warn-soft);color:var(--fg);font-size:13px}
+.dk-risk svg{width:20px;height:20px;stroke:var(--warn);fill:none;stroke-width:1.8;flex:none}
+.dk-q{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dk-q > div{display:flex;gap:10px;align-items:center;font-size:13.5px;font-weight:600;padding:8px 10px;border-radius:10px;background:var(--bg)}
+.endgrid .eg{font-style:normal;font-size:12.5px;opacity:.85;line-height:1.35}
+.lplate.sm{height:44px;padding:6px 10px;margin:0;align-self:flex-start}.lplate.sm img{max-height:30px;max-width:110px}.lplate.sm.sq{width:44px;padding:4px}
+.rp-big{display:flex;flex-direction:column}
+.rp-big b{font-family:var(--font-display);font-size:34px;line-height:1.05;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rp-big span{font-size:13px;color:var(--muted);font-weight:600}
+.rp-c .cb > .lnk{align-self:flex-start}
+@media (max-width:900px){.dk-gaps{grid-template-columns:repeat(2,minmax(0,1fr))}.dk-q,.dk-nums{grid-template-columns:minmax(0,1fr)}}
+.dslide .sl-body{font-size:15px}
+.dslide .dk-act{font-size:16px}.dslide .dk-nums b{font-size:32px}.dslide .dk-gaps b{font-size:16px}.dslide .dk-gaps span,.dslide .dk-gaps em{font-size:14px}
+.dslide .dk-q > div{font-size:15px}.dslide .dk-risk{font-size:14.5px}
+.dslide .qi{padding:6px 8px;font-size:12.5px}.dslide .qcolx{gap:6px}
+
+/* Présentations v2 */
+.dslide{padding:6vh 6vw 110px}
+.dslide .sl{width:min(1320px,100%)}
+.dslide .sl h1{font-size:clamp(34px,4.6vw,66px);letter-spacing:-.02em}
+.dslide .sl .eyebrow{font-size:13px;letter-spacing:.14em}
+.drings{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:22px}
+.dg{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:22px 16px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.dg-r{width:min(170px,100%);height:auto}
+.dg-r .b{fill:none;stroke:rgba(255,255,255,.2);stroke-width:12}.dg-r .f{fill:none;stroke:#fff;stroke-width:12;stroke-linecap:round}.dg-r .f.w{stroke:#FFD166}
+.dg > b{position:absolute;top:calc(22px + min(170px,100%)/2 - 22px);font-family:var(--font-display);font-size:34px;line-height:1}
+.dg-l{font-weight:700;font-size:15px;line-height:1.3}
+.dg em{font-style:normal;font-size:13.5px;opacity:.85}
+.dql{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.dql > div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25)}
+.dql > div > span{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#1E8C5A;font-weight:800}
+.dql > div > span svg{width:20px;height:20px;stroke-width:2.6}
+.dql .dq-wip > span{background:#FFD166;color:#11163A}
+.dql b{font-size:16px;line-height:1.35}
+.dql em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.dfm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+.dfm > div{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.dfm .lplate{margin-bottom:10px}
+.dfm-s{font-family:var(--font-display);font-size:clamp(34px,3.6vw,52px);line-height:1}
+.dfm-u{font-size:14px;opacity:.85;font-weight:600}
+.dfm-t{margin-top:10px;padding-top:12px;border-top:1px solid rgba(255,255,255,.25);font-size:16px;font-weight:700;line-height:1.3}
+.dax{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+.dax > div{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:22px;background:#fff;color:var(--fg);overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.dax-n{position:absolute;right:14px;top:4px;font-family:var(--font-display);font-size:72px;font-weight:700;line-height:1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.25}
+.dax b{font-size:18px;line-height:1.3}
+.dax > div > span:not(.axi):not(.dax-n):not(.dax-l){font-size:13.5px;color:var(--muted);line-height:1.45}
+.dax-l{display:flex;gap:4px;flex-wrap:wrap;margin-top:auto}
+.dmv{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+.dmv > div{display:flex;flex-direction:column;gap:8px;padding:22px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.dmv-s{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-size:26px;font-weight:800;background:#fff;color:#1E8C5A}
+.dmv .out .dmv-s,.dmv > .out .dmv-s{color:#B26700}
+.dmv b{font-size:20px}.dmv > div > span:last-child{opacity:.85}
+.dbars{display:flex;flex-direction:column;gap:10px;margin-top:22px;padding:22px;border-radius:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25)}
+.dbr{display:grid;grid-template-columns:220px minmax(0,1fr) 200px;gap:16px;align-items:center}
+.dbl{display:flex;align-items:center;gap:10px}.dbl b{font-size:15px}
+.dbt{position:relative;height:22px}
+.dbt i{position:absolute;left:0;top:0;bottom:0;border-radius:999px;transform-origin:left}
+.dbt .g{background:rgba(255,255,255,.22);border:2px dashed rgba(255,255,255,.7)}
+.dbt .h{background:#fff;top:4px;bottom:4px;margin-left:4px}
+.dbv{display:flex;flex-direction:column;text-align:right}.dbv b{font-size:15px}.dbv em{font-style:normal;font-size:13px;opacity:.8}
+.dlg{display:flex;gap:18px;margin-top:12px;font-size:13px;opacity:.9}.dlg span{display:inline-flex;align-items:center;gap:8px}
+.dlg i{width:26px;height:10px;border-radius:5px}.dlg .h{background:#fff}.dlg .g{border:2px dashed #fff}
+.dq{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:16px;margin-top:20px}
+.dqc{display:flex;flex-direction:column;gap:10px;padding:18px;border-radius:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);min-width:0}
+.dqh{display:flex;align-items:baseline;gap:10px}
+.dqh b{font-family:var(--font-display);font-size:40px;line-height:1}
+.dqh span{opacity:.85;font-weight:600}
+.dqh em{margin-left:auto;font-style:normal;font-size:12px;font-weight:800;background:#fff;color:#2445F4;border-radius:999px;padding:3px 10px}
+.dqi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:8px}
+.dq[style*="--n:3"] .dqi{grid-template-columns:minmax(0,1fr)}
+.dqa{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;background:#fff;color:var(--fg);font-size:14px;font-weight:600;line-height:1.35}
+.dqa em{margin-left:auto;font-style:normal;font-size:11.5px;font-weight:800;color:var(--c-com);white-space:nowrap}
+.dqi p{opacity:.85;font-size:14px}
+.dah{display:flex;align-items:center;gap:20px}
+.dah .lplate{margin:0;height:78px}.dah .lplate img{max-height:54px;max-width:190px}.dah .lplate.sq{width:78px}
+.dah h1{margin:4px 0 0!important}
+.dag{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:18px;margin-top:22px}
+.dap{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.dk{font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.dpeople{display:flex;flex-wrap:wrap;gap:6px}
+.dpeople span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center}
+.dpeople svg{width:22px;height:22px}
+.dpeople .h{background:#fff}.dpeople .h svg{fill:#5B4BE6}
+.dpeople .w{border:2px dashed rgba(255,255,255,.75)}.dpeople .w svg{fill:rgba(255,255,255,.6)}
+.dav{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.dav b{font-family:var(--font-display);font-size:34px;line-height:1}.dav i{font-style:normal;opacity:.7}.dav span{opacity:.85;font-size:13px}
+.dmt{position:relative;height:14px;border-radius:999px;background:rgba(255,255,255,.22)}
+.dmt .h{position:absolute;left:0;top:0;bottom:0;border-radius:999px;background:#fff}
+.dmt .g{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;border-radius:2px;background:#FFD166}
+.drk{display:flex;gap:10px;align-items:flex-start;margin-top:auto;padding:12px;border-radius:14px;background:rgba(255,209,102,.18);font-size:13.5px;line-height:1.4}
+.drk svg{width:20px;height:20px;stroke:#FFD166;fill:none;stroke-width:1.8;flex:none}
+.dgt{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:22px;background:#fff;color:var(--fg);box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+.dgh,.dgr{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:center}
+.dgh{grid-template-columns:minmax(0,1.2fr) repeat(4,minmax(0,.25fr));font-size:12px;color:var(--faint);text-align:center}
+.dgt-t{font-size:14.5px;font-weight:600;line-height:1.35}
+.dgt-b{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));height:22px;background:linear-gradient(90deg,transparent calc(25% - 1px),var(--line) calc(25% - 1px) 25%,transparent 25% calc(50% - 1px),var(--line) calc(50% - 1px) 50%,transparent 50% calc(75% - 1px),var(--line) calc(75% - 1px) 75%,transparent 75%);background-color:var(--bg);border-radius:8px}
+.dgt-b i{grid-row:1;margin:4px 3px;border-radius:999px;background:var(--grad);transform-origin:left}
+.dgt-b i.c{background:repeating-linear-gradient(135deg,var(--accent) 0 7px,color-mix(in srgb,var(--accent) 60%,#fff) 7px 14px)}
+.dgt-b em{grid-column:1/-1;align-self:center;font-style:normal;font-size:12px;font-weight:700;color:var(--c-com);padding-left:8px}
+@media (prefers-reduced-motion:no-preference){
+ .dslide .drings > *,.dslide .dql > *,.dslide .dfm > *,.dslide .dax > *,.dslide .dmv > *,.dslide .dbr,.dslide .dqa,.dslide .dgr{opacity:0;transform:translateY(14px);transition:opacity .45s,transform .45s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*70ms + 250ms)}
+ .dslide.act .drings > *,.dslide.act .dql > *,.dslide.act .dfm > *,.dslide.act .dax > *,.dslide.act .dmv > *,.dslide.act .dbr,.dslide.act .dqa,.dslide.act .dgr{opacity:1;transform:none}
+ .dslide .dbt i,.dslide .dgt-b i{transform:scaleX(0);transition:transform .8s cubic-bezier(.2,.7,.2,1) .5s}
+ .dslide.act .dbt i,.dslide.act .dgt-b i{transform:none}
+ .dslide .dg-r .f{transition:stroke-dasharray 1s}
+}
+.dslide .drings > *:nth-child(1){--i:0}.dslide .drings > *:nth-child(2){--i:1}.dslide .drings > *:nth-child(3){--i:2}.dslide .drings > *:nth-child(4){--i:3}
+.dslide .dax > *:nth-child(2),.dslide .dmv > *:nth-child(2),.dslide .dfm > *:nth-child(2){--i:1}.dslide .dax > *:nth-child(3),.dslide .dmv > *:nth-child(3),.dslide .dfm > *:nth-child(3){--i:2}.dslide .dax > *:nth-child(4),.dslide .dmv > *:nth-child(4),.dslide .dfm > *:nth-child(4){--i:3}
+@media (max-width:1000px){.drings,.dfm,.dax,.dmv{grid-template-columns:repeat(2,minmax(0,1fr))}.dag,.dql{grid-template-columns:minmax(0,1fr)}.dbr{grid-template-columns:minmax(0,1fr) 140px}.dbt{grid-column:1/-1;grid-row:2}.dq{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.drings,.dfm,.dax,.dmv{grid-template-columns:minmax(0,1fr)}.dah{flex-direction:column;align-items:flex-start}}
+
+/* Par axe */
+.axl{display:flex;flex-direction:column;gap:18px}
+.axc{display:grid;grid-template-columns:minmax(260px,.8fr) minmax(0,1.6fr);border-radius:20px;overflow:hidden;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-card)}
+.axc-l{position:relative;padding:24px;color:#fff;background:linear-gradient(140deg,#0644FD,#5B4BE6 45%,#9A47CC 80%,#C23BAF);display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.axc-n{position:absolute;right:16px;top:6px;font-family:var(--font-display);font-size:86px;font-weight:700;line-height:1;opacity:.18}
+.axc-l .axi{background:#fff;color:#2445F4}
+.axc-l h2{color:#fff;font-size:21px;line-height:1.25;max-width:22ch}
+.axc-s{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.axc-s > div{display:flex;flex-direction:column;padding-left:10px;border-left:2px solid rgba(255,255,255,.45)}
+.axc-s b{font-family:var(--font-display);font-size:24px;line-height:1.1}
+.axc-s span{font-size:12.5px;opacity:.85}
+.axc-acc{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto}
+.axc-r{padding:22px;display:flex;flex-direction:column;gap:12px}
+.axm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.axmi{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.axmi b{display:block;font-size:14px;line-height:1.3}
+.axmi div > span{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.4}
+.axck{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;flex:none}
+.axck svg{width:16px;height:16px;stroke-width:2.6}
+.dmi{grid-template-columns:auto minmax(0,1fr) auto!important;gap:14px!important;padding:12px 0;border-bottom:1px solid var(--line)}
+.dmi:last-child{border-bottom:0}
+.dmi b{display:block;font-size:17px}.dmi div > span{display:block;font-size:14px;color:var(--muted);margin-top:3px}
+@media (max-width:900px){.axc{grid-template-columns:minmax(0,1fr)}.axm{grid-template-columns:minmax(0,1fr)}}
+
+.g2{grid-template-columns:repeat(2,1fr)}@media(max-width:860px){.g2{grid-template-columns:1fr}}
+.amuted{color:var(--muted);font-size:13px;margin:0 0 12px}
+.pal{display:grid;gap:8px;margin-bottom:14px}
+.pal-r{display:grid;grid-template-columns:150px 1fr 46px;align-items:center;gap:10px;font-size:13px}
+.pal-r i{height:12px;border-radius:6px;background:linear-gradient(90deg,var(--accent-soft),var(--accent));width:var(--w)}
+.pal-r b{text-align:right;color:var(--accent)}
+.split.s2{grid-template-columns:1fr 1fr}
+.achart .d-pr{fill:var(--accent)}.achart .nlbl{font-size:11px;font-weight:700;fill:var(--ink,#1a1f36)}
+
+/* Transverses visuels */
+.tv-dist .cb{display:flex;flex-direction:column;gap:16px}
+.tv-bar{display:flex;gap:4px;height:18px;border-radius:9px;overflow:hidden}
+.tv-seg{display:block;border-radius:4px}
+.tv-leg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 18px}
+.tv-leg div{display:grid;grid-template-columns:12px auto 1fr auto;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.tv-leg i{width:12px;height:12px;border-radius:4px}
+.tv-leg b{font-size:18px;color:var(--fg)}
+.tv-leg em{font-style:normal;color:var(--faint);font-size:12px}
+.tv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tv{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-card);overflow:hidden;display:flex;flex-direction:column}
+.tv::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.tv-h{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;padding:20px 20px 14px;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 10%,transparent),transparent)}
+.tv-ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--c);color:#fff}
+.tv-ic .i{width:22px;height:22px;stroke:#fff}
+.tv-k{font-size:11px;color:var(--faint);font-weight:600}
+.tv-h h2{margin:2px 0 0;font-size:16px;line-height:1.25}
+.tv-n{font-size:34px;line-height:1;color:var(--c);font-weight:800}
+.tv-l{list-style:none;margin:0;padding:4px 20px 20px;display:flex;flex-direction:column;gap:10px}
+.tv-l li{display:grid;grid-template-columns:10px 1fr;gap:10px;align-items:start;font-size:13.5px;line-height:1.45}
+.tv-dot{width:8px;height:8px;border-radius:50%;background:var(--c);margin-top:6px}
+@media(max-width:1100px){.tv-grid{grid-template-columns:repeat(2,1fr)}.tv-leg{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.tv-grid,.tv-leg{grid-template-columns:1fr}}
+/* Mes attentes */
+.achart{width:100%;height:auto;display:block}
+.achart .gl{stroke:var(--line)}
+.achart text{font-size:11px;fill:var(--muted);font-family:var(--font-ui)}
+.achart .b-ca{fill:var(--accent-soft);stroke:var(--accent);stroke-width:1}
+.achart .b-mb{fill:var(--accent)}
+.achart .l-ch{fill:none;stroke:var(--c-ev);stroke-width:2.5}
+.achart .a-pr{fill:var(--accent-soft)}
+.achart .l-pr{fill:none;stroke:var(--accent);stroke-width:3}
+.achart .l-fl{stroke:var(--faint);stroke-width:2;stroke-dasharray:6 5}
+.achart .lbl{font-size:13px;font-weight:700;fill:var(--accent)}.achart .lbl2{font-size:12px;fill:var(--muted)}
+.alg{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);font-weight:600}
+.alg span{display:inline-flex;align-items:center;gap:6px}
+.alg i{display:inline-block;width:16px;height:10px;border-radius:3px}
+.alg .b-ca{background:var(--accent-soft);border:1px solid var(--accent)}.alg .b-mb{background:var(--accent)}
+.alg .l-ch{height:3px;background:var(--c-ev)}.alg .l-pr{height:3px;background:var(--accent)}.alg .l-fl{height:0;border-top:2px dashed var(--faint)}
 </style></head>
 <body>
 <div class="app">
@@ -711,10 +1102,10 @@ const OPEN = [
 ];
 
 const HIGHLIGHTS = [
- {id:"arkopharma",t:"TMA Octopus remportée chez Arkopharma",d:"Proposition retenue face à un cabinet d'audit concurrent. Contrat sur 3 ans, passation de 10 jours, puis une enveloppe annuelle de bugs et d'évolutions. Démarrage en janvier 2027."},
  {id:"pro-btp",t:"PRO BTP passe en direct",d:"Contrat cadre et référencement DSI, ouverture de la DSC et de la DGA OR. Remontée de besoins en direct, dont entretiens (DSC et Stella chez Lionel). Lot 1 de la formation GitHub Copilot Enterprise organisé et livré les 25 et 26 juin, avec des retours positifs du client."},
+ {id:"orange",t:"Orange Data IA ouvert",d:"Antoine Robin staffé depuis le bench en mars, Romain Algret signé pour janvier via SII, relation suivie avec Stéphane Pierronne."},
  {id:"docaposte",t:"Docaposte devient le premier compte en marge",d:"3 consultants staffés entre septembre et novembre via Softeam (Jean Tindel, Andreas Mouzong, Sébastien Bouton). 5 consultants sur le compte."},
- {id:"orange",t:"Orange Data IA ouvert",d:"Antoine Robin staffé depuis le bench en mars, Romain Algret signé pour janvier via SII, relation suivie avec Stéphane Pierronne."}
+ {id:"arkopharma",t:"TMA Octopus remportée chez Arkopharma",d:"Proposition retenue face à un cabinet d'audit concurrent. Contrat sur 3 ans, passation de 10 jours, puis une enveloppe annuelle de bugs et d'évolutions. Démarrage en janvier 2027."}
 ];
 const PARTNERS_REL = [
  ["softeam","Softeam","Relation développée, rdv hebdomadaire avec Matthieu Fossat"],
@@ -797,10 +1188,10 @@ function marketCard(){
 
 
 const STRAT = [
- {k:"01",t:"Consolider l'existant",d:"Sécuriser les 12 consultants du portefeuille de départ et les démarrages de janvier.",
+ {k:"01",t:"Consolider l'existant",d:"Sécuriser les 13 consultants du portefeuille de départ et les démarrages de janvier.",
   acc:["docaposte","amadeus","orange","pro-btp","eps","kappa","arkopharma"],
-  lev:["Démarrage de la TMA Octopus chez Arkopharma et de Romain Algret chez Orange","Point mensuel avec chaque consultant en mission"],
-  moves:[["+","Romain Algret","Orange"],["−","Salah Bennour","Amadeus"],["−","Florian Demoulin","EPS"]]},
+  lev:["Démarrage de la TMA Octopus chez Arkopharma, de Romain Algret chez Orange et de Maxime Carlier chez Amadeus","Point mensuel avec chaque consultant en mission"],
+  moves:[["+","Romain Algret","Orange"],["+","Maxime Carlier","Amadeus"],["−","Salah Bennour","Amadeus"],["−","Florian Demoulin","EPS"]]},
  {k:"02",t:"Garder la même croissance en rang 2",d:"Continuer sur le rythme de 2026 avec les partenaires, en adressant mieux Air France.",
   acc:["amadeus","docaposte","air-france"],
   lev:["Amadeus via CGI : rdv hebdomadaire avec Samir Zennani, focus Java-Angular, DevOps, QA, PDA, Ingénieur IA","Docaposte via Softeam : rdv hebdomadaire, focus Java-Angular, DevOps, QA, Ingénieur IA, DP, CSM","Air France : relation rang 2 avec Atos (rdv toutes les 3 semaines) et CGI (MDC, Alexis Goarant), sourcing Java-Angular et Scrum Master","Liste hebdomadaire des besoins Rang 1 et Rang 2"],
@@ -809,16 +1200,111 @@ const STRAT = [
   acc:["pro-btp","orange"],
   lev:[],
   split:[
-   {id:"pro-btp",t:"PRO BTP",items:["Contrat cadre et référencement DSI en place, DSC et DGA OR ouverts","Plan de rdv sur 8 directions et 34 contacts, dérouler l'organigramme","Prise de rdv par mail avec relances, présence sur site 1 matinée par semaine","Mail de rdv avec Sandrine : bilan 2026 et Q1, perspective 2027, nos offres","Focus recrutement : Java-Angular, PMO, Ingénieur IA, Scrum Master"]},
+   {id:"pro-btp",t:"PRO BTP",items:["Contrat cadre et référencement DSI en place, DSC et DGA OR ouverts","Plan de rdv sur 8 directions et 34 contacts, dérouler l'organigramme","Prise de rdv par mail avec relances, présence sur site 1 matinée par semaine","Focus recrutement : Java-Angular, PMO, Ingénieur IA, Scrum Master"]},
    {id:"orange",t:"Orange",items:["Data IA ouvert, relation suivie avec Stéphane Pierronne (CHFY)","Aller sur site 2 fois par mois, dérouler le plan de rdv","Tenter le +1 chez Data IA","Rapprochement avec les partenaires rang 2 (Atos, Ausy, Squad, SII)","Focus recrutement : SysOps, Node-React, PPO"]}
   ]},
  {k:"04",t:"Reprendre des positions chez EPS et Kappa",d:"EPS sans consultant à moi après la sortie de Florian Demoulin, Kappa à un consultant : deux comptes en direct à redévelopper.",
   acc:["eps","kappa"],
   lev:[],
   split:[
-   {id:"eps",t:"EPS",items:["Contrat cadre et référencement DSI en place","Rester en proximité : rdv tous les 2 mois et 1 venue sur site par mois","Staffer le CPM et lancer le sourcing Java (Back End Java Microservices)","Rester présent sur les besoins de la DSI"]},
+   {id:"eps",t:"EPS",items:["Contrat cadre et référencement DSI en place","Rester en proximité : rdv tous les 2 mois et 1 venue sur site par mois","Placer 2 développeurs Back End Java Microservices à partir du T2","Rester présent sur les besoins de la DSI"]},
    {id:"kappa",t:"Kappa Engineering",items:["Aller sur site 2 fois par mois","Déjeuner avec Olivier Allain (direction)","Contacts actifs à la direction (Olivier Allain, Eric Tauzin, Fabrice Lamy), TECH à travailler (Xavier Legalles)","Focus recrutement : React-C# et Back end C#"]}
   ]}
+];
+
+
+/* ---------- Plan d'action opérationnel 2027 (rempli ensemble) ---------- */
+// null ou [] = à compléter. q = trimestre ("T1", "T1 à T3", "Continu"), s = statut
+const PLAN = [
+ {id:"pro-btp",mode:"Direct",axe:3,
+  obj:{etp:5,marge:12500,note:"5 consultants ou plus"},
+  rituel:"Sur site le mardi matin. Rdv programmé avec chaque direction, mensuel ou tous les deux mois. Point mensuel sur site avec mes consultants en place",
+  contacts:[["Emmanuel Guyonnet","Contact clé de la direction","DSADI"],["Julien Sandras","Contact clé de la direction","DGA OR"],["Marco Gharlisi","Contact clé de la direction","DSC"],["Davide Penna","Contact clé de la direction","DREI"],["Sabrina Falk","Contact clé de la direction","DIPI"]],
+  actions:[
+   {t:"Ouvrir de nouvelles directions : DSADI, DIPI et DREI, une par trimestre",q:"T1 à T3",s:"À lancer"},
+   {t:"Gagner du volume à la DSI via le contrat cadre",q:"Continu",s:"En cours"},
+   {t:"Approfondir l'accompagnement IA : rencontres à tous les niveaux avec le pôle IA",q:"T1",s:"À lancer"},
+   {t:"Sortir Merieme et mettre fin au contrat Thalès (périmètre QA sur Stella), pour être libre en 2028",q:"T2",s:"À lancer"},
+   {t:"Dérouler le plan de rdv sur les 8 directions et 34 contacts de l'organigramme",q:"T1 à T4",s:"À lancer"}],
+  profils:["Java-Angular","PMO","Ingénieur IA","Scrum Master","CP MOA","BA métier"],
+  risques:["Concurrence des ESN déjà en place","Le contrat Thalès freine le développement du compte","Présence obligatoire sur place"]},
+ {id:"orange",mode:"Direct",axe:3,
+  obj:{etp:4,marge:10000},
+  rituel:"Sur site 2 fois par mois. Rdv mensuel avec Stéphane Pierronne. Point mensuel avec mes consultants. Point régulier avec les partenaires rang 2",
+  contacts:[["Stéphane Pierronne","CHFY","Data IA"]],
+  actions:[
+   {t:"Réussir le démarrage de Romain Algret (04/01/2027)",q:"T1",s:"À lancer"},
+   {t:"Faire le +1 chez Data IA",q:"T2",s:"À lancer"},
+   {t:"Dérouler un plan de rdv par direction",q:"T1 à T4",s:"À lancer"},
+   {t:"Ouvrir un nouveau département au second semestre",q:"T3 à T4",s:"À lancer"},
+   {t:"Passer par les partenaires rang 2 : Atos, Ausy, Squad, SII",q:"Continu",s:"À lancer"}],
+  profils:["SysOps","Node-React","PPO"],
+  risques:["Réussir le démarrage de Romain Algret","Pression sur les TJM","Référencement via les partenaires","Pas de croissance attendue sur Mougins, adressage compliqué par le rang 3"]},
+ {id:"amadeus",mode:"Rang 2 via CGI",axe:2,
+  obj:{etp:5,marge:12500},
+  rituel:"Rdv hebdomadaire avec Samir Zennani (CGI). Point mensuel avec mes consultants",
+  contacts:[["Samir Zennani","Partenaire rang 1","CGI"]],
+  actions:[
+   {t:"Réussir le démarrage de Maxime Carlier (15/01/2027)",q:"T1",s:"À lancer"},
+   {t:"Gérer la sortie de Salah Bennour",q:"T1",s:"À lancer"},
+   {t:"Adresser de nouveaux CBS selon les besoins : Airlines, Next Wave, Hospitality, Airport, Travel Channel",q:"Continu",s:"À lancer"},
+   {t:"Diversifier les partenaires : SII, Akkodis et Atos en plus de CGI",q:"Continu",s:"À lancer"},
+   {t:"Suivre la liste hebdomadaire des besoins rang 1 et rang 2",q:"Continu",s:"En cours"}],
+  profils:["Java-Angular","DevOps","QA","PDA","Ingénieur IA"],
+  risques:["Niveau d'anglais des candidats","Dépendance à CGI"]},
+ {id:"docaposte",mode:"Rang 2 via Softeam",axe:2,
+  obj:{etp:8,marge:20000},
+  rituel:"Rdv hebdomadaire avec Matthieu Fossat (Softeam). Point mensuel avec mes consultants",
+  contacts:[["Matthieu Fossat","Partenaire rang 1","Softeam"]],
+  actions:[
+   {t:"Sécuriser les 5 consultants en place",q:"Continu",s:"En cours"},
+   {t:"Placer 2 nouveaux consultants via Softeam",q:"T1 à T2",s:"À lancer"},
+   {t:"Placer 1 consultant supplémentaire via Softeam",q:"T3 à T4",s:"À lancer"},
+   {t:"Mieux connaître le compte : organisation, projets et interlocuteurs Docaposte",q:"Continu",s:"À lancer"},
+   {t:"Suivre la liste hebdomadaire des besoins rang 1 et rang 2",q:"Continu",s:"En cours"}],
+  profils:["Java-Angular","DevOps","QA","Ingénieur IA","DP","CSM"],
+  risques:["Marge faible sur certains consultants","Séniorité exigée","Peu de visibilité sur le client final","Compte qui va commencer à peser lourd dans le CA"]},
+ {id:"air-france",mode:"Rang 2 via Atos",axe:2,
+  obj:{etp:2,marge:5000,note:"SAM 2, SOM 1"},
+  rituel:"Rdv bimensuel avec la ressource manager Atos. Rdv mensuel avec les commerciaux Atos",
+  contacts:[["Max Chazarra","MDC Atos","Atos"],["Ressource manager","Rdv bimensuel","Atos"],["Commerciaux Atos","Rdv mensuel","Atos"]],
+  actions:[
+   {t:"Placer un premier consultant sur mon portefeuille via Atos (11 consultants Inov Team sur le compte, aucun chez moi)",q:"T1",s:"À lancer"},
+   {t:"Placer un deuxième consultant",q:"T3",s:"À lancer"},
+   {t:"Sourcing développeurs Java-Angular pour les besoins Atos",q:"Continu",s:"À lancer"}],
+  profils:["Développeur Java-Angular"],
+  risques:["Budget serré, TJM à 400 € compliqué","Anglais exigé (TOEIC supérieur à 850)","Dépendance à Atos"]},
+ {id:"eps",mode:"Direct",axe:4,
+  obj:{etp:2,marge:5000},
+  rituel:"Rdv tous les 2 mois. 1 venue sur site par mois",
+  contacts:[["Marie Dagens","Chargée de recrutement","Recrutement"],["Cédric Hornecker","Responsable Analyse et Développement","Analyse et Dev"]],
+  actions:[
+   {t:"Placer 2 développeurs Back End Java Microservices",q:"T2 à T4",s:"À lancer"},
+   {t:"Rester présent sur les besoins de la DSI (contrat cadre en place)",q:"Continu",s:"En cours"}],
+  profils:["Back End Java Microservices"],
+  risques:["Aucun consultant à moi après la sortie de Florian Demoulin"]},
+ {id:"kappa",mode:"Direct",axe:4,
+  obj:{etp:1,marge:2500},
+  rituel:"Sur site 2 fois par mois",
+  contacts:[["Olivier Allain","Direction","Direction"],["Eric Tauzin","Direction","Direction"],["Fabrice Lamy","Direction","Direction"],["Xavier Legalles","Contact technique à travailler","Technique"]],
+  actions:[
+   {t:"Déjeuner avec Olivier Allain",q:"T1",s:"À lancer"},
+   {t:"Travailler la relation technique avec Xavier Legalles",q:"T1",s:"À lancer"},
+   {t:"Sécuriser la mission de Jean-Claude Provençal",q:"Continu",s:"En cours"}],
+  profils:["React-C#","Back end C#"],
+  risques:["Un seul consultant sur le compte","Peu d'activité, concurrence accrue"]},
+ {id:"arkopharma",mode:"Direct, TMA au forfait",axe:1,
+  obj:{etp:1,marge:"avg",note:"Marge équivalente à 1 ETP"},
+  rituel:"Rdv mensuel avec la DSI. Comités de pilotage réguliers de la TMA",
+  contacts:[["Virginie Baesberg","DSI Arkopharma","DSI"],["Olivier Gay","BI Manager","BI"]],
+  actions:[
+   {t:"Réussir le démarrage de la TMA Octopus (contrat sur 3 ans)",q:"T1",s:"À lancer"},
+   {t:"Passation de connaissance Octopus",q:"T1",s:"À lancer"},
+   {t:"Tenir des comités de pilotage réguliers",q:"Continu",s:"À lancer"},
+   {t:"Bilan de la TMA à fin S1",q:"T2",s:"À lancer"},
+   {t:"Étendre à d'autres besoins de la DSI via le contrat cadre",q:null,s:"À lancer"}],
+  profils:[],
+  risques:["Réussir le démarrage de la TMA","Engagement au forfait : délais et qualité"]}
 ];
 
 /* ---------- Utilitaires ---------- */
@@ -837,18 +1323,22 @@ const IC2 = {
   euro:'<svg class="i" viewBox="0 0 24 24"><path d="M18 6.5A7 7 0 1 0 18 17.5"/><path d="M4 10h10M4 14h10"/></svg>',
   star:'<svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
   door:'<svg class="i" viewBox="0 0 24 24"><path d="M4 21h16M6 21V4h9v17M15 6h3v15"/><circle cx="12" cy="13" r=".8" fill="currentColor"/></svg>',
-  hand:'<svg class="i" viewBox="0 0 24 24"><path d="M3 12l4-4 4 3 3-3 7 6"/><path d="M7 16l3 3M10 14l3 3M13 13l3 3"/></svg>'
+  hand:'<svg class="i" viewBox="0 0 24 24"><path d="M3 12l4-4 4 3 3-3 7 6"/><path d="M7 16l3 3M10 14l3 3M13 13l3 3"/></svg>',
+  trend:'<svg class="i" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M4 16l5-5 4 3 7-7"/><path d="M15 7h5v5"/></svg>'
 };
 
 /* ---------- Navigation ---------- */
 const VIEWS = [
+ ["rapide","Lecture rapide",IC2.star],
  ["synthese","Synthèse",IC.dash],
  ["business","Objectifs business",IC2.euro],
  ["recrutement","Recrutement et staffing",IC.users],
  ["qualitatif","Objectifs qualitatifs",IC2.check],
  ["transverse","Sujets transverses",IC.spark],
  ["faits","Faits marquants",IC2.star],
- ["strategie","Stratégie 2027",IC2.target]
+ ["strategie","Stratégie 2027",IC2.target],
+ ["plan","Plan d'action 2027",IC.case],
+ ["attentes","Projection",IC2.trend]
 ];
 function nav(cur){
   let h="";
@@ -974,15 +1464,27 @@ function qualitatif(){
 
 
 /* ---------- Sujets transverses ---------- */
+const TV_C=["var(--brand-1)","var(--brand-2)","var(--brand-3)","var(--c-rh)","var(--s3)","var(--s4)"];
 function transverse(){
-  return `<div class="phead"><h1>Sujets transverses</h1><p>${nTransv} sujets portés au delà des objectifs fixés, regroupés par thème.</p></div>
-  <div class="grid g3">${TRANSV.map(g=>`<div class="kpi"><div class="kt">${esc(g.t)} <span class="ki">${icOf(g.ic)}</span></div><b>${g.items.length}</b><div class="kf">${g.items.length>1?"sujets":"sujet"}</div></div>`).join("")}</div>
-  <div class="grid g2">${TRANSV.map((g,i)=>card(String(i+1).padStart(2,"0"),esc(g.t),`<ul class="chk">${g.items.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`,`<span class="pill p-acc">${g.items.length}</span>`)).join("")}</div>`;
+  const tot=nTransv;
+  const seg=TRANSV.map((g,i)=>`<span class="tv-seg" style="flex:${g.items.length};background:${TV_C[i]}" title="${esc(g.t)} : ${g.items.length}"></span>`).join("");
+  return `<section class="hero">${SUN}<div><span class="eyebrow">Sujets transverses · 2026</span><h1>Au delà des objectifs</h1><p>Ce que j'ai porté en plus de mon périmètre commercial, regroupé en ${TRANSV.length} thèmes.</p>
+</div>
+    <div class="hcount"><b>${tot}</b><span>sujets portés</span></div></section>
+  <section class="card tv-dist reveal"><div class="cb">
+    <div class="tv-bar">${seg}</div>
+    <div class="tv-leg">${TRANSV.map((g,i)=>`<div><i style="background:${TV_C[i]}"></i><b>${g.items.length}</b><span>${esc(g.t)}</span><em>${Math.round(g.items.length/tot*100)} %</em></div>`).join("")}</div>
+  </div></section>
+  <div class="tv-grid">${TRANSV.map((g,i)=>`<section class="tv reveal" id="tv${i}" style="--c:${TV_C[i]};--d:${i*70}ms">
+    <div class="tv-h"><span class="tv-ic">${icOf(g.ic)}</span><h2>${esc(g.t)}</h2><b class="tv-n">${g.items.length}</b></div>
+    <ul class="tv-l">${g.items.map(t=>`<li><span class="tv-dot"></span><span>${esc(t)}</span></li>`).join("")}</ul>
+  </section>`).join("")}</div>`;
 }
 
 
 /* ---------- Stratégie 2027 ---------- */
-const F27 = F.filter(f=>!["Salah Bennour","Florian Demoulin"].includes(f[0]));
+// Portefeuille au 01/2027 : fichier stratégique, onglet Fichier clients (13 consultants, dont Maxime Carlier le 15/01/2027)
+const F27 = F.filter(f=>!["Salah Bennour","Florian Demoulin"].includes(f[0])).concat([["Maxime Carlier","amadeus",450,8172,998.8,0.1222,"2027-01-15","port"]]);
 const ca27=F27.reduce((s,f)=>s+f[3],0), mg27=F27.reduce((s,f)=>s+f[4],0);
 const rate27=(mg27/ca27*100);
 function accStat(id){const f=F27.filter(x=>x[1]===id);return {n:f.length,mg:f.reduce((s,x)=>s+x[4],0)};}
@@ -1049,10 +1551,12 @@ function slides(){
   out.push(`<div class="sl sl-end"><div class="st"><span class="eyebrow">En résumé</span><h1>4 axes, un cap</h1><div class="endgrid">${STRAT.map((a,i)=>`<div><span class="axi">${IC3[AX_IC[i]]}</span><b>Axe ${i+1}</b><span>${esc(a.t)}</span></div>`).join("")}</div></div></div>`);
   return out;
 }
-function openDeck(n){
+let DKIND="strat";
+function openDeck(n,kind){
+  DKIND=kind||"strat";
   let el=document.getElementById("deck");
   if(!el){el=document.createElement("div");el.id="deck";document.body.appendChild(el);}
-  const sl=slides();
+  const sl=DKIND==="plan"?planSlides():DKIND==="rapide"?rapideSlides():slides();
   el.innerHTML=`<div class="deck-bg"></div><div class="deck-track">${sl.map((h,i)=>`<div class="dslide" data-i="${i}">${h}</div>`).join("")}</div>
    <div class="deck-ui"><button class="dbtn" data-dprev aria-label="Précédent">‹</button><div class="ddots">${sl.map((_,i)=>`<button data-dgo="${i}" aria-label="Diapositive ${i+1}"></button>`).join("")}</div><button class="dbtn" data-dnext aria-label="Suivant">›</button><button class="dclose" data-dclose aria-label="Fermer">✕</button></div>
    <div class="dprog"><i></i></div>`;
@@ -1087,7 +1591,7 @@ function initFx(){
   els.forEach(e=>io.observe(e));
 }
 document.addEventListener("click",e=>{
-  const d=e.target.closest("[data-deck]"); if(d){openDeck(+d.dataset.deck);return;}
+  const d=e.target.closest("[data-deck]"); if(d){openDeck(+d.dataset.deck,d.dataset.kind);return;}
   if(e.target.closest("[data-dnext]")) return goDeck(DECK+1);
   if(e.target.closest("[data-dprev]")) return goDeck(DECK-1);
   const g=e.target.closest("[data-dgo]"); if(g) return goDeck(+g.dataset.dgo);
@@ -1101,16 +1605,364 @@ document.addEventListener("keydown",e=>{
   else if(e.key==="Escape") closeDeck();
 });
 /* ---------- Faits marquants ---------- */
+const HL_STAT={"arkopharma":["3 ans","de contrat TMA"],"pro-btp":["2","départements ouverts en direct"],"docaposte":["5","consultants sur le compte"],"orange":["Data IA","département ouvert"]};
+const PART_FLOW=[["softeam","Softeam","docaposte"],["cgi","CGI","amadeus"],["atos","Atos","air-france"],[null,"SII","orange"]];
 function faits(){
-  return `<div class="phead"><h1>Faits marquants</h1><p>Les réussites de l'année, compte par compte, et les relations partenaires construites.</p></div>
-  <div class="grid g2">${HIGHLIGHTS.map((h,i)=>`<section class="card hl"><div class="ch"><div class="cell-acc">${logoSmall(h.id)}<div class="tt"><span class="num">${String(i+1).padStart(2,"0")}</span><h2>${esc(h.t)}</h2></div></div></div><div class="cb"><p>${esc(h.d)}</p></div></section>`).join("")}</div>
-  ${card("05","Relations partenaires",`<div class="grid g4 pgrid">${PARTNERS_REL.map(([k,n,d])=>`<div class="prt">${k?`<span class="plogo pl"><img src="${PARTNERS[k]}" alt="${esc(n)}"></span>`:`<span class="plogo pl txt">${esc(n)}</span>`}<b>${esc(n)}</b><span>${esc(d)}</span></div>`).join("")}</div>`)}
-  ${card("06","En janvier 2027",`<div class="clist"><div class="crow">${logoXs("arkopharma")}<div><b>Démarrage de la TMA Octopus</b><span>Arkopharma · contrat sur 3 ans</span></div></div><div class="crow">${logoXs("orange")}<div><b>Démarrage de Romain Algret</b><span>Orange via SII · le 04/01/2027</span></div></div><div class="crow">${logoXs("amadeus")}<div><b>Sortie de Salah Bennour</b><span>Amadeus</span></div></div><div class="crow">${logoXs("eps")}<div><b>Sortie de Florian Demoulin</b><span>EPS</span></div></div></div>`)}`;
+  const plac=F.filter(f=>f[6]>="2026-01-01"&&f[6]<="2026-12-31").length;
+  const hl=(h,i)=>{const st=HL_STAT[h.id]||["",""];return `<section class="fm reveal${i===0?" fm-top":""}" style="--d:${i*90}ms">
+    <div class="fm-side"><span class="fm-n">${String(i+1).padStart(2,"0")}</span><span class="lplate${SQ.includes(h.id)?" sq":""}">${LOGOS[h.id]?`<img src="${LOGOS[h.id]}" alt="${esc(ACC[h.id].name)}">`:esc(ACC[h.id].name)}</span>
+      <div class="fm-stat"><b>${esc(st[0])}</b><span>${esc(st[1])}</span></div></div>
+    <div class="fm-body"><span class="eyebrow">${esc(ACC[h.id].name)}</span><h2>${esc(h.t)}</h2><p>${esc(h.d)}</p></div></section>`};
+  return `<section class="hero">${SUN}<div><span class="eyebrow">Faits marquants · 2026</span><h1>L'année en 4 temps forts</h1><p>Les réussites compte par compte, les partenaires qui ouvrent les portes, et ce qui démarre en janvier.</p>
+    <div class="hchips"><span class="hchip">${IC2.door} 5 ouvertures</span><span class="hchip">${IC2.check} 3 contrats cadres</span><span class="hchip">${IC.users} ${plac} placements en 2026</span><span class="hchip">${IC.link} 4 partenaires</span></div></div>
+    <div class="hcount"><b>4</b><span>temps forts</span></div></section>
+  <div class="fm-list">${HIGHLIGHTS.map(hl).join("")}</div>
+  ${card("05","Les partenaires qui ouvrent les portes",`<div class="flow">${PART_FLOW.map(([k,n,c],i)=>{const d=(PARTNERS_REL.find(p=>p[1]===n)||[])[2]||"";return `<div class="fl reveal" style="--d:${i*80}ms"><div class="fl-chain"><span class="fl-node it">IT</span><span class="fl-ln"></span>${k?`<span class="plogo pl"><img src="${PARTNERS[k]}" alt="${esc(n)}"></span>`:`<span class="plogo pl txt">${esc(n)}</span>`}<span class="fl-ln"></span>${logoXs(c)}</div><b>${esc(n)} → ${esc(ACC[c].name)}</b><span>${esc(d)}</span></div>`}).join("")}</div>`)}
+  ${card("06","En janvier 2027",`<div class="jan">${[["in","arkopharma","Démarrage de la TMA Octopus","Contrat sur 3 ans"],["in","orange","Démarrage de Romain Algret","Via SII · le 04/01/2027"],["in","amadeus","Démarrage de Maxime Carlier","Via CGI · le 15/01/2027"],["out","amadeus","Sortie de Salah Bennour","Amadeus via CGI"],["out","eps","Sortie de Florian Demoulin","EPS"]].map(([t,id,a,b],i)=>`<div class="jn ${t} reveal" style="--d:${i*80}ms"><span class="jb">${t==="in"?"+":"−"}</span>${logoXs(id)}<div><b>${esc(a)}</b><span>${esc(b)}</span></div></div>`).join("")}</div>`)}`;
+}
+
+/* ---------- Plan d'action opérationnel ---------- */
+const TODO = t => `<span class="todo">${esc(t||"À compléter ensemble")}</span>`;
+function planFill(p){
+  const c=[p.obj.etp!=null,p.obj.marge!=null,!!p.rituel,p.contacts.length>=(p.contactsCible||1),p.actions.length>0&&p.actions.every(a=>a.q),p.profils.length>0,p.risques.length>0];
+  return Math.round(c.filter(Boolean).length/c.length*100);
+}
+let PA_CUR="global";
+const QSPAN=q=>{if(!q)return null;if(/continu/i.test(q))return [1,4,true];const m=q.match(/T(\d)(?:\s*à\s*T(\d))?/);return m?[+m[1],+(m[2]||m[1]),false]:null};
+const PIC={
+ cal:'<svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+ site:'<svg class="i" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M10 21v-4h4v4"/></svg>',
+ team:IC.users,
+ warn:'<svg class="i" viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17.5v.5"/></svg>',
+ code:'<svg class="i" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>',
+ test:'<svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-5-9V3"/></svg>',
+ pm:'<svg class="i" viewBox="0 0 24 24"><path d="M4 20h16M7 16V9M12 16V5M17 16v-4"/></svg>',
+ ai:IC2.star,
+ person:'<svg viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21c.8-4.5 4-7 8-7s7.2 2.5 8 7z"/></svg>'
+};
+const ritIc=t=>/site|sur place/i.test(t)?PIC.site:/consultant|point/i.test(t)?PIC.team:PIC.cal;
+const proIc=t=>/qa|test/i.test(t)?PIC.test:/ia|data/i.test(t)?PIC.ai:/pmo|cp|chef|ba|scrum|moa|cpm|pdA|dp|csm|ppo/i.test(t)?PIC.pm:PIC.code;
+const miniRing=(v,sz=34)=>{const r=sz/2-4,c=2*Math.PI*r;return `<svg class="mring" width="${sz}" height="${sz}" viewBox="0 0 ${sz} ${sz}" aria-hidden="true"><circle cx="${sz/2}" cy="${sz/2}" r="${r}" class="rb"/><circle cx="${sz/2}" cy="${sz/2}" r="${r}" class="rf" stroke-dasharray="${c*v/100} ${c}" transform="rotate(-90 ${sz/2} ${sz/2})"/></svg>`};
+function planAcc(p){
+  const cons=F27.filter(f=>f[1]===p.id), mg=cons.reduce((s,f)=>s+f[4],0), pct=planFill(p);
+  const st=s=>`<span class="pill ${s==="Fait"?"p-ok":s==="En cours"?"p-acc":"p-warn"}">${esc(s)}</span>`;
+  const AVGM=F27.reduce((t,f)=>t+f[4],0)/F27.length; const tE=p.obj.etp, tM=p.obj.marge==="avg"?Math.round(AVGM):p.obj.marge, dE=tE!=null?tE-cons.length:null, dM=tM!=null?tM-mg:null;
+  const nDots=Math.max(tE||0,cons.length,1);
+  const dots=Array.from({length:nDots},(_,i)=>`<span class="pdot ${i<cons.length?"have":"want"}" title="${i<cons.length?esc(cons[i][0]):"À staffer"}">${PIC.person}</span>`).join("");
+  const mMax=Math.max(tM||0,mg)*1.08||1;
+  const gantt=p.actions.map((a,i)=>{const sp=QSPAN(a.q);
+    return `<div class="gt-row"><div class="gt-t"><span class="gt-n">${String(i+1).padStart(2,"0")}</span>${esc(a.t)}</div>
+      <div class="gt-track">${sp?`<span class="gt-bar${sp[2]?" cont":""}" style="grid-column:${sp[0]} / ${sp[1]+1};--d:${i*90}ms"><em>${esc(a.q)}</em></span>`:`<span class="gt-none">${TODO("À dater")}</span>`}</div>
+      <div class="gt-s">${st(a.s)}</div></div>`}).join("");
+  const rit=p.rituel?p.rituel.split(/\.\s+/).map(t=>t.replace(/\.$/,"").trim()).filter(Boolean):[];
+  return `<section class="pa-hero">
+    <div class="pa-hero-bg"></div>
+    <div class="pa-id">${logoSmall(p.id)}<div><span class="eyebrow">Axe ${p.axe} · ${esc(p.mode)}</span><h2>${esc(ACC[p.id].name)}</h2></div>
+      <div class="pa-fill">${miniRing(pct,52)}<div><b>${pct} %</b><span>fiche remplie</span></div></div></div>
+    <div class="pa-kpis">
+      <div class="pk"><span class="pk-l">Consultants</span><div class="pdots">${dots}</div>
+        <div class="pk-v"><b>${cons.length}</b><span>au départ</span><i>→</i><b>${tE!=null?tE:"?"}</b><span>fin 2027</span></div></div>
+      <div class="pk"><span class="pk-l">Marge mensuelle</span>
+        <div class="mtrack"><i class="m-have" style="width:${mg/mMax*100}%"></i>${tM!=null?`<i class="m-goal" style="left:${tM/mMax*100}%"></i>`:""}</div>
+        <div class="pk-v"><b>${eur(mg)}</b><span>au départ</span><i>→</i><b>${tM!=null?eur(tM):"?"}</b><span>fin 2027</span></div></div>
+      <div class="pk pk-gap"><span class="pk-l">À aller chercher</span><b class="big">${dE!=null?(dE>=0?"+":"")+dE+" ETP":"À définir"}</b><span>${dM!=null?(dM>=0?"+":"")+eur(dM)+" de marge mensuelle":""}</span></div>
+    </div>
+    ${cons.length?`<div class="pa-cons">${cons.map(f=>`<span class="pchip"><span class="av sm ${hv(f[0])}">${esc(initials(f[0]))}</span>${esc(f[0])}${f[6]>"2026-12-31"?" <em>janv.</em>":""}</span>`).join("")}</div>`:""}
+  </section>
+  <section class="card"><div class="ch"><div class="tt"><span class="num">01</span><h2>Feuille de route 2027</h2></div><div class="gt-leg"><span><i class="lg-b"></i>Ponctuel</span><span><i class="lg-c"></i>Continu</span></div></div><div class="cb">
+    <div class="gt"><div class="gt-row gt-hd"><div class="gt-t"></div><div class="gt-track">${["T1","T2","T3","T4"].map((q,i)=>`<b>${q}<small>${["janv. à mars","avr. à juin","juil. à sept.","oct. à déc."][i]}</small></b>`).join("")}</div><div class="gt-s"></div></div>${gantt||`<div class="gt-row"><div class="gt-t">${TODO()}</div></div>`}</div>
+  </div></section>
+  <div class="grid g3">
+   ${card("02","Rituel commercial",rit.length?`<div class="tiles">${rit.map(t=>`<div class="tile"><span class="ti">${ritIc(t)}</span><span>${esc(t.charAt(0).toUpperCase()+t.slice(1))}</span></div>`).join("")}</div>`:TODO())}
+   ${card("03","Profils à sourcer",p.profils.length?`<div class="pros">${p.profils.map(t=>`<span class="pro">${proIc(t)}${esc(t)}</span>`).join("")}</div>`:TODO())}
+   ${card("04","Points de vigilance",p.risques.length?`<div class="tiles">${p.risques.map(t=>`<div class="tile warn"><span class="ti">${PIC.warn}</span><span>${esc(t)}</span></div>`).join("")}</div>`:TODO())}
+  </div>
+  ${card("05","Contacts clés",(p.contacts.length?`<div class="cgrid">${p.contacts.map(([n,r,d],i)=>`<div class="ccard reveal" style="--d:${i*50}ms">${d?`<span class="cdir">${esc(d)}</span>`:""}<span class="av ${hv(n)}">${esc(initials(n))}</span><b>${esc(n)}</b><span>${esc(r)}</span></div>`).join("")}${p.contactsCible&&p.contacts.length<p.contactsCible?`<div class="ccard ghost"><span class="av">+${p.contactsCible-p.contacts.length}</span><b>À compléter</b><span>contacts de l'organigramme</span></div>`:""}</div>`:TODO()),`<span class="cprog">${p.contactsCible?miniRing(p.contacts.length/p.contactsCible*100,30):""}<b>${p.contacts.length}${p.contactsCible?" / "+p.contactsCible:""}</b></span>`)}`;
+}
+
+/* ---------- Plan d'action par axe ---------- */
+const AXES_PLAN=[
+ {acc:["docaposte","orange","amadeus","pro-btp","kappa","arkopharma"],m:[
+   ["Point mensuel avec chaque consultant","Sur site ou à l'agence, avec compte rendu","Continu"],
+   ["Anticiper les fins de mission","Alerte et renouvellement préparés 3 mois avant l'échéance","Continu"],
+   ["Réussir les démarrages","Points bimensuels les 3 premiers mois, en présence du manager. En janvier : TMA Octopus chez Arkopharma, Romain Algret chez Orange, Maxime Carlier chez Amadeus","Continu"]]},
+ {acc:["amadeus","docaposte","air-france"],m:[
+   ["Rituels partenaires","Hebdo avec CGI et Softeam, bimensuel avec la ressource manager Atos","Continu"],
+   ["Liste hebdomadaire des besoins rang 1 et rang 2","Partagée avec l'équipe recrutement","Continu"],
+   ["Diversifier les partenaires","SII, Akkodis et Atos en plus de CGI","Continu"],
+   ["Vivier de candidats prêts","En collaboration avec l'équipe recrutement : Java-Angular, DevOps, QA","Continu"]]},
+ {acc:["pro-btp","orange"],m:[
+   ["Présence sur site","Mardi matin chez PRO BTP, 2 fois par mois chez Orange","Continu"],
+   ["Plan de rdv par direction","Chez PRO BTP et chez Orange. PRO BTP : une nouvelle direction par trimestre. Orange : un nouveau département au S2","T1 à T4"],
+   ["Offre IA avec le pôle IA","Rencontres à tous les niveaux chez PRO BTP","T1"],
+   ["Sortir du contrat Thalès","Périmètre QA sur Stella, pour être libre en 2028 chez PRO BTP","T2"]]},
+ {acc:["eps","kappa"],m:[
+   ["Rythme de visites","EPS : rdv tous les 2 mois et 1 venue par mois. Kappa : sur site 2 fois par mois","Continu"],
+   ["2 développeurs Java Microservices chez EPS","Avec Marie Dagens et Cédric Hornecker","T2 à T4"],
+   ["Relancer la relation Kappa","Déjeuner avec Olivier Allain, relation technique avec Xavier Legalles","T1"],
+   ["Sourcing ciblé","Back End Java Microservices, React et C#","Continu"]]}
+];
+function axisStats(i){
+  const t=planTotals(), ids=AXES_PLAN[i].acc, rows=t.rows.filter(r=>ids.includes(r.p.id));
+  if(i===0) return {k:[`${t.E0}`,"consultants à sécuriser"],v:[`${eurK(t.M0)}`,"de marge mensuelle au départ"]};
+  const e0=rows.reduce((s,r)=>s+r.e0,0),e1=rows.reduce((s,r)=>s+r.e1,0),m0=rows.reduce((s,r)=>s+r.m0,0),m1=rows.reduce((s,r)=>s+r.m1,0);
+  return {k:[`${e0} → ${e1}`,"consultants"],v:[`+${eurK(m1-m0)}`,"de marge mensuelle à aller chercher"]};
+}
+function planAxes(){
+  return `<div class="axl">${STRAT.map((a,i)=>{const ax=AXES_PLAN[i],st=axisStats(i);return `<section class="axc reveal" style="--d:${i*80}ms">
+    <div class="axc-l"><span class="axc-n">0${i+1}</span><span class="axi">${IC3[AX_IC[i]]}</span><h2>${esc(a.t)}</h2>
+      <div class="axc-s"><div><b>${st.k[0]}</b><span>${st.k[1]}</span></div><div><b>${st.v[0]}</b><span>${st.v[1]}</span></div></div>
+      <div class="axc-acc">${ax.acc.map(logoXs).join("")}</div></div>
+    <div class="axc-r"><h3>Ce qu'on met en place</h3><div class="axm">${ax.m.map(([t,d,q])=>{const sp=QSPAN(q);return `<div class="axmi"><span class="axck">${IC2.check}</span><div><b>${esc(t)}</b><span>${esc(d)}</span></div><span class="pill ${sp&&sp[2]?"p-acc":"p-com"}">${esc(q)}</span></div>`}).join("")}</div></div>
+  </section>`}).join("")}</div>`;
+}
+function axisSlide(i){
+  const a=STRAT[i],ax=AXES_PLAN[i],st=axisStats(i);
+  return `<div class="sl dax1"><div class="st"><div class="bignum">0${i+1}</div><span class="eyebrow">Axe ${i+1} sur 4 · Ce qu'on met en place</span><h1>${esc(a.t)}</h1>
+   <div class="dag"><div class="dap"><span class="dk">${esc(st.k[1])}</span><div class="dav"><b>${st.k[0]}</b></div><span class="dk">${esc(st.v[1])}</span><div class="dav"><b>${st.v[0]}</b></div><span class="dk">Comptes</span><div class="dax-l">${ax.acc.map(logoXs).join("")}</div></div>
+   <div class="dgt">${ax.m.map(([t,d,q],k)=>`<div class="dgr dmi" style="--i:${k}"><span class="axck">${IC2.check}</span><div><b>${esc(t)}</b><span>${esc(d)}</span></div><span class="pill p-com">${esc(q)}</span></div>`).join("")}</div></div></div></div>`;
+}
+
+function planGlobal(){
+  const AVGM=F27.reduce((t,f)=>t+f[4],0)/F27.length;
+  const rows=PLAN.map(p=>{const cons=F27.filter(f=>f[1]===p.id);const mg=cons.reduce((s,f)=>s+f[4],0);const tM=p.obj.marge==="avg"?Math.round(AVGM):(p.obj.marge||0);return {p,e0:cons.length,m0:mg,e1:p.obj.etp||0,m1:tM}});
+  const E0=rows.reduce((t,r)=>t+r.e0,0),E1=rows.reduce((t,r)=>t+r.e1,0),M0=rows.reduce((t,r)=>t+r.m0,0),M1=rows.reduce((t,r)=>t+r.m1,0);
+  const mE=Math.max(...rows.map(r=>Math.max(r.e0,r.e1)))||1, mM=Math.max(...rows.map(r=>Math.max(r.m0,r.m1)))||1;
+  const nDots=E1;
+  const dots=Array.from({length:Math.max(E1,E0)},(_,i)=>`<span class="pdot ${i<E0?"have":"want"}">${PIC.person}</span>`).join("");
+  const bars=(cur,goal,max,fmt)=>`<div class="gb"><span class="gb-t"><i class="gb-h" style="width:${cur/max*100}%"></i><i class="gb-g" style="left:${goal/max*100}%"></i></span><b>${fmt(cur)} → ${fmt(goal)}</b></div>`;
+  const all=[];PLAN.forEach(p=>p.actions.forEach(a=>all.push({p,a,sp:QSPAN(a.q)})));
+  const byQ=[1,2,3,4].map(q=>all.filter(x=>x.sp&&!x.sp[2]&&x.sp[0]===q));
+  const cont=all.filter(x=>x.sp&&x.sp[2]), nod=all.filter(x=>!x.sp);
+  const cnt={};PLAN.forEach(p=>p.profils.forEach(t=>{const k=t.replace(/^Développeur /,"");(cnt[k]=cnt[k]||[]).push(p.id)}));
+  const prof=Object.entries(cnt).sort((a,b)=>b[1].length-a[1].length);
+  const qn=["janv. à mars","avr. à juin","juil. à sept.","oct. à déc."];
+  const item=x=>`<div class="qi">${logoXs(x.p.id)}<span>${esc(x.a.t)}</span>${x.sp&&!x.sp[2]&&x.sp[1]>x.sp[0]?`<em>jusqu'au T${x.sp[1]}</em>`:""}</div>`;
+  return `<section class="pa-hero"><div class="pa-hero-bg"></div>
+    <div class="pa-id"><div><span class="eyebrow">Vue globale · 8 comptes</span><h2>Cap fin 2027</h2></div></div>
+    <div class="pa-kpis">
+      <div class="pk"><span class="pk-l">Consultants</span><div class="pdots">${dots}</div><div class="pk-v"><b>${E0}</b><span>au départ</span><i>→</i><b>${E1}</b><span>fin 2027</span></div></div>
+      <div class="pk"><span class="pk-l">Marge mensuelle</span><div class="mtrack"><i class="m-have" style="width:${M0/M1*100}%"></i><i class="m-goal" style="left:calc(100% - 3px)"></i></div><div class="pk-v"><b>${eur(M0)}</b><span>au départ</span><i>→</i><b>${eur(M1)}</b><span>fin 2027</span></div></div>
+      <div class="pk pk-gap"><span class="pk-l">À aller chercher</span><b class="big">+${E1-E0} ETP</b><span>+${eur(M1-M0)} de marge mensuelle, soit ${eur((M1-M0)*12)} annualisés</span></div>
+    </div></section>
+  <section class="card"><div class="ch"><div class="tt"><span class="num">01</span><h2>Objectifs par compte</h2></div><div class="gt-leg"><span><i class="lg-b"></i>Départ</span><span><i class="lg-g"></i>Objectif</span></div></div><div class="cb">
+    <div class="gtab"><div class="gr gh"><span>Compte</span><span>Consultants</span><span>Marge mensuelle</span><span>À aller chercher</span></div>
+    ${rows.map(r=>`<button class="gr" data-pa="${r.p.id}"><span class="cell-acc">${logoXs(r.p.id)}<b>${esc(ACC[r.p.id].name)}</b></span>${bars(r.e0,r.e1,mE,v=>v)}${bars(r.m0,r.m1,mM,v=>eurK(v))}<span class="gdelta"><b>${r.e1-r.e0>=0?"+":""}${r.e1-r.e0} ETP</b><em>${r.m1-r.m0>=0?"+":""}${eur(r.m1-r.m0)}</em></span></button>`).join("")}
+    <div class="gr gf"><span><b>Total</b></span><span><b>${E0} → ${E1} ETP</b></span><span><b>${eur(M0)} → ${eur(M1)}</b></span><span class="gdelta"><b>+${E1-E0} ETP</b><em>+${eur(M1-M0)}</em></span></div></div>
+  </div></section>
+  <section class="card"><div class="ch"><div class="tt"><span class="num">02</span><h2>Calendrier 2027 : ce qui démarre chaque trimestre</h2></div><span class="pill">${all.length} actions</span></div><div class="cb">
+    <div class="qgrid">${byQ.map((l,i)=>`<div class="qcolx"><div class="qh"><b>T${i+1}</b><span>${qn[i]}</span><em>${l.length}</em></div>${l.map(item).join("")||`<p class="muted">Aucune action</p>`}</div>`).join("")}</div>
+    <div class="qcont"><h3>En continu toute l'année</h3><div class="qwrap">${cont.map(item).join("")}</div></div>
+    ${nod.length?`<div class="qcont"><h3>À dater</h3><div class="qwrap">${nod.map(item).join("")}</div></div>`:""}
+  </div></section>
+  <div class="grid g2">
+   ${card("03","Profils à sourcer en 2027",`<div class="gprof">${prof.map(([t,ids])=>`<div class="gp"><span class="pro">${proIc(t)}${esc(t)}</span><span class="gp-l">${ids.map(logoXs).join("")}</span><em>${ids.length} compte${ids.length>1?"s":""}</em></div>`).join("")}</div>`)}
+   ${card("04","Points de vigilance",`<div class="tiles">${PLAN.filter(p=>p.risques.length).map(p=>`<div class="tile warn"><span class="ti">${PIC.warn}</span><span><b>${esc(ACC[p.id].name)}</b> · ${p.risques.map(esc).join(" · ")}</span></div>`).join("")}</div>`)}
+  </div>`;
+}
+function plan(){
+  const tot=Math.round(PLAN.reduce((s,p)=>s+planFill(p),0)/PLAN.length);
+  const p=PLAN.find(x=>x.id===PA_CUR);
+  return `<div class="phead pa-ph"><div><h1>Plan d'action opérationnel 2027</h1><p>La stratégie traduite en actions, compte par compte. Choisissez un compte : objectif, feuille de route par trimestre, rituel, profils, vigilance et contacts. Plan rempli à ${tot} %.</p></div><button class="playbtn grad" data-deck="${p?8+PLAN.indexOf(p):PA_CUR==="axes"?1:0}" data-kind="plan"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>${p?"Présenter ce compte":PA_CUR==="axes"?"Présenter les 4 axes":"Lancer la présentation"}</button></div>
+  <div class="patabs" role="tablist"><button role="tab" class="patab pglob" data-pa="global" aria-selected="${!p&&PA_CUR!=="axes"}"><span class="gi">${IC.dash}</span><span>Vue globale</span><span class="tring">${miniRing(tot,26)}<em>${tot}</em></span></button><button role="tab" class="patab pglob" data-pa="axes" aria-selected="${PA_CUR==="axes"}"><span class="gi">${IC2.target}</span><span>Par axe</span></button>${PLAN.map(x=>`<button role="tab" class="patab" data-pa="${x.id}" aria-selected="${!!p&&x.id===p.id}">${logoXs(x.id)}<span>${esc(ACC[x.id].name)}</span><span class="tring">${miniRing(planFill(x),26)}<em>${planFill(x)}</em></span></button>`).join("")}</div>
+  ${p?planAcc(p):PA_CUR==="axes"?planAxes():planGlobal()}`;
+}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-pa]");if(!t)return;PA_CUR=t.dataset.pa;document.getElementById("main").innerHTML=plan();initFx();});
+
+/* ---------- Présentations : plan d'action et lecture rapide ---------- */
+function planTotals(){
+  const AVGM=F27.reduce((t,f)=>t+f[4],0)/F27.length;
+  const rows=PLAN.map(p=>{const cons=F27.filter(f=>f[1]===p.id);return {p,e0:cons.length,m0:cons.reduce((s,f)=>s+f[4],0),e1:p.obj.etp||0,m1:p.obj.marge==="avg"?Math.round(AVGM):(p.obj.marge||0)}});
+  const T=k=>rows.reduce((t,r)=>t+r[k],0);
+  return {rows,E0:T("e0"),E1:T("e1"),M0:T("m0"),M1:T("m1")};
+}
+const capKpis=t=>`<div class="stage-kpis"><div><b data-count="${t.E0}">0</b><span>consultants au départ</span></div><div><b data-count="${t.E1}">0</b><span>consultants visés fin 2027</span></div><div><b data-count="${t.M1}" data-fmt="eur">0</b><span>de marge mensuelle visée</span></div></div>`;
+function gapGrid(t){
+  return `<div class="dk-gaps">${t.rows.map(r=>`<div>${logoXs(r.p.id)}<b>${esc(ACC[r.p.id].name)}</b><span>${r.e0} → ${r.e1} ETP</span><em>${r.e1-r.e0>=0?"+":""}${r.e1-r.e0} ETP · ${r.m1-r.m0>=0?"+":""}${eurK(r.m1-r.m0)}</em></div>`).join("")}</div>`;
+}
+function quarterSlide(){
+  const all=[];PLAN.forEach(p=>p.actions.forEach(a=>all.push({p,a,sp:QSPAN(a.q)})));
+  const qn=["janv. à mars","avr. à juin","juil. à sept.","oct. à déc."];
+  return `<div class="qgrid">${[1,2,3,4].map(q=>{const l=all.filter(x=>x.sp&&!x.sp[2]&&x.sp[0]===q);return `<div class="qcolx"><div class="qh"><b>T${q}</b><span>${qn[q-1]}</span><em>${l.length}</em></div>${l.map(x=>`<div class="qi">${logoXs(x.p.id)}<span>${esc(x.a.t)}</span></div>`).join("")||`<p class="muted">Aucune action</p>`}</div>`}).join("")}</div>`;
+}
+function accSlideBody(p){
+  const cons=F27.filter(f=>f[1]===p.id), mg=cons.reduce((s,f)=>s+f[4],0);
+  const AVGM=F27.reduce((t,f)=>t+f[4],0)/F27.length, tM=p.obj.marge==="avg"?Math.round(AVGM):p.obj.marge;
+  return `<div class="dk-acc"><div class="dk-nums"><div><span>Départ</span><b>${cons.length} ETP</b><em>${eur(mg)}</em></div><div><span>Objectif fin 2027</span><b>${p.obj.etp??"?"} ETP</b><em>${tM!=null?eur(tM):"?"}</em></div><div class="g"><span>À aller chercher</span><b>${p.obj.etp!=null?(p.obj.etp-cons.length>=0?"+":"")+(p.obj.etp-cons.length)+" ETP":"?"}</b><em>${tM!=null?(tM-mg>=0?"+":"")+eur(tM-mg):""}</em></div></div>
+    <div class="dk-acts">${p.actions.map(a=>{const sp=QSPAN(a.q);return `<div class="dk-act"><span class="pill ${sp&&sp[2]?"p-acc":"p-com"}">${esc(a.q||"À dater")}</span><span>${esc(a.t)}</span></div>`}).join("")}</div>
+    ${p.risques.length?`<div class="dk-risk">${PIC.warn}<span>${p.risques.map(esc).join(" · ")}</span></div>`:""}</div>`;
+}
+const RP_SEC=[["bilan","Bilan 2026",0],["strat","Stratégie 2027",4],["plan","Plan d'action 2027",6]];
+/* ---------- Présentations v2 ---------- */
+const dRing=(v,t,lab,sub)=>{const p=Math.min(v/t,1.25),r=52,c=2*Math.PI*r;return `<div class="dg"><svg viewBox="0 0 130 130" class="dg-r"><circle cx="65" cy="65" r="${r}" class="b"/><circle cx="65" cy="65" r="${r}" class="f${v>=t?"":" w"}" stroke-dasharray="${c*Math.min(p,1)} ${c}" transform="rotate(-90 65 65)"/></svg><b>${Math.round(v/t*100)} %</b><span class="dg-l">${lab}</span><em>${sub}</em></div>`};
+function dPeople(n0,n1){return `<div class="dpeople">${Array.from({length:Math.max(n0,n1)},(_,i)=>`<span class="${i<n0?"h":"w"}">${PIC.person}</span>`).join("")}</div>`}
+function dBars(t){
+  const mx=Math.max(...t.rows.map(r=>Math.max(r.m0,r.m1)))||1;
+  return `<div class="dbars">${t.rows.map((r,i)=>`<div class="dbr" style="--i:${i}"><span class="dbl">${logoXs(r.p.id)}<b>${esc(ACC[r.p.id].name)}</b></span><span class="dbt"><i class="g" style="width:${r.m1/mx*100}%"></i><i class="h" style="width:${r.m0/mx*100}%"></i></span><span class="dbv"><b>${eurK(r.m0)} → ${eurK(r.m1)}</b><em>${r.e0} → ${r.e1} ETP</em></span></div>`).join("")}</div>
+  <div class="dlg"><span><i class="h"></i>Marge mensuelle au départ</span><span><i class="g"></i>Objectif fin 2027</span></div>`;
+}
+function dQuarter(qs){
+  const all=[];PLAN.forEach(p=>p.actions.forEach(a=>all.push({p,a,sp:QSPAN(a.q)})));
+  const qn=["janv. à mars","avr. à juin","juil. à sept.","oct. à déc."];
+  return `<div class="dq" style="--n:${qs.length}">${qs.map(q=>{const l=all.filter(x=>x.sp&&!x.sp[2]&&x.sp[0]===q);return `<div class="dqc"><div class="dqh"><b>T${q}</b><span>${qn[q-1]}</span><em>${l.length} action${l.length>1?"s":""}</em></div><div class="dqi">${l.map((x,i)=>`<div class="dqa" style="--i:${i}">${logoXs(x.p.id)}<span>${esc(x.a.t)}</span>${x.sp[1]>x.sp[0]?`<em>→ T${x.sp[1]}</em>`:""}</div>`).join("")||`<p>Pas de nouvelle action : on déroule les actions en cours.</p>`}</div></div>`}).join("")}</div>`;
+}
+function dAccount(p,i){
+  const cons=F27.filter(f=>f[1]===p.id), mg=cons.reduce((s,f)=>s+f[4],0);
+  const AVGM=F27.reduce((t,f)=>t+f[4],0)/F27.length, tM=p.obj.marge==="avg"?Math.round(AVGM):p.obj.marge, mx=Math.max(tM||0,mg)*1.05||1;
+  return `<div class="sl dacc"><div class="st"><div class="bignum">${String(i+1).padStart(2,"0")}</div>
+   <div class="dah"><span class="lplate${SQ.includes(p.id)?" sq":""}">${LOGOS[p.id]?`<img src="${LOGOS[p.id]}" alt="">`:""}</span><div><span class="eyebrow">Compte ${i+1} sur ${PLAN.length} · Axe ${p.axe} · ${esc(p.mode)}</span><h1>${esc(ACC[p.id].name)}</h1></div></div>
+   <div class="dag">
+    <div class="dap"><span class="dk">Consultants</span>${dPeople(cons.length,p.obj.etp||0)}<div class="dav"><b>${cons.length}</b><i>→</i><b>${p.obj.etp??"?"}</b><span>ETP fin 2027</span></div>
+      <span class="dk">Marge mensuelle</span><div class="dmt"><i class="h" style="width:${mg/mx*100}%"></i>${tM!=null?`<i class="g" style="left:${tM/mx*100}%"></i>`:""}</div><div class="dav"><b>${eurK(mg)}</b><i>→</i><b>${tM!=null?eurK(tM):"?"}</b></div>
+      ${p.risques.length?`<div class="drk">${PIC.warn}<span>${p.risques.map(esc).join(" · ")}</span></div>`:""}</div>
+    <div class="dgt"><div class="dgh"><span></span>${["T1","T2","T3","T4"].map(q=>`<b>${q}</b>`).join("")}</div>${p.actions.map((a,k)=>{const sp=QSPAN(a.q);return `<div class="dgr" style="--i:${k}"><span class="dgt-t">${esc(a.t)}</span><span class="dgt-b">${sp?`<i class="${sp[2]?"c":""}" style="grid-column:${sp[0]} / ${sp[1]+1}"></i>`:`<em>À dater</em>`}</span></div>`}).join("")}</div>
+   </div></div></div>`;
+}
+function planSlides(){
+  const t=planTotals(), out=[];
+  out.push(`<div class="sl sl-intro"><div class="st"><span class="eyebrow">Alexandre TORRE · Plan d'action opérationnel</span><h1>Plan d'action<br>2027</h1><p>La stratégie traduite en actions, compte par compte.</p>${capKpis(t)}</div><div class="sl-orbit">${orbit(460)}</div></div>`);
+  for(let i=0;i<4;i++) out.push(axisSlide(i));
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">Vue globale · 8 comptes</span><h1>+${t.E1-t.E0} consultants,<br>+${eurK(t.M1-t.M0).replace(" ","\u00a0")} de marge par mois</h1>${dBars(t)}</div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">Calendrier 2027 · Premier trimestre</span><h1>Un T1 chargé</h1>${dQuarter([1])}</div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">Calendrier 2027 · Le reste de l'année</span><h1>T2, T3 et T4</h1>${dQuarter([2,3,4])}</div></div>`);
+  PLAN.forEach((p,i)=>out.push(dAccount(p,i)));
+  out.push(`<div class="sl sl-end"><div class="st"><span class="eyebrow">En résumé</span><h1>${t.E0} → ${t.E1} consultants</h1><p>${eur(t.M0)} → ${eur(t.M1)} de marge mensuelle, soit ${eur((t.M1-t.M0)*12)} de marge annuelle en plus.</p>${capKpis(t)}</div></div>`);
+  return out;
+}
+function rapideSlides(){
+  const t=planTotals(), out=[], qOk=QUALI.filter(q=>q.st==="Validé").length, rate=(mgJan/ca*100);
+  const fmtQ=q=>q.unit==="€"?eurK(q.val)+" / "+eurK(q.target):q.val+" / "+q.target;
+  out.push(`<div class="sl sl-intro"><div class="st"><span class="eyebrow">Alexandre TORRE · Business Manager · Inov Team</span><h1>Bilan 2026,<br>cap 2027</h1><p>L'année écoulée, la stratégie pour 2027 et le plan d'action compte par compte.</p>
+    <div class="stage-kpis"><div><b data-count="${active.length}">0</b><span>ETP en mission</span></div><div><b data-count="${Math.round(mgJan*12)}" data-fmt="eur">0</b><span>de marge annualisée</span></div><div><b data-count="${rate.toFixed(1)}" data-fmt="pct">0</b><span>de taux de marge</span></div></div></div><div class="sl-orbit">${orbit(460)}</div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">01 · Bilan 2026 · Objectifs chiffrés</span><h1>3 objectifs dépassés sur 4</h1><div class="drings">${QUANTI.map(q=>dRing(q.val,q.target,esc(q.t),fmtQ(q)+(q.unit==="€"?"":" "+esc(q.unit)))).join("")}</div></div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">01 · Bilan 2026 · Objectifs qualitatifs</span><h1>${qOk} validés sur ${QUALI.length}</h1><div class="dql">${QUALI.map((q,i)=>`<div class="${q.st==="Validé"?"dq-ok":"dq-wip"}" style="--i:${i}"><span>${q.st==="Validé"?IC2.check:"…"}</span><b>${esc(q.t)}</b><em>${esc(q.axe)}</em></div>`).join("")}</div></div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">01 · Bilan 2026 · Faits marquants</span><h1>L'année en 4 temps forts</h1><div class="dfm">${HIGHLIGHTS.map((h,i)=>{const st=HL_STAT[h.id]||["",""];return `<div style="--i:${i}"><span class="lplate${SQ.includes(h.id)?" sq":""}">${LOGOS[h.id]?`<img src="${LOGOS[h.id]}" alt="">`:""}</span><b class="dfm-s">${esc(st[0])}</b><span class="dfm-u">${esc(st[1])}</span><span class="dfm-t">${esc(h.t)}</span></div>`}).join("")}</div></div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">02 · Stratégie 2027</span><h1>Consolider, puis faire grandir</h1><div class="dax">${STRAT.map((a,i)=>`<div style="--i:${i}"><span class="dax-n">0${i+1}</span><span class="axi">${IC3[AX_IC[i]]}</span><b>${esc(a.t)}</b><span>${esc(a.d)}</span><span class="dax-l">${a.acc.slice(0,4).map(logoXs).join("")}</span></div>`).join("")}</div></div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">02 · Stratégie 2027 · Mouvements de janvier</span><h1>Le portefeuille au 01/01/2027</h1><div class="dmv">${[["in","arkopharma","TMA Octopus","Contrat sur 3 ans"],["in","orange","Romain Algret","Orange via SII"],["in","amadeus","Maxime Carlier","Amadeus via CGI"],["out","amadeus","Salah Bennour","Sortie Amadeus"],["out","eps","Florian Demoulin","Sortie EPS"]].map(([k,id,a,b],i)=>`<div class="${k}" style="--i:${i}"><span class="dmv-s">${k==="in"?"+":"−"}</span>${logoXs(id)}<b>${esc(a)}</b><span>${esc(b)}</span></div>`).join("")}</div><div class="stage-kpis" style="margin-top:28px"><div><b data-count="${F27.length}">0</b><span>consultants au départ</span></div><div><b data-count="${Math.round(mg27*12)}" data-fmt="eur">0</b><span>de marge annualisée</span></div><div><b data-count="${rate27.toFixed(1)}" data-fmt="pct">0</b><span>de taux de marge</span></div></div></div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">03 · Plan d'action 2027</span><h1>+${t.E1-t.E0} consultants à aller chercher</h1>${dBars(t)}</div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">03 · Plan d'action 2027 · Calendrier</span><h1>Un T1 chargé</h1>${dQuarter([1])}</div></div>`);
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">03 · Plan d'action 2027 · Calendrier</span><h1>T2, T3 et T4</h1>${dQuarter([2,3,4])}</div></div>`);
+  out.push(`<div class="sl sl-end"><div class="st"><span class="eyebrow">Cap 2027</span><h1>Merci</h1><p>Consolider l'existant, garder la croissance en rang 2, faire grandir le direct, reprendre des positions.</p>${capKpis(t)}</div><div class="sl-orbit">${orbit(420)}</div></div>`);
+  return out;
+}
+function rapide(){
+  const t=planTotals(), qOk=QUALI.filter(q=>q.st==="Validé").length, quantOk=QUANTI.filter(q=>q.val>=q.target).length;
+  return `<section class="stage"><div class="stage-bg"></div><div class="stage-txt"><span class="eyebrow">Lecture rapide</span><h1>Bilan 2026,<br>cap 2027</h1><p>Tout le bilan, la stratégie et le plan d'action en 10 slides, pour une présentation de 10 minutes.</p>
+    <div class="stage-kpis"><div><b data-count="${active.length}">0</b><span>ETP en mission</span></div><div><b data-count="${t.E1}">0</b><span>ETP visés fin 2027</span></div><div><b data-count="${Math.round(t.M1)}" data-fmt="eur">0</b><span>de marge mensuelle visée</span></div></div>
+    <button class="playbtn" data-deck="0" data-kind="rapide"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Lancer la présentation</button></div>
+    <div class="stage-orbit">${orbit(420)}</div></section>
+  <div class="grid g3 rp">
+    <section class="card rp-c reveal"><div class="ch"><div class="tt"><span class="num">01</span><h2>Bilan 2026</h2></div><button class="lnk" data-deck="1" data-kind="rapide">Présenter</button></div><div class="cb">
+      <div class="rp-big"><b>${quantOk + qOk} / ${QUANTI.length+QUALI.length}</b><span>objectifs atteints ou validés</span></div>
+      <ul class="chk"><li>${active.length} ETP en mission, objectif 10</li><li>${eurK(mgNow)} de marge mensuelle, objectif 30 k€</li><li>5 ouvertures dont 3 contrats cadres</li><li>4 temps forts : PRO BTP, Orange, Docaposte, Arkopharma</li></ul>
+      <button class="lnk" data-go="synthese">Voir la synthèse</button></div></section>
+    <section class="card rp-c reveal" style="--d:90ms"><div class="ch"><div class="tt"><span class="num">02</span><h2>Stratégie 2027</h2></div><button class="lnk" data-deck="4" data-kind="rapide">Présenter</button></div><div class="cb">
+      <div class="rp-big"><b>4 axes</b><span>consolider, puis faire grandir</span></div>
+      <ul class="chk">${STRAT.map(a=>`<li>${esc(a.t)}</li>`).join("")}</ul>
+      <button class="lnk" data-go="strategie">Voir la stratégie</button></div></section>
+    <section class="card rp-c reveal" style="--d:180ms"><div class="ch"><div class="tt"><span class="num">03</span><h2>Plan d'action 2027</h2></div><button class="lnk" data-deck="6" data-kind="rapide">Présenter</button></div><div class="cb">
+      <div class="rp-big"><b>+${t.E1-t.E0} ETP</b><span>et +${eurK(t.M1-t.M0)} de marge mensuelle à aller chercher</span></div>
+      <ul class="chk"><li>${t.E0} → ${t.E1} consultants sur 8 comptes</li><li>${PLAN.reduce((s,p)=>s+p.actions.length,0)} actions datées par trimestre</li><li>Priorités T1 : PRO BTP, Orange, Air France, Kappa, Arkopharma</li></ul>
+      <button class="lnk" data-go="plan">Voir le plan d'action</button></div></section>
+  </div>`;
+}
+
+/* ---------- Mes attentes ---------- */
+// Source : PERIMETRE_ALEXANDRE.xlsx (mensuel 2026) et Fichier stratégique, onglet Fichier clients (janvier 2027)
+const P26=[["Janv.",9800,4175.37,2623.07,3398.42,1],["Févr.",9800,4179.76,2583.51,3328.48,1],["Mars",31356.5,11930.25,2883.6,3821.66,4],["Avr.",37883.5,12491.19,3888.61,5553.62,5],["Mai",39620,9428.94,2749.82,3606.23,5],["Juin",55926,22444.41,2991.75,4026.43,6],["Juil.",65237,23405.05,3448.89,4779.94,7],["Août",56419,21882.4,2968.1,3970.13,8],["Sept.",78764.5,30649.69,3461.65,4806.54,11],["Oct.",101900.5,41280.03,3262.99,4587.1,12],["Nov.",105056,37212.83,3625.6,4587.1,13],["Déc.",94134.5,25479.72,3244.26,4542.85,13]];
+const CUM26={ca:685897.5,mb:244559.64,brut:37731.85,charge:51008.5};
+const J27=[["Damien Cochard","Docaposte","Softeam",380,6900.8,1816],["Jean-Claude Provençal","Kappa Engineering","",550,9988,2270],["Antoine Robin","Orange","Activ Consulting",450,8172,3572],["Brice Martinez","Amadeus","CGI",529,9606.64,3489.64],["Cindy Barbosa","PRO BTP","",550,9988,4878],["Gregory Merlet","Orange","Randstad",442,8026.72,1815.72],["Yann Courbière","Docaposte","Softeam",480,8716.8,2954.8],["Jean Tindel","Docaposte","Softeam",430,7808.8,3448.8],["Lyes Djerada","Amadeus","CGI",440,7990.4,2228.4],["Sébastien Bouton","Docaposte","Softeam",493,8952.88,1688.88],["Andreas Mouzong","Docaposte","Softeam",420,7627.2,2857.2],["Romain Algret","Orange","SII",475,8626,2226],["Maxime Carlier","Amadeus","CGI",450,8172,998.8]];
+const J27T={ca:110576.24,mb:34244.24,prv:684.88};
+// À compléter ensemble : attentes salariales (brut annuel)
+const ATT={fixe:null,variable:null,note:""};
+// Paliers de variable proposés : taux appliqué à toute la marge brute du mois
+const PALIERS=[[0,.02],[40000,.03],[55000,.04],["plan",.05]];
+function tauxPalier(m,M1){let r=.02;for(const [seuil,t] of PALIERS){if(m>=(seuil==="plan"?M1:seuil))r=t;}return r;}
+function attentes(){
+  const t=planTotals(), mb0=J27T.mb, mb1=t.M1, rate=J27T.mb/J27T.ca;
+  const N0=J27.length, mbU=(mb1-mb0)/(t.E1-N0), caU=mbU/rate;
+  const N27=Array.from({length:12},(_,k)=>Math.round(14+14*k/11));
+  const proj=N27.map(n=>mb0+(n-N0)*mbU), mbEnd=proj[11];
+  const mbP=proj.reduce((s,v)=>s+v,0), caP=N27.reduce((s,n)=>s+J27T.ca+(n-N0)*caU,0), mbFlat=mb0*12, varP=mbP*0.02, varPal=proj.reduce((s,v)=>s+v*tauxPalier(v,mb1),0);
+  const coef=CUM26.charge/CUM26.brut, roi=CUM26.mb/CUM26.charge;
+  const M=["Janv.","Févr.","Mars","Avr.","Mai","Juin","Juil.","Août","Sept.","Oct.","Nov.","Déc."];
+  // graphique 2026
+  const W=760,H=230,pl=44,pb=26,bw=(W-pl)/12,mx=Math.max(...P26.map(r=>r[1]));
+  const y=v=>H-pb-(v/mx)*(H-pb-10);
+  const g26=`<svg viewBox="0 0 ${W} ${H}" class="achart" role="img" aria-label="CA et marge brute mensuels 2026">
+   ${[0,.25,.5,.75,1].map(f=>`<line x1="${pl}" x2="${W}" y1="${y(mx*f)}" y2="${y(mx*f)}" class="gl"/><text x="${pl-6}" y="${y(mx*f)+4}" text-anchor="end">${Math.round(mx*f/1000)} k</text>`).join("")}
+   ${P26.map((r,i)=>{const x=pl+i*bw;return `<rect x="${x+bw*.14}" y="${y(r[1])}" width="${bw*.34}" height="${H-pb-y(r[1])}" rx="3" class="b-ca"><title>${r[0]} : CA ${eur(r[1])}</title></rect><rect x="${x+bw*.52}" y="${y(r[2])}" width="${bw*.34}" height="${H-pb-y(r[2])}" rx="3" class="b-mb"><title>${r[0]} : marge ${eur(r[2])}</title></rect><text x="${x+bw/2}" y="${H-8}" text-anchor="middle">${r[0]}</text>`}).join("")}
+   <polyline points="${P26.map((r,i)=>`${pl+i*bw+bw/2},${y(r[4])}`).join(" ")}" class="l-ch"/>
+  </svg>`;
+  // graphique projection 2027
+  const mx2=mbEnd*1.12, y2=v=>H-pb-(v/mx2)*(H-pb-10);
+  const g27=`<svg viewBox="0 0 ${W} ${H}" class="achart" role="img" aria-label="Projection de la marge mensuelle 2027">
+   ${[0,.25,.5,.75,1].map(f=>`<line x1="${pl}" x2="${W}" y1="${y2(mx2*f)}" y2="${y2(mx2*f)}" class="gl"/><text x="${pl-6}" y="${y2(mx2*f)+4}" text-anchor="end">${Math.round(mx2*f/1000)} k</text>`).join("")}
+   <polygon points="${pl+bw/2},${H-pb} ${proj.map((v,i)=>`${pl+i*bw+bw/2},${y2(v)}`).join(" ")} ${pl+11*bw+bw/2},${H-pb}" class="a-pr"/>
+   <polyline points="${proj.map((v,i)=>`${pl+i*bw+bw/2},${y2(v)}`).join(" ")}" class="l-pr"/>
+   <line x1="${pl+bw/2}" x2="${pl+11*bw+bw/2}" y1="${y2(mb0)}" y2="${y2(mb0)}" class="l-fl"/>
+   ${M.map((m,i)=>`<text x="${pl+i*bw+bw/2}" y="${H-8}" text-anchor="middle">${m}</text>`).join("")}
+   <text x="${pl+11*bw+bw/2}" y="${y2(mbEnd)-12}" text-anchor="end" class="lbl">${eurK(mbEnd)} par mois</text>
+   ${proj.map((v,i)=>`<circle cx="${pl+i*bw+bw/2}" cy="${y2(v)}" r="4" class="d-pr"/><text x="${pl+i*bw+bw/2}" y="${y2(v)+18}" text-anchor="middle" class="nlbl">${N27[i]}</text>`).join("")}
+   <text x="${pl+11*bw+bw/2}" y="${y2(mb0)-8}" text-anchor="end" class="lbl2">Sans croissance : ${eurK(mb0)}</text>
+  </svg>`;
+  const exp=ATT.fixe!=null;
+  return `<section class="hero">${SUN}<div><span class="eyebrow">Projection · 2027</span><h1>Construire ensemble l'année 2027</h1><p>Les résultats 2026 de mon périmètre, le portefeuille de départ 2027 et la projection du plan d'action, comme base de notre échange.</p>
+    <div class="hchips"><span class="hchip">${IC2.euro} ${eurK(CUM26.mb)} de marge brute en 2026</span><span class="hchip">${IC.users} ${J27.length} consultants en janvier 2027</span><span class="hchip">${IC2.target} plan atteint : ${eurK(mbP)} de marge en 2027</span></div></div>
+    <div class="hcount"><b>× ${roi.toLocaleString("fr-FR",{maximumFractionDigits:1})}</b><span>de marge générée pour 1 € de coût chargé en 2026</span></div></section>
+  <div class="sechead"><div><h2>2026 : le réel cumulé</h2><p>Source : fichier périmètre Alexandre, de janvier à décembre 2026.</p></div></div>
+  <div class="grid g4">
+    ${kpi("CA cumulé",IC2.euro,eurK(CUM26.ca),eur(CUM26.ca)+" HT sur l'année")}
+    ${kpi("Marge brute cumulée",IC.chart,eurK(CUM26.mb),`${eur(CUM26.mb)}, soit ${(CUM26.mb/CUM26.ca*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} % du CA`)}
+    ${kpi("Coût brut cumulé",IC.users,eurK(CUM26.brut),eur(CUM26.brut)+" de salaire brut")}
+    ${kpi("Coût chargé cumulé",IC.case,eurK(CUM26.charge),`${eur(CUM26.charge)}, soit ${(CUM26.charge/CUM26.mb*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} % de la marge`)}
+  </div>
+  ${card("01","CA et marge brute mois par mois en 2026",`<div class="alg"><span><i class="b-ca"></i>CA HT</span><span><i class="b-mb"></i>Marge brute</span><span><i class="l-ch"></i>Mon coût chargé</span></div>${g26}
+    <div class="split s3"><div><b>${eurK(P26[0][1])} → ${eurK(P26[10][1])}</b><span>de CA mensuel entre janvier et novembre</span></div><div><b>1 → 13</b><span>consultants facturés</span></div><div><b>${eurK(CUM26.mb-CUM26.charge)}</b><span>de marge nette de mon coût chargé</span></div></div>`)}
+  <div class="sechead"><div><h2>Janvier 2027 : mon portefeuille au départ</h2><p>Source : fichier stratégique, onglet Fichier clients.</p></div></div>
+  <div class="grid g3">
+      ${kpi("Marge mensuelle",IC.chart,eurK(J27T.mb),`Taux de marge ${(rate*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} %`)}
+      ${kpi("Marge annualisée",IC2.euro,eurK(J27T.mb*12),`${eurK(J27T.ca*12)} de CA annualisé`)}
+      ${kpi("Prime variable mensuelle",IC2.star,eur(J27T.prv),"2 % de la marge mensuelle")}
+  </div>
+    ${card("02",`${J27.length} consultants en mission`,`<div class="tw"><table class="tb"><thead><tr><th>Consultant</th><th>Client</th><th>Partenaire</th><th class="n">TJM</th><th class="n">CA mensuel</th><th class="n">Marge</th></tr></thead><tbody>${J27.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2]||"Direct")}</td><td class="n">${r[3]} €</td><td class="n">${eur(r[4])}</td><td class="n">${eur(r[5])}</td></tr>`).join("")}</tbody><tfoot><tr><td>Total</td><td></td><td></td><td></td><td class="n">${eur(J27T.ca)}</td><td class="n">${eur(J27T.mb)}</td></tr></tfoot></table></div>`)}
+  <div class="sechead"><div><h2>2027 : projection si le plan d'action est atteint</h2><p>Base : le portefeuille de janvier 2027 du fichier stratégique (${N0} consultants, ${eurK(mb0)} de marge par mois) maintenu sur 12 mois. S'y ajoute la montée en charge du plan d'action, de 14 consultants en janvier à 28 en décembre. Chaque nouveau consultant est valorisé à ${eur(mbU)} de marge et ${eur(caU)} de CA par mois, pour arriver en décembre à l'objectif du plan d'action : ${eurK(mb1)} de marge mensuelle.</p></div></div>
+  <div class="grid g4">
+    ${kpi("Marge brute 2027",IC.chart,eurK(mbP),`contre ${eurK(mbFlat)} sans croissance`)}
+    ${kpi("CA 2027",IC2.euro,eurK(caP),`contre ${eurK(CUM26.ca)} en 2026`)}
+    ${kpi("Marge en plus",IC2.target,"+"+eurK(mbP-mbFlat),"par rapport au maintien du portefeuille")}
+    ${kpi("Variable 2027",IC2.star,eurK(varP),"au taux actuel de 2 % de la marge")}
+  </div>
+  ${card("03","Marge mensuelle 2027",`<div class="alg"><span><i class="l-pr"></i>Plan d'action atteint (nombre de consultants sous chaque point)</span><span><i class="l-fl"></i>Maintien du portefeuille de janvier</span></div>${g27}`)}
+  <div class="sechead"><div><h2>Mes propositions pour 2027</h2><p>Les points que je souhaite aborder avec vous pour accompagner le plan d'action.</p></div></div>
+  <div class="grid g2">
+  ${card("04","Rémunération variable",`<p>Un pourcentage de la marge brute qui évolue avec la croissance du périmètre.</p>
+    <div class="kv"><span>Aujourd'hui</span><div>2 % de la marge brute mensuelle</div></div>
+    <div class="kv"><span>Proposition</span><div>Un taux qui progresse avec la marge générée, modalités à définir ensemble</div></div>
+    <div class="kv"><span>Base 2027</span><div>${eurK(varP)} au taux actuel si le plan est atteint</div></div>`)}
+  ${card("05","Prime d'équipe",`<div class="kv"><span>Condition</span><div>Atteinte de l'objectif de marge du plan d'action</div></div>
+    <div class="kv"><span>Montant</span><div>À définir</div></div>`)}
+  ${card("06","Évolution et formation",`<div class="kv"><span>Évolution</span><div>Perspective d'évolution à construire ensemble en 2027</div></div>
+    <div class="kv"><span>Formation</span><div>Parcours de formation associé</div></div>`)}
+  ${card("07","Moyens",`<div class="kv"><span>Recrutement</span><div>Mobilisation de l'équipe recrutement sur mes besoins</div></div>
+    <div class="kv"><span>Relation client</span><div>Budget déjeuners, événements et présence sur site</div></div>
+    <div class="kv"><span>Conditions</span><div>Véhicule de fonction, télétravail, frais de déplacement</div></div>`)}
+  ${card("08","Reconnaissance",`<p>Déjà en place, à poursuivre en 2027.</p>
+    <div class="kv"><span>Direction</span><div>Point trimestriel résultats et évolution</div></div>
+    <div class="kv"><span>Autonomie</span><div>TJM et négociations sur mes comptes</div></div>
+    <div class="kv"><span>Visibilité</span><div>Résultats partagés en réunion d'équipe</div></div>
+    <div class="kv"><span>Revoyure</span><div>Revue salariale à mi-année</div></div>`)}
+  ${card("09","Rémunération globale",`<p>Je regarde le package global et le net, pas uniquement le fixe.</p>
+    <div class="kv"><span>Fixe actuel</span><div>30 000 € brut annuel</div></div>
+    <div class="kv"><span>Package actuel</span><div>37 000 € brut annuel</div></div>
+    <div class="kv"><span>Coût chargé 2026</span><div>${eur(CUM26.charge)}, soit ${(CUM26.charge/CUM26.mb*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} % de la marge générée</div></div>
+    <div class="kv"><span>Package 2027</span><div>${exp?eur(ATT.fixe):"À définir ensemble"}</div></div>`)}
+  </div>`;
 }
 
 /* ---------- Routeur ---------- */
 let cur="synthese";
-const RENDER={synthese,business,recrutement,qualitatif,transverse,faits,strategie};
+const RENDER={rapide,synthese,business,recrutement,qualitatif,transverse,faits,strategie,plan,attentes};
 function render(){
   nav(cur);
   document.getElementById("crumb").innerHTML=`Bilan 2026 <span>/</span> <b>${esc(VIEWS.find(v=>v[0]===cur)[1])}</b>`;
