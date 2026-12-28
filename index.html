@@ -2300,7 +2300,7 @@ function remuView(){
     </div>`)}
   <section class="azv"><div class="azv-glow"></div>
     <div class="azv-ph"><video src="${VID_REMU}" controls playsinline preload="metadata" aria-label="Charles Aznavour en interview, sur le travail et l'argent"></video></div>
-    <blockquote class="azv-q"><span class="azv-m">«</span><p>Je ne travaillerai pas pour rien.</p><cite>Charles Aznavour</cite></blockquote>
+    <blockquote class="azv-q"><span class="azv-m">«</span><p>Je n'ai pas travaillé pour l'argent.</p><cite>Charles Aznavour</cite></blockquote>
   </section>
   <div class="sechead"><div><h2>Ma proposition pour 2027</h2><p>Fixe maintenu à 30 000 €, variable par paliers de marge brute mensuelle.</p></div></div>
   ${card("07","Sources",`<div class="src"><ul>
@@ -2360,7 +2360,7 @@ function projSlides(){
       <div><em class="pj-tag">Glassdoor · Nice, 1 à 3 ans</em><b>35 à 40 k€</b><span>salaire de base, moyenne 36 k€ · + 10 k€ de rémunération supplémentaire</span></div>
     </div>${src("Captures et liens dans le sous-onglet Rémunération, consultés en décembre 2026.")}</div></div>`);
   // 6 vidéo
-  out.push(`<div class="sl"><div class="st pj-vid"><div class="azv-ph"><video src="${VID_REMU}" controls playsinline preload="metadata" aria-label="Charles Aznavour en interview"></video></div><blockquote class="azv-q" style="max-width:760px"><span class="azv-m" style="color:#fff">«</span><p style="font-size:clamp(40px,5vw,72px)">Je ne travaillerai pas pour rien.</p><cite>Charles Aznavour</cite></blockquote></div></div>`);
+  out.push(`<div class="sl"><div class="st pj-vid"><div class="azv-ph"><video src="${VID_REMU}" controls playsinline preload="metadata" aria-label="Charles Aznavour en interview"></video></div><blockquote class="azv-q" style="max-width:760px"><span class="azv-m" style="color:#fff">«</span><p style="font-size:clamp(40px,5vw,72px)">Je n'ai pas travaillé pour l'argent.</p><cite>Charles Aznavour</cite></blockquote></div></div>`);
   // 7 paliers
   out.push(`<div class="sl"><div class="st"><span class="eyebrow">06 · Ma proposition · Variable par paliers</span><h1>De 2 % à 4 %<br>de la marge du mois</h1>
     <div class="pjs">${PALIERS.map(([sl,t],i)=>`<div style="--h:${36+i*16}%"><b>${(t*100).toLocaleString("fr-FR")} %</b><span>${sl?"dès "+Math.round(sl/1000)+" k€":"aujourd'hui"}</span></div>`).join("")}</div>
