@@ -1198,6 +1198,18 @@ button.gr:hover{background:var(--sunk)}
 .dsim-ax{display:flex;justify-content:space-between;font-size:13px;opacity:.8}
 .dsim .pjk>div.hl{background:#fff;color:#2445F4}
 @media (max-width:900px){.pj-lv{grid-template-columns:repeat(2,minmax(0,1fr))}.pj3{grid-template-columns:minmax(0,1fr)}.pj-vid{flex-direction:column;align-items:flex-start;gap:20px}}
+
+.azv{position:relative;overflow:hidden;border-radius:24px;background:#11163A;color:#fff;display:flex;align-items:center;gap:48px;padding:36px 48px;margin:8px 0 20px}
+.azv-glow{position:absolute;inset:-40%;background:radial-gradient(closest-side at 30% 50%,rgba(6,68,253,.55),transparent 70%),radial-gradient(closest-side at 80% 40%,rgba(194,59,175,.45),transparent 70%);filter:blur(10px);pointer-events:none}
+.azv-ph{position:relative;flex:none;padding:8px;border-radius:28px;background:linear-gradient(160deg,#0644FD,#9A47CC 55%,#C23BAF);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.azv-ph video{display:block;width:230px;aspect-ratio:202/360;border-radius:21px;background:#000}
+.azv-q{position:relative;margin:0;max-width:520px}
+.azv-m{display:block;font-family:var(--font-display);font-size:120px;line-height:.6;color:#C23BAF;opacity:.9}
+.azv-q p{margin:10px 0 18px;font-family:var(--font-display);font-size:clamp(30px,3.6vw,46px);line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.azv-q cite{font-style:normal;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.75;display:flex;align-items:center;gap:12px}
+.azv-q cite::before{content:"";width:36px;height:2px;background:#fff;opacity:.6}
+@media (prefers-reduced-motion:no-preference){.azv-glow{animation:azvglow 12s ease-in-out infinite alternate}@keyframes azvglow{to{transform:translate(6%,-4%) scale(1.08)}}}
+@media (max-width:700px){.azv{flex-direction:column;align-items:flex-start;padding:24px;gap:24px}}
 </style></head>
 <body>
 <div class="app">
@@ -2286,7 +2298,10 @@ function remuView(){
         <div><span>Package annuel</span><b id="simP"></b><em id="simR"></em></div>
       </div>
     </div>`)}
-  <section class="card vidc"><div class="cb"><div class="vid"><figure><video src="${VID_REMU}" controls playsinline preload="metadata" aria-label="Charles Aznavour en interview, sur le travail et l'argent"></video><figcaption>Charles Aznavour : « Je ne travaillerai pas pour rien. »</figcaption></figure></div></div></section>
+  <section class="azv"><div class="azv-glow"></div>
+    <div class="azv-ph"><video src="${VID_REMU}" controls playsinline preload="metadata" aria-label="Charles Aznavour en interview, sur le travail et l'argent"></video></div>
+    <blockquote class="azv-q"><span class="azv-m">«</span><p>Je ne travaillerai pas pour rien.</p><cite>Charles Aznavour</cite></blockquote>
+  </section>
   <div class="sechead"><div><h2>Ma proposition pour 2027</h2><p>Fixe maintenu à 30 000 €, variable par paliers de marge brute mensuelle.</p></div></div>
   ${card("07","Sources",`<div class="src"><ul>
     <li><a href="https://www.glassdoor.fr/Salaires/nice-06-france-ing%C3%A9nieur-d-affaires-it-salaire-SRCH_IL.0,14_IC3030827_KO15,38.htm" target="_blank" rel="noopener">Glassdoor, salaires Ingénieur d'affaires IT à Nice, 1 à 3 ans (déc. 2026)</a></li>
@@ -2345,7 +2360,7 @@ function projSlides(){
       <div><em class="pj-tag">Glassdoor · Nice, 1 à 3 ans</em><b>35 à 40 k€</b><span>salaire de base, moyenne 36 k€ · + 10 k€ de rémunération supplémentaire</span></div>
     </div>${src("Captures et liens dans le sous-onglet Rémunération, consultés en décembre 2026.")}</div></div>`);
   // 6 vidéo
-  out.push(`<div class="sl"><div class="st pj-vid"><video src="${VID_REMU}" controls playsinline preload="metadata" aria-label="Charles Aznavour en interview"></video><div><h1>« Je ne travaillerai<br>pas pour rien. »</h1><p>Charles Aznavour, en interview.</p></div></div></div>`);
+  out.push(`<div class="sl"><div class="st pj-vid"><div class="azv-ph"><video src="${VID_REMU}" controls playsinline preload="metadata" aria-label="Charles Aznavour en interview"></video></div><blockquote class="azv-q" style="max-width:760px"><span class="azv-m" style="color:#fff">«</span><p style="font-size:clamp(40px,5vw,72px)">Je ne travaillerai pas pour rien.</p><cite>Charles Aznavour</cite></blockquote></div></div>`);
   // 7 paliers
   out.push(`<div class="sl"><div class="st"><span class="eyebrow">06 · Ma proposition · Variable par paliers</span><h1>De 2 % à 4 %<br>de la marge du mois</h1>
     <div class="pjs">${PALIERS.map(([sl,t],i)=>`<div style="--h:${36+i*16}%"><b>${(t*100).toLocaleString("fr-FR")} %</b><span>${sl?"dès "+Math.round(sl/1000)+" k€":"aujourd'hui"}</span></div>`).join("")}</div>
