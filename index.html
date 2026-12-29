@@ -1277,6 +1277,37 @@ button.gr:hover{background:var(--sunk)}
 .fpr-n{font-size:12px;margin:12px 0 0}
 .patab.ppart{border-style:dashed}
 @media (max-width:900px){.card .cb.fcp{grid-template-columns:1fr}.fcp-r{grid-template-columns:1fr 1fr 48px}.fcl-c{grid-template-columns:1fr}.fcr-h{display:none}.fcr-r{grid-template-columns:1fr 1fr;row-gap:6px}.fpr-r{grid-template-columns:1fr 60px}.fpr-r .fcp-t,.fpr-r .pill{display:none}}
+
+/* Plan d'action opérationnel */
+.pa-ops .cb{display:flex;flex-direction:column;gap:14px}
+.pao-obj{background:var(--grad);color:#fff;border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;gap:4px}.pao-obj .eyebrow{color:rgba(255,255,255,.8)}.pao-obj b{font-size:17px}
+.pao-h{font-size:14px;margin:8px 0 0;display:flex;align-items:baseline;gap:10px}.pao-h small{font-size:11.5px;font-weight:500;color:var(--faint)}
+.pao-j{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pao-jq{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.pao-jq.on{border-color:var(--brand-1);box-shadow:0 0 0 1px var(--brand-1) inset}
+.pao-jt{display:flex;align-items:baseline;gap:8px}.pao-jt b{font-size:18px}.pao-jt span{font-size:12px;color:var(--muted)}
+.pao-ji{display:flex;gap:8px;font-size:12.5px;line-height:1.4}.pao-ji .axck{transform:scale(.8);flex:none}
+.pao-a{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pao-ai{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:10px 12px}.pao-ai b{display:block;font-size:13px}.pao-ai span{font-size:12px;color:var(--muted)}
+.pax{flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;color:#fff;font-size:11px;font-weight:800}
+.pax0{background:var(--s3)}.pax1{background:var(--brand-1)}.pax2{background:var(--brand-3)}.pax3{background:var(--s4)}.pax4{background:var(--faint)}
+.pao-s{display:flex;flex-direction:column}
+.pao-sh,.pao-sr{display:grid;grid-template-columns:64px minmax(0,2.4fr) minmax(0,1.2fr) 110px;gap:12px;align-items:center;padding:9px 4px;font-size:13px}
+.pao-sh{font-size:11.5px;font-weight:700;color:var(--faint);border-bottom:1px solid var(--line)}
+.pao-sr+.pao-sr{border-top:1px solid var(--line)}
+.pao-w{font-weight:800;font-variant-numeric:tabular-nums}
+.pao-act{display:flex;gap:10px;align-items:flex-start}.pao-act b{display:block;font-weight:600;line-height:1.35}.pao-act em{display:block;font-style:normal;font-size:11.5px;color:var(--muted);margin-top:2px}
+.pao-r{color:var(--muted);font-size:12.5px}
+.pao-st{font:inherit;font-size:12px;font-weight:700;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:5px 12px;cursor:pointer;width:100%}
+.pao-st:hover{border-color:var(--brand-1)}
+.pao-sr.st-fait .pao-st{background:color-mix(in srgb,var(--s3) 15%,var(--surface));color:var(--s3);border-color:var(--s3)}
+.pao-sr.st-fait .pao-act b{text-decoration:line-through;color:var(--muted)}
+.pao-sr.st-decale .pao-st{background:color-mix(in srgb,var(--s4) 15%,var(--surface));color:var(--s4);border-color:var(--s4)}
+.pao-sr.st-abandon{opacity:.55}
+.pao-two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pao-rit{display:grid;grid-template-columns:110px 1fr;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.pao-rit b{font-size:13px}
+.pao-k{display:flex;flex-direction:column;margin-top:8px}.pao-kr{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}
+@media (max-width:900px){.pao-j,.pao-a{grid-template-columns:1fr 1fr}.pao-two{grid-template-columns:1fr}.pao-sh{display:none}.pao-sr{grid-template-columns:56px 1fr;row-gap:6px}.pao-r{grid-column:2}.pao-sr>span:last-child{grid-column:2}}
 </style></head>
 <body>
 <div class="app">
@@ -1903,6 +1934,73 @@ function faits(){
 }
 
 
+
+/* ---------- Plan d'action opérationnel par compte : objectif, jalons, axes, semaines, rituels, indicateurs ---------- */
+const PA_OPS = {
+ "pro-btp":{
+  obj:"5 consultants ou plus et 12 500 € de marge mensuelle fin 2027",
+  jalons:[
+   ["T1","Janvier à mars",["3 chefs de projet placés : 4 consultants avec Merieme","DREI ouverte avec Pierre-Emmanuel Berger","Rdv de rentrée faits à la DREI, la DPAI, la DSC et l'IA Factory"]],
+   ["T2","Avril à juin",["Merieme gardée en direct à la fin du contrat Thalès","DSADI ouverte","Un premier besoin IA identifié à Stella, la DSC ou l'IA Factory","Référencement consolidé avec les achats"]],
+   ["T3","Juillet à septembre",["DIPI ouverte avec Daniel Cukier","Un 5e consultant positionné"]],
+   ["T4","Octobre à décembre",["5 consultants ou plus, 12 500 € de marge mensuelle","Bilan annuel présenté à Stéphane Danthon"]]],
+  axes:[
+   ["Convertir les besoins ouverts","3 chefs de projet à la DSC et à la DGA OR"],
+   ["Ouvrir une direction par trimestre","DREI au T1, DSADI au T2, DIPI au T3"],
+   ["Creuser l'IA grâce à Copilot","Stella, DSC, IA Factory"],
+   ["Sécuriser l'existant et le référencement","Merieme, relations OK, achats"]],
+  sem:[
+   ["04/01","Envoyer les mails de rdv de rentrée : Pierre-Emmanuel Berger (reco Davide), Cyrille Basso, Christine Hénin et Renaud Deconde, Selik Mari (via Marco Gharlisi)","DREI, DPAI, IA Factory, DSC","4 rdv calés avant fin janvier",1],
+   ["04/01","Lancer le sourcing de 2 chefs de projet supplémentaires","Sourcing","3 profils prêts pour le 19/01",0],
+   ["05/01","Sur site : point besoins avec Fanny Odent et Marco Gharlisi","DSC","Fiches de poste des 2 chefs de projet validées",0],
+   ["11/01","Mails de rdv aux relations OK : Pesle, Baccialon, Luce, Royer, et Pascal Desnogues","DREI","5 rdv de rentrée calés",3],
+   ["11/01","Préparer les 3 dossiers de chef de projet","Sourcing","3 dossiers au format Inov Team",0],
+   ["18/01","Positionner un chef de projet auprès de Julien Sandras","DGA OR","Profil présenté pour la DOTS",0],
+   ["19/01","Rencontre : présentation de la candidate chef de projet","DSC, DGA OR","Entretien client obtenu",0],
+   ["25/01","Rdv avec Pierre-Emmanuel Berger, nouveau directeur","DREI","Un besoin DREI remonté",3],
+   ["25/01","Mails de rdv : Vanlerberghe, Olivero, Marchesini, Bigati, Bonfils. Suite du rdv avec Claire Stahr","DSADI","3 rdv calés en février",3],
+   ["01/02","Rdv avec Cyrille Basso. Mails de rdv : Delory, Seux, Tardieu, Lafont, Oddes","DPAI","Rdv tenu et 2 nouveaux rdv calés",1],
+   ["08/02","Rdv IA Factory : quels sujets IA en 2027 ?","IA Factory","Un sujet IA à creuser",2],
+   ["08/02","Rdv avec Selik Mari","DSC","Volume DSC 2027 identifié",1],
+   ["15/02","Rdv trimestriel avec Davide Penna","DTRAN","Recommandations vers la DSADI et la DIPI",3],
+   ["15/02","Préparer avec Lionel Royer la suite de Merieme après Thalès","DREI · Stella","Accord de principe pour un passage en direct",3],
+   ["22/02","Mails de rdv : Daniel Cukier, Tanguy Savina, Sabrina Falk. Mail à Mathilde Pasquet","DIPI, Achats","Rdv calés en mars",1],
+   ["01/03","Rdv avec Emmanuel Guyonnet : suite Copilot, introduction auprès de Franck Schembri","DSADI","Rdv avec Franck Schembri",2],
+   ["08/03","Rdv avec Daniel Cukier","DIPI","Premier contact avec le nouveau directeur",1],
+   ["15/03","Rdv avec Mathilde Pasquet sur le référencement","Achats","Bilan du contrat cadre partagé",3],
+   ["22/03","Relancer tous les rdv non obtenus","Toutes directions","Aucun contact sans réponse depuis 3 semaines",4],
+   ["29/03","Bilan du T1 : jalons, indicateurs, plan du T2","Interne","Plan du T2 prêt",4]],
+  rit:[["Lundi","Mails de rdv envoyés, relances à J+3, J+7 et J+14"],["Mardi matin","Sur site au CTN de Cagnes-sur-Mer"],["Vendredi","Revue du plan : chaque action passe en fait, décalé ou abandonné"],["Fin de mois","Indicateurs mis à jour et point avec chaque consultant"]],
+  kpi:{act:[["Mails de rdv envoyés","12 par mois"],["Rdv obtenus","6 par mois"],["Profils présentés","3 par mois au T1"]],
+       res:[["Consultants en place","4 fin T1, 5 fin T3"],["Marge mensuelle","12 500 € fin 2027"],["Directions ouvertes","1 par trimestre"],["Contacts en relation OK","+3 par trimestre"]]}
+ }
+};
+const PA_ST=[["afaire","À faire"],["fait","Fait"],["decale","Décalé"],["abandon","Abandonné"]];
+function paLoad(id){try{return JSON.parse(localStorage.getItem("pa-ops-"+id)||"{}")}catch(e){return {}}}
+function paSave(id,o){try{localStorage.setItem("pa-ops-"+id,JSON.stringify(o))}catch(e){}}
+function paBlock(id,num){
+  const P=PA_OPS[id]; if(!P) return "";
+  const st=paLoad(id), done=P.sem.filter((x,i)=>st[i]==="fait").length;
+  const axe=i=>`<span class="pax pax${i}">${i<4?i+1:"•"}</span>`;
+  return `<section class="card pa-ops"><div class="ch"><div class="tt"><span class="num">${num}</span><h2>Plan d'action 2027</h2></div><span class="pill p-com">${done}/${P.sem.length} actions T1 faites</span></div><div class="cb">
+    <div class="pao-obj"><span class="eyebrow">Objectif de l'année</span><b>${esc(P.obj)}</b></div>
+    <h3 class="pao-h">Jalons : ce qui doit être vrai en fin de trimestre</h3>
+    <div class="pao-j">${P.jalons.map(([q,p,l],i)=>`<div class="pao-jq${i===0?" on":""}"><div class="pao-jt"><b>${q}</b><span>${esc(p)}</span></div>${l.map(t=>`<div class="pao-ji"><span class="axck">${IC2.check}</span><span>${esc(t)}</span></div>`).join("")}</div>`).join("")}</div>
+    <h3 class="pao-h">Axes</h3>
+    <div class="pao-a">${P.axes.map(([t,d],i)=>`<div class="pao-ai">${axe(i)}<div><b>${esc(t)}</b><span>${esc(d)}</span></div></div>`).join("")}</div>
+    <h3 class="pao-h">T1 semaine par semaine <small>Cliquez sur le statut pour le changer</small></h3>
+    <div class="pao-s"><div class="pao-sh"><span>Semaine</span><span>Action</span><span>Résultat attendu</span><span>Statut</span></div>
+    ${P.sem.map(([w,a,c,r,x],i)=>{const s=st[i]||"afaire",lab=PA_ST.find(z=>z[0]===s)[1];return `<div class="pao-sr st-${s}"><span class="pao-w">${esc(w)}</span><span class="pao-act">${axe(x)}<span><b>${esc(a)}</b><em>${esc(c)}</em></span></span><span class="pao-r">${esc(r)}</span><span><button class="pao-st" data-paid="${id}" data-pai="${i}">${lab}</button></span></div>`}).join("")}</div>
+    <div class="pao-two">
+      <div><h3 class="pao-h">Rituels</h3>${P.rit.map(([d,t])=>`<div class="pao-rit"><b>${esc(d)}</b><span>${esc(t)}</span></div>`).join("")}</div>
+      <div><h3 class="pao-h">Indicateurs du mois</h3>
+        <div class="pao-k"><span class="eyebrow">Activité</span>${P.kpi.act.map(([k,v])=>`<div class="pao-kr"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>
+        <div class="pao-k"><span class="eyebrow">Résultat</span>${P.kpi.res.map(([k,v])=>`<div class="pao-kr"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div></div>
+    </div>
+  </div></section>`;
+}
+document.addEventListener("click",e=>{const b=e.target.closest(".pao-st");if(!b)return;const id=b.dataset.paid,i=+b.dataset.pai,st=paLoad(id),cur=st[i]||"afaire",k=PA_ST.findIndex(z=>z[0]===cur);st[i]=PA_ST[(k+1)%PA_ST.length][0];paSave(id,st);const y=window.scrollY;document.getElementById("main").innerHTML=plan();initFx();window.scrollTo({top:y});});
+
 /* ---------- Fiches clients : identité, proximité, organigramme, rdv, lobbying ---------- */
 // statut : rel = relation régulière, contact = déjà échangé, ident = nommé, pas encore rencontré, web = source publique à valider, todo = à identifier
 // inf : influence sur l'achat (1 faible à 3 forte) · sout : soutien à Inov Team (1 à convaincre, 2 neutre, 3 allié)
@@ -2134,13 +2232,13 @@ function fcGauge(v,sz=132){const r=sz/2-10,c=Math.PI*r;return `<svg class="fcg" 
 function fcNode(x){const [n,r,s]=x;return `<div class="fcn st-${s}"><span class="av sm ${s==="todo"?"":hv(n)}">${s==="todo"?"?":esc(initials(n))}</span><div><b>${esc(n)}</b><span>${esc(r)}</span></div><em>${esc(ST_L[s])}</em></div>`}
 function ficheBlocks(id,n0){
   const f=FICHE[id]; if(!f) return "";
-  const p=proxScore(id), lv=proxLvl(p.total), N=k=>String(n0+k).padStart(2,"0");
+  const p=proxScore(id), lv=proxLvl(p.total), off=PA_OPS[id]?1:0, N=k=>String(n0+k+off).padStart(2,"0");
   const org=f.org.map(l=>`<div class="fco-l"><span class="fco-t">${esc(l.t)}</span>${l.n?`<div class="fco-row">${l.n.map(fcNode).join("")}</div>`:""}${l.g?`<div class="fco-g">${l.g.map(([d,ns])=>`<div class="fco-d"><span class="fco-dh">${esc(d)}</span>${ns.map(fcNode).join("")}</div>`).join("")}</div>`:""}</div>`).join(`<div class="fco-link"></div>`);
   const pl=p.all.filter(x=>x[3]), cell=(i,s)=>pl.filter(x=>x[3]===i&&x[4]===s);
   const mx=[[3,1,"Décideurs à convaincre"],[3,2,"Décideurs neutres"],[3,3,"Sponsors"],[2,1,"Influenceurs à convaincre"],[2,2,"Influenceurs neutres"],[2,3,"Relais"],[1,1,"Utilisateurs à convaincre"],[1,2,"Utilisateurs neutres"],[1,3,"Alliés terrain"]];
   const seenL=new Set();
   const matrix=`<div class="fcm"><span class="fcm-y">Influence sur l'achat</span><div class="fcm-grid">${mx.map(([i,s,t])=>{const ps=cell(i,s).filter(x=>{const k=x[0]+i+s;if(seenL.has(k))return false;seenL.add(k);return true});return `<div class="fcm-c i${i} s${s}"><span class="fcm-ct">${t}</span>${ps.map(x=>`<span class="fcm-p"><span class="av xs ${hv(x[0])}">${esc(initials(x[0]))}</span>${esc(x[0])}</span>`).join("")}</div>`}).join("")}</div><span class="fcm-x">Soutien à Inov Team</span></div>`;
-  return `
+  return `${paBlock(id,String(n0).padStart(2,"0"))}
   <section class="card fc-id"><div class="ch"><div class="tt"><span class="num">${N(0)}</span><h2>Identité du client</h2></div></div><div class="cb">
     <div class="fci">${f.id.map(t=>`<div class="fci-i"><span class="axck">${IC2.check}</span><span>${esc(t)}</span></div>`).join("")}</div>
     <div class="fcs"><span>Sources</span>${f.src.map(([t,u])=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:`<em class="fcs-t">${esc(t)}</em>`).join("")}</div>
