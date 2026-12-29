@@ -1212,6 +1212,7 @@ button.gr:hover{background:var(--sunk)}
 @media (max-width:700px){.azv{flex-direction:column;align-items:flex-start;padding:24px;gap:24px}}
 
 /* Fiches clients */
+.fcbes{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:10px}.fcbes .eyebrow{margin-right:4px}.fcb-i{display:inline-flex;flex-direction:column;background:color-mix(in srgb,var(--s3) 12%,var(--surface));border:1px solid color-mix(in srgb,var(--s3) 35%,transparent);border-radius:10px;padding:6px 12px;font-size:12px;color:var(--muted)}.fcb-i b{font-size:13.5px;color:var(--ink,inherit)}
 .fcmeth{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;background:var(--sunk);border-radius:12px;padding:14px 16px;margin-bottom:10px}.fcmeth p{margin:4px 0 0;font-size:13.5px;line-height:1.5}.fctr{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.fctr span{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 4px;font-size:12.5px;font-weight:600}.fctr b{width:20px;height:20px;border-radius:50%;background:var(--grad);color:#fff;font-size:11px;display:grid;place-items:center}
 .fc-id .cb{display:flex;flex-direction:column;gap:14px}
 .fci{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
@@ -1919,6 +1920,7 @@ const FICHE = {
   dec:2,cible:60,cad:"hebdo",mode:"direct",ref:10,
   meth:"Présence sur site une matinée par semaine. Prise de rdv par mail avec relances 1, 2, 3 : le mail marche mieux que le téléphone. Voir avec Sandrine avant chaque rdv.",
   trame:["Référencement","Recommandation","Bilan 2026 et T1","Perspectives 2027","Nos offres"],
+  bes:[["2 chefs de projet","DSC · Fanny Odent"],["1 chef de projet","DGA OR · Julien Sandras"]],
   org:[
    {t:"Direction des Systèmes d'Information",n:[["Stéphane Danthon","Directeur de la DSI","orga",3,2]]},
    {t:"Rattachés à la direction",n:[["Mathilde Pasquet","Achats IT et formation IT","ident",3,2],["Frédéric Lecanu","Attaché de direction","orga",2,2],["Sabrina Drouet","Stratégie IT","orga",2,2],["Martine Cauhape","Pilotage budget et reporting IT","orga",1,2],["Fabrice Calmon","Maîtrise des risques IT","orga",1,2],["Sandrine Mangino","Assistante de direction DSI et DPAI","orga",1,2]]},
@@ -1930,7 +1932,7 @@ const FICHE = {
     ["IA Factory",[["Christine Hénin","Responsable IA Factory","ident",3,2],["Renaud Deconde","Adjoint IA Factory","ident",2,2]]]
    ]},
    {t:"Directions hors DSI",g:[
-    ["DGA OR · Regard",[["Julien Sandras","Adjoint du DGA et directeur DOTS","rel",3,3],["Emmanuel Girard","Tour de contrôle, plan stratégique","contact",2,2],["Mattéo Urbano","Conseil et pilotage","ident",1,2],["Frédéric Coutard","Directeur général adjoint","orga",3,2],["Laurence Chardin","Conduite du changement","orga",2,2],["Cindy Barbosa","Consultante Inov Team","interne"]]],
+    ["DGA OR · Regard",[["Julien Sandras","Adjoint du DGA et directeur DOTS · 1 besoin de chef de projet","rel",3,3],["Emmanuel Girard","Tour de contrôle, plan stratégique","contact",2,2],["Mattéo Urbano","Conseil et pilotage","ident",1,2],["Frédéric Coutard","Directeur général adjoint","orga",3,2],["Laurence Chardin","Conduite du changement","orga",2,2],["Cindy Barbosa","Consultante Inov Team","interne"]]],
     ["DTRAN · Transformation",[["Davide Penna","Directeur · relais et recommandations","contact",3,3],["Fiona Landaud","Cheffe de projet","orga",2,2],["Yoann Darrocha","Manager","ident",2,2]]],
     ["DASSI · Sécurité SI",[["Zakaria Hadj","Directeur adjoint","orga",3,2]]],
     ["DGD · Gouvernance de la donnée",[["Hélène Serour","Directrice · cible prioritaire","orga",3,2]]]
@@ -1938,7 +1940,7 @@ const FICHE = {
    {t:"DSC · Support client",n:[["Selik Mari","Directeur de la DSC","ident",3,2]],g:[
     ["Équipe de Marco Gharlisi",[["Marco Gharlisi","Contact clé de la direction","contact",3,3],["Brigitte Champenois","Interlocutrice mission","contact",2,3],["Gilles Dupic","À travailler","contact",2,2]]],
     ["Adeline Hadancourt-Despres",[["Adeline Hadancourt-Despres","Rattachée à Selik Mari","ident",2,2]]],
-    ["Rattachées à Selik Mari",[["Florence Duclos","À travailler","contact",2,2],["Fanny Odent","À travailler","contact",2,2]]]
+    ["Rattachées à Selik Mari",[["Florence Duclos","À travailler","contact",2,2],["Fanny Odent","2 besoins de chef de projet","contact",2,3]]]
    ]}],
   rdv:[
    ["Davide Penna","DTRAN","Rdv trimestriel","Trimestriel","Transformation et recommandations vers les directions"],
@@ -1952,10 +1954,11 @@ const FICHE = {
    ["Vanlerberghe, Olivero, Marchesini, Bigati, Bonfils","DSADI","Mail de rdv + relances","T1","Nouveaux contacts DSADI"],
    ["Olivier Oddes","DPAI","Rdv de rentrée","T1","Équipe DSIA, profils data et IA"],
    ["Delory, Seux, Tardieu, Lafont","DPAI","Mail de rdv + relances","T1","Nouveaux contacts DPAI"],
-   ["Julien Sandras","DGA OR","Rdv de rentrée","T1","Remontée de besoins DOTS"],
+   ["Julien Sandras","DGA OR","Positionnement de profils","Janvier","1 besoin de chef de projet à la DOTS"],
    ["Emmanuel Girard","DGA OR","Rdv de rentrée","T1","Tour de contrôle, PMO"],
    ["Selik Mari","DSC","Mail de rdv, via Marco Gharlisi","T1","Rencontrer le directeur de la DSC"],
-   ["Gharlisi, Champenois, Dupic, Odent, Duclos","DSC","Rdv de rentrée","T1","Volume DSC, BA data et IA"],
+   ["Fanny Odent","DSC","Positionnement de profils","Janvier","2 besoins de chef de projet"],
+   ["Gharlisi, Champenois, Dupic, Duclos","DSC","Rdv de rentrée","T1","Volume DSC, BA data et IA"],
    ["Adeline Hadancourt-Despres","DSC","Mail de rdv","T1 à T2","Nouveau contact DSC"],
    ["Christine Hénin et Renaud Deconde","IA Factory","Mail de rdv","T1","Présenter l'offre IA, retour d'expérience Copilot"],
    ["Mathilde Pasquet","Achats","Mail de rdv","T1","Bilan du contrat cadre, référencement"],
@@ -2146,6 +2149,7 @@ function ficheBlocks(id,n0){
   </div></section>
   <section class="card"><div class="ch"><div class="tt"><span class="num">${N(2)}</span><h2>Organigramme</h2></div><div class="fc-leg">${["rel","contact","ident","orga","interne","web","todo"].map(s=>`<span class="st-${s}"><i></i>${ST_L[s]}</span>`).join("")}</div></div><div class="cb"><div class="fco">${org}</div></div></section>
   <section class="card"><div class="ch"><div class="tt"><span class="num">${N(3)}</span><h2>Plan de rendez-vous 2027</h2></div><span class="pill">${f.rdv.length} rdv</span></div><div class="cb">
+    ${f.bes?`<div class="fcbes"><span class="eyebrow">Besoins ouverts</span>${f.bes.map(([b,w])=>`<span class="fcb-i"><b>${esc(b)}</b>${esc(w)}</span>`).join("")}</div>`:""}
     ${f.meth||f.trame?`<div class="fcmeth">${f.meth?`<div><span class="eyebrow">Méthode</span><p>${esc(f.meth)}</p></div>`:""}${f.trame?`<div><span class="eyebrow">Trame de chaque rdv</span><div class="fctr">${f.trame.map((t,i)=>`<span><b>${i+1}</b>${esc(t)}</span>`).join("")}</div></div>`:""}</div>`:""}
     <div class="fcr"><div class="fcr-h"><span>Qui</span><span>Format</span><span>Quand</span><span>Objectif</span></div>${f.rdv.map(([w,d,fm,q,o])=>`<div class="fcr-r"><span class="fcr-w"><span class="av sm ${hv(w)}">${esc(initials(w))}</span><span><b>${esc(w)}</b><em>${esc(d)}</em></span></span><span>${esc(fm)}</span><span><span class="pill ${/T\d/.test(q)?"p-com":"p-acc"}">${esc(q)}</span></span><span>${esc(o)}</span></div>`).join("")}</div>
   </div></section>
