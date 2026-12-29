@@ -1560,7 +1560,9 @@ const PLAN = [
    {t:"Augmentation de 1,3 % obtenue sur les renouvellements de janvier",q:"T1",s:"Fait"},
    {t:"Réussir le démarrage de Maxime Carlier (15/01/2027)",q:"T1",s:"À lancer"},
    {t:"Gérer la sortie de Salah Bennour",q:"T1",s:"À lancer"},
-   {t:"Adresser de nouveaux CBS selon les besoins : Airlines, Next Wave, Hospitality, Airport, Travel Channel",q:"Continu",s:"À lancer"},
+   {t:"Placer +2 sur Speed Boat AI",q:"T1 et T2",s:"À lancer"},
+   {t:"Placer +1 sur Discover (Hospitality)",q:"T3",s:"À lancer"},
+   {t:"Placer +1 sur un autre CBS : Airline, SURF ou Travel Channel",q:"T4",s:"À lancer"},
    {t:"Diversifier les partenaires : SII, Akkodis et Atos en plus de CGI",q:"Continu",s:"À lancer"},
    {t:"Suivre la liste hebdomadaire des besoins rang 1 et rang 2",q:"Continu",s:"En cours"}],
   profils:["Java-Angular","DevOps","QA","PDA","Ingénieur IA"],
@@ -1940,6 +1942,40 @@ function faits(){
 
 /* ---------- Plan d'action opérationnel par compte : objectif, jalons, axes, semaines, rituels, indicateurs ---------- */
 const PA_OPS = {
+ "amadeus":{
+  obj:"+5 consultants et +12 500 € de marge mensuelle fin 2027, en plus des 3 en place · plan actuel : +4, un par trimestre",
+  jalons:[
+   ["T1","Janvier à mars",["+1 sur Speed Boat AI, +2 500 €","Maxime Carlier démarré le 15/01, augmentation de 1,3 % appliquée : base d'environ 7 050 €","Managers de Speed Boat AI et Discover identifiés via les consultants"]],
+   ["T2","Avril à juin",["+1 sur Speed Boat AI : +2 au total, +5 000 €","Besoin Discover (Hospitality) qualifié avec Samir Zennani"]],
+   ["T3","Juillet à septembre",["+1 sur Discover (Hospitality) en septembre : +3 au total, +7 500 €","Un autre CBS ciblé pour le T4 : Airline, SURF ou Travel Channel"]],
+   ["T4","Octobre à décembre",["+1 sur un autre CBS : +4 au total, +10 000 €","Le +5 de l'objectif reste à trouver","Bilan annuel avec Samir Zennani, renouvellements 2028"]]],
+  mois:[
+   ["Janvier",["Démarrage de Maxime Carlier, point à 2 semaines","Besoin Speed Boat AI confirmé avec Samir Zennani","2 profils présentés pour Speed Boat AI"]],
+   ["Février",["Entretiens client sur Speed Boat AI","Manager de Speed Boat AI identifié via Brice Martinez"]],
+   ["Mars",["+1 Speed Boat AI signé","Besoin Discover remonté via Idriss Gasmi et Samir Zennani","Bilan du T1"]]],
+  axes:[
+   ["Speed Boat AI : +2","T1 et T2, avec Brice Martinez et Maxime Carlier en appui"],
+   ["Hospitality, Discover : +1","T3, via Idriss Gasmi et Samir Zennani"],
+   ["Un autre CBS : +1","T4 : Airline, SURF ou Travel Channel"],
+   ["Sécuriser la base et CGI","3 consultants, rdv hebdo avec Samir Zennani"]],
+  sem:[
+   ["04/01","Rdv hebdo avec Samir Zennani : besoin Speed Boat AI et renouvellements à 1,3 %","CGI","Besoin Speed Boat AI confirmé",0],
+   ["11/01","Sourcing pour Speed Boat AI : profils IA avec anglais validé","Sourcing","2 profils prêts",0],
+   ["15/01","Démarrage de Maxime Carlier","Speed Boat AI","Démarrage sans accroc",3],
+   ["18/01","Présenter 2 profils à Samir Zennani pour Speed Boat AI","CGI","Entretiens client obtenus",0],
+   ["29/01","Point à 2 semaines avec Maxime Carlier, à l'agence le vendredi","Speed Boat AI","Retour positif",3],
+   ["01/02","Point avec Brice Martinez : qui pilote Speed Boat AI, quels besoins à venir","Speed Boat AI","Manager identifié",0],
+   ["08/02","Entretiens client Speed Boat AI","Amadeus","1 profil retenu",0],
+   ["15/02","Point avec Lyes Djerada (Hey, Next Wave)","Next Wave","Mission sécurisée",3],
+   ["22/02","Point avec Idriss Gasmi : besoins Discover","Hospitality","Besoin Discover identifié",1],
+   ["01/03","Signature du +1 Speed Boat AI","CGI","Bon de commande",0],
+   ["08/03","Rdv avec Samir Zennani : besoin Discover et autres CBS","CGI","Discover qualifié pour le T3",1],
+   ["15/03","Suivre la liste des besoins CGI sur Airline, SURF, Travel Channel","CGI","Un CBS ciblé pour le T4",2],
+   ["29/03","Bilan du T1 et plan du T2","Interne","Plan du T2 prêt",4]],
+  rit:[["Hebdo","Rdv avec Samir Zennani (CGI) : liste des besoins, positionnement des profils"],["Vendredi","Points consultants à l'agence"],["Mensuel","Point avec chaque consultant"],["Continu","Suivi de la plateforme SURF"]],
+  kpi:{act:[["Rdv avec CGI","1 par semaine"],["Profils présentés","2 par mois"],["Entretiens client obtenus","1 par mois"]],
+       res:[["Consultants en plus des 3 en place","+1 par trimestre, +4 fin T4"],["Marge mensuelle en plus","+2 500 € par trimestre, +10 000 € fin T4"],["Base à maintenir","3 consultants, environ 7 050 €"]]}
+ },
  "orange":{
   obj:"+4 consultants et +10 000 € de marge mensuelle fin 2027, en plus des 3 en place",
   jalons:[
