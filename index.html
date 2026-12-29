@@ -1210,6 +1210,72 @@ button.gr:hover{background:var(--sunk)}
 .azv-q cite::before{content:"";width:36px;height:2px;background:#fff;opacity:.6}
 @media (prefers-reduced-motion:no-preference){.azv-glow{animation:azvglow 12s ease-in-out infinite alternate}@keyframes azvglow{to{transform:translate(6%,-4%) scale(1.08)}}}
 @media (max-width:700px){.azv{flex-direction:column;align-items:flex-start;padding:24px;gap:24px}}
+
+/* Fiches clients */
+.fcmeth{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;background:var(--sunk);border-radius:12px;padding:14px 16px;margin-bottom:10px}.fcmeth p{margin:4px 0 0;font-size:13.5px;line-height:1.5}.fctr{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.fctr span{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 10px 4px 4px;font-size:12.5px;font-weight:600}.fctr b{width:20px;height:20px;border-radius:50%;background:var(--grad);color:#fff;font-size:11px;display:grid;place-items:center}
+.fc-id .cb{display:flex;flex-direction:column;gap:14px}
+.fci{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.fci-i,.fcl-i{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45}
+.fcs{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:12px;color:var(--faint);border-top:1px solid var(--line);padding-top:12px}
+.fcs span{font-weight:700;color:var(--muted)}.fcs-t{font-style:normal;color:var(--muted)}
+.fcs a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent}.fcs a:hover{border-color:currentColor}
+.card .cb.fcp{display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center}.fcp-b{width:100%}
+.fcp-g{display:flex;flex-direction:column;align-items:center;text-align:center;position:relative}
+.fcp-g b{font-size:30px;font-weight:800;margin-top:-44px;letter-spacing:-.02em}
+.fcp-g span{font-size:12px;color:var(--muted);margin-top:6px;max-width:170px}
+.fcg-b,.fcg-f{fill:none;stroke-width:14;stroke-linecap:round}.fcg-b{stroke:var(--sunk)}
+.fcg-f{stroke:url(#fcgrad);stroke:var(--brand-2)}
+.fcp-b{display:flex;flex-direction:column;gap:10px}
+.fcp-r{display:grid;grid-template-columns:200px 1fr 56px;gap:12px;align-items:center;font-size:13px}
+.fcp-r b{text-align:right;font-variant-numeric:tabular-nums}.fcp-r small{color:var(--faint);font-weight:600}
+.fcp-t{height:8px;border-radius:8px;background:var(--sunk);overflow:hidden;display:block}
+.fcp-t i{display:block;height:100%;border-radius:8px;background:var(--grad)}
+.fc-leg{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11.5px;color:var(--muted)}
+.fc-leg span{display:inline-flex;align-items:center;gap:5px}.fc-leg i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.st-orga{--c:var(--faint)}.st-interne{--c:var(--brand-3)}.fcn.st-interne{background:color-mix(in srgb,var(--brand-3) 7%,var(--surface))}.st-rel{--c:var(--s3)}.st-contact{--c:var(--brand-1)}.st-ident{--c:var(--s4)}.st-web{--c:var(--brand-2)}.st-todo{--c:var(--line-2)}
+.fco{display:flex;flex-direction:column;align-items:stretch}
+.fco-l{display:flex;flex-direction:column;align-items:center;gap:10px}
+.fco-t{font-size:11.5px;font-weight:700;color:var(--muted);background:var(--sunk);padding:3px 10px;border-radius:999px}
+.fco-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.fco-link{width:2px;height:22px;margin:6px auto;background:linear-gradient(var(--brand-1),var(--brand-3));opacity:.4;border-radius:2px}
+.fco-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;width:100%}
+.fco-d{border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:8px;background:var(--bg)}
+.fco-dh{font-size:12px;font-weight:800;letter-spacing:.01em}
+.fcn{display:grid;grid-template-columns:auto 1fr;gap:4px 9px;align-items:center;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;padding:8px 10px;min-width:200px;max-width:280px}
+.fco-d .fcn{min-width:0;max-width:none}
+.fcn b{display:block;font-size:13px;line-height:1.25}.fcn div span{display:block;font-size:11.5px;color:var(--muted);line-height:1.3}
+.fcn em{grid-column:1 / -1;font-style:normal;font-size:10.5px;font-weight:700;color:var(--c)}
+.fcn.st-todo{border-style:dashed;border-left-style:solid;background:transparent}.fcn.st-todo .av{background:var(--sunk);color:var(--faint)}
+.fcn.st-todo em{color:var(--faint)}
+.fcr{display:flex;flex-direction:column}
+.fcr-h,.fcr-r{display:grid;grid-template-columns:minmax(180px,1.3fr) 1fr 130px 1.6fr;gap:12px;align-items:center;padding:10px 4px;font-size:13px}
+.fcr-h{font-size:11.5px;font-weight:700;color:var(--faint);border-bottom:1px solid var(--line)}
+.fcr-r+.fcr-r{border-top:1px solid var(--line)}
+.fcr-w{display:flex;gap:9px;align-items:center}.fcr-w b{display:block}.fcr-w em{display:block;font-style:normal;font-size:11.5px;color:var(--muted)}
+.fcl{display:flex;flex-direction:column;gap:18px}
+.fcl-o{background:var(--grad);color:#fff;border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;gap:4px}
+.fcl-o .eyebrow{color:rgba(255,255,255,.8)}.fcl-o b{font-size:16px;line-height:1.35}
+.fcl-c{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;align-items:start}
+.fcl-a h3{font-size:13px;margin:0 0 8px}.fcl-a h3:not(:first-child){margin-top:16px}.fcl-a .fcl-i{margin-bottom:7px}
+.fcl-n{flex:none;width:20px;height:20px;border-radius:50%;background:var(--accent-soft,var(--sunk));color:var(--accent);font-size:11px;font-weight:800;display:grid;place-items:center}
+.fcm{display:grid;grid-template-columns:18px 1fr;grid-template-rows:1fr auto;gap:6px}
+.fcm-y{writing-mode:vertical-rl;transform:rotate(180deg);font-size:11px;font-weight:700;color:var(--faint);text-align:center}
+.fcm-x{grid-column:2;font-size:11px;font-weight:700;color:var(--faint);text-align:center}
+.fcm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.fcm-c{border-radius:10px;padding:8px;min-height:78px;display:flex;flex-direction:column;gap:5px;background:var(--sunk)}
+.fcm-c.s3{background:color-mix(in srgb,var(--s3) 13%,var(--surface))}.fcm-c.s1{background:color-mix(in srgb,var(--s4) 13%,var(--surface))}
+.fcm-c.i3.s3{background:color-mix(in srgb,var(--s3) 24%,var(--surface))}
+.fcm-ct{font-size:10.5px;font-weight:700;color:var(--muted)}
+.fcm-p{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:600;line-height:1.2}
+.av.xs{width:20px;height:20px;font-size:9px;flex:none}
+.fpr{display:flex;flex-direction:column}
+.fpr-r{display:grid;grid-template-columns:minmax(200px,1fr) 2fr 60px 110px;gap:14px;align-items:center;padding:9px 6px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;border-radius:10px}
+.fpr-r:hover{background:var(--sunk)}.fpr-r+.fpr-r{border-top:1px solid var(--line)}
+.fpr-r>b{text-align:right;font-variant-numeric:tabular-nums}.fpr-r .pill{justify-self:start}
+.fpr-tag{font-style:normal;font-size:10.5px;font-weight:700;color:var(--brand-2);background:var(--sunk);padding:2px 7px;border-radius:999px}
+.fpr-n{font-size:12px;margin:12px 0 0}
+.patab.ppart{border-style:dashed}
+@media (max-width:900px){.card .cb.fcp{grid-template-columns:1fr}.fcp-r{grid-template-columns:1fr 1fr 48px}.fcl-c{grid-template-columns:1fr}.fcr-h{display:none}.fcr-r{grid-template-columns:1fr 1fr;row-gap:6px}.fpr-r{grid-template-columns:1fr 60px}.fpr-r .fcp-t,.fpr-r .pill{display:none}}
 </style></head>
 <body>
 <div class="app">
@@ -1835,6 +1901,274 @@ function faits(){
   ${card("06","En janvier 2027",`<div class="jan">${[["in","arkopharma","Démarrage de la TMA Octopus","Contrat sur 3 ans"],["in","orange","Démarrage de Romain Algret","Via SII · le 04/01/2027"],["in","amadeus","Démarrage de Maxime Carlier","Via CGI · le 15/01/2027"],["in","air-france","Simon Semaan","Via Infotel"],["out","amadeus","Sortie de Salah Bennour","Amadeus via CGI"],["out","eps","Sortie de Florian Demoulin","EPS"],["out","pro-btp","Sortie de Cindy Barbosa","PRO BTP"]].map(([t,id,a,b],i)=>`<div class="jn ${t} reveal" style="--d:${i*80}ms"><span class="jb">${t==="in"?"+":"−"}</span>${logoXs(id)}<div><b>${esc(a)}</b><span>${esc(b)}</span></div></div>`).join("")}</div>`)}`;
 }
 
+
+/* ---------- Fiches clients : identité, proximité, organigramme, rdv, lobbying ---------- */
+// statut : rel = relation régulière, contact = déjà échangé, ident = nommé, pas encore rencontré, web = source publique à valider, todo = à identifier
+// inf : influence sur l'achat (1 faible à 3 forte) · sout : soutien à Inov Team (1 à convaincre, 2 neutre, 3 allié)
+const PARTS = {
+ "softeam":{name:"Softeam",via:"docaposte",logo:"softeam"},
+ "atos":{name:"Atos",via:"air-france",logo:"atos"},
+ "sii":{name:"SII",via:"orange",logo:null,only:["Romain Algret"]}
+};
+const ST_L={rel:"Relation OK",contact:"À travailler",ident:"Nouveau, à contacter",orga:"Dans l'organigramme",web:"Source publique",todo:"À identifier",interne:"Consultant Inov Team"};
+const CAD={hebdo:20,bimensuel:16,mensuel:12,bimestriel:8,trimestriel:5,aucun:0};
+const FICHE = {
+ "pro-btp":{
+  id:["Premier groupe de protection sociale du BTP, DSI au CTN de Cagnes-sur-Mer","DSI dirigée par Stéphane Danthon : DPAI, DREI, DSADI, DIPI, IA Factory, plus les directions rattachées","Hors DSI : DGA OR (Regard), D2SC, DTRAN (projet Stella), DASSI, DGD","Contrat cadre et référencement DSI obtenus en 2026 · concurrent Abylsen en plateau sur Interlocution"],
+  src:[["Fichier stratégique, plan de rdv à jour",null],["Organigrammes internes PRO BTP, juin 2024",null]],
+  dec:2,cible:60,cad:"hebdo",mode:"direct",ref:10,
+  meth:"Présence sur site une matinée par semaine. Prise de rdv par mail avec relances 1, 2, 3 : le mail marche mieux que le téléphone. Voir avec Sandrine avant chaque rdv.",
+  trame:["Référencement","Recommandation","Bilan 2026 et T1","Perspectives 2027","Nos offres"],
+  org:[
+   {t:"Direction des Systèmes d'Information",n:[["Stéphane Danthon","Directeur de la DSI","orga",3,2]]},
+   {t:"Rattachés à la direction",n:[["Mathilde Pasquet","Achats IT et formation IT","ident",3,2],["Frédéric Lecanu","Attaché de direction","orga",2,2],["Sabrina Drouet","Stratégie IT","orga",2,2],["Martine Cauhape","Pilotage budget et reporting IT","orga",1,2],["Fabrice Calmon","Maîtrise des risques IT","orga",1,2],["Sandrine Mangino","Assistante de direction DSI et DPAI","orga",1,2]]},
+   {t:"Directions de la DSI",g:[
+    ["DREI · Rénovation informatique",[["Davide Penna","Rdv trimestriel · relais et recommandations","contact",3,3],["Michel Gauthier","Directeur","orga",3,2],["Pierre-Emmanuel Berger","Directeur adjoint · reco Davide","ident",3,2],["Pierre-Nicolas Pesle","Outils connexes","rel",2,3],["David Baccialon","Outils commerciaux","rel",2,3],["Benoît Luce","Référentiels, GED, workflow","rel",2,3],["Lionel Royer","Vérification et validation · équipe de Merieme","rel",2,3],["Pascal Desnogues","À travailler","contact",2,2],["Olivier Fischer","Migration","ident",2,2],["Stéphane Rossi","Solution acquise","ident",2,2],["Yannick Bouyssou","Chargé de mission RTE","ident",1,2],["Merieme Sossey","Consultante Inov Team","interne"]]],
+    ["DPAI · Projets applicatifs",[["Cyrille Basso","Directeur · a répondu rdv","contact",3,3],["Olivier Oddes","Équipe DSIA","contact",2,2],["Bruno Delory","Organisation coordination pilotage","ident",2,2],["Cyril Seux","Entrepôt de données · suivi Sandrine","ident",2,2],["Damien Tardieu","Design Authority IT · reco Davide","ident",2,2],["Julien Lafont","Fondations IT","ident",2,2],["Philippe Guiraud","Conseil et pilotage · suivi Sandrine","orga",2,2]]],
+    ["DSADI · Support applicatif et dev",[["Emmanuel Guyonnet","Développements · programme Copilot","contact",3,3],["Claire Stahr","Référentiels et compta · rdv le 04/11/2026","contact",2,3],["Véronique Vanlerberghe","Évènements","ident",2,2],["Nicolas Olivero","Patrimoine applicatif métier","ident",2,2],["Xavier Marchesini","Patrimoine applicatif transverse","ident",2,2],["Sylvain Bigati","Qualification","ident",2,2],["Edouard Bonfils","Retraite 2","ident",1,2],["Patrick Leboucher","Directeur · suivi Sandrine","orga",3,2],["Franck Schembri","Directeur adjoint · pas de réponse","orga",3,1],["Sébastien Cazalet","SI Retraite complémentaire","orga",2,2]]],
+    ["DIPI · Infrastructures et production",[["Nicolas Bender","Directeur adjoint · pas de réponse","orga",3,1],["Christophe Vouillon","Architecture performances outils","ident",2,1],["Tanguy Savina","Organisation · point achats","ident",2,2],["Jean-Laurent Girod","Système et infrastructure","ident",2,2],["Laurent Mirabel","Sécurité opérationnelle","ident",2,2],["David Michaud","IT System Storage","ident",1,2],["Marc Bamberger","Conseil et pilotage","ident",1,2],["Sabrina Falk","DevOps","contact",2,2]]],
+    ["IA Factory",[["Christine Hénin","Responsable IA Factory","ident",3,2]]]
+   ]},
+   {t:"Directions hors DSI",g:[
+    ["D2SC · Support client",[["Marco Gharlisi","Contact clé de la direction","contact",3,3],["Brigitte Champenois","Interlocutrice mission","contact",2,3],["Gilles Dupic","À travailler","contact",2,2],["Fanny Odent","À travailler","contact",2,2],["Florence Duclos","À travailler","contact",2,2]]],
+    ["DGA OR · Regard",[["Julien Sandras","Directeur DOTS","rel",3,3],["Emmanuel Girard","Tour de contrôle, plan stratégique","contact",2,2],["Mattéo Urbano","Conseil et pilotage","ident",1,2],["Frédéric Coutard","Directeur général adjoint","orga",3,2],["Laurence Chardin","Conduite du changement","orga",2,2],["Cindy Barbosa","Consultante Inov Team","interne"]]],
+    ["DTRAN · Projet Stella",[["Nathalie Vitale","Directrice","orga",3,2],["Fiona Landaud","Cheffe de projet","orga",2,2],["Yoann Darrocha","Manager projet Stella","ident",2,2]]],
+    ["DASSI · Sécurité SI",[["Zakaria Hadj","Directeur adjoint","orga",3,2]]],
+    ["DGD · Gouvernance de la donnée",[["Hélène Serour","Directrice · cible prioritaire","orga",3,2]]]
+   ]}],
+  rdv:[
+   ["Davide Penna","DREI","Rdv trimestriel","Trimestriel","Recommandations vers la DREI et la DPAI"],
+   ["Cyrille Basso","DPAI","Mail de rdv, point de rentrée","T1","Caler le rdv accepté, ou via Sandrine Mangino"],
+   ["Pierre-Emmanuel Berger","DREI","Mail, reco Davide","T1","Ouvrir la DREI par la direction adjointe"],
+   ["Pesle, Baccialon, Luce, Royer","DREI","Rdv de rentrée","T1","Entretenir les relations OK, besoins 2027"],
+   ["Pascal Desnogues","DREI","Rdv de rentrée","T1","Relation à travailler"],
+   ["Fischer, Rossi, Bouyssou","DREI","Mail de rdv + relances","T1","Nouveaux contacts DREI"],
+   ["Emmanuel Guyonnet","DSADI","Rdv de rentrée","T1","Suite Copilot, relais vers Franck Schembri"],
+   ["Claire Stahr","DSADI","Suite du rdv du 04/11/2026","T1","Besoins référentiels et compta"],
+   ["Vanlerberghe, Olivero, Marchesini, Bigati, Bonfils","DSADI","Mail de rdv + relances","T1","Nouveaux contacts DSADI"],
+   ["Olivier Oddes","DPAI","Rdv de rentrée","T1","Équipe DSIA, profils data et IA"],
+   ["Delory, Seux, Tardieu, Lafont","DPAI","Mail de rdv + relances","T1","Nouveaux contacts DPAI"],
+   ["Julien Sandras","DGA OR","Rdv de rentrée","T1","Remontée de besoins DOTS"],
+   ["Emmanuel Girard","DGA OR","Rdv de rentrée","T1","Tour de contrôle, PMO"],
+   ["Gharlisi, Champenois, Dupic, Odent, Duclos","D2SC","Rdv de rentrée","T1","Volume D2SC, BA data et IA"],
+   ["Christine Hénin","IA Factory","Mail de rdv","T1","Présenter l'offre IA, retour d'expérience Copilot"],
+   ["Mathilde Pasquet","Achats","Mail de rdv","T1","Bilan du contrat cadre, référencement"],
+   ["Vouillon, Savina, Girod, Mirabel, Michaud, Bamberger","DIPI","Mail de rdv + relances","T1 à T2","Ouvrir la DIPI"],
+   ["Michel Gauthier","DREI","Rdv de direction","T2","Ouvrir la DREI au niveau direction"],
+   ["Nathalie Vitale","DTRAN","Rdv","T2","Projet Stella après la sortie du contrat Thalès"],
+   ["Hélène Serour","DGD","Rdv découverte","T3","Gouvernance de la donnée, profils data"],
+   ["Stéphane Danthon","DSI","Rdv de compte","T4","Bilan annuel du contrat cadre"]],
+  lob:{obj:"Devenir le partenaire de référence de la DSI en direct, une direction ouverte par trimestre",
+   lev:["Relations OK à la DREI : Pesle, Baccialon, Luce, Royer, et Merieme en place","Davide Penna recommande Inov Team vers la DREI et la DPAI","Cyrille Basso a accepté un rdv","Contrat cadre signé et formation Copilot livrée avec Emmanuel Guyonnet","Christine Hénin dirige l'IA Factory : porte d'entrée pour l'offre IA","Sandrine couvre Patrick Leboucher, Philippe Guiraud et Cyril Seux"],
+   act:["Activer les recommandations de Davide Penna : Pierre-Emmanuel Berger puis Michel Gauthier","Transformer le oui de Cyrille Basso en rdv de rentrée pour ouvrir la DPAI","Présenter l'offre IA à Christine Hénin (IA Factory) avec le retour d'expérience Copilot","Passer par Emmanuel Guyonnet pour atteindre Franck Schembri à la DSADI","Voir Mathilde Pasquet (achats) pour consolider le référencement","Entrer à la DIPI par Tanguy Savina et Sabrina Falk, faute de réponse de Nicolas Bender","Sortir du contrat Thalès au T2 et se positionner sur Stella auprès de Nathalie Vitale","Remonter jusqu'à Stéphane Danthon avec un bilan chiffré du contrat cadre"]}},
+ "orange":{
+  id:["Campus Orange Sophia : plus de 530 collaborateurs (Orange Business, Orange Grand Sud-Est, Orange Innovation)","Départements suivis : Data IA, CHFY, DFY et PFS","Data IA en direct, partenaires rang 2 : Atos, Ausy, Squad, SII · consultants portés via Activ Consulting, Randstad et SII"],
+  src:[["Fichier stratégique, plan de rdv à jour",null],["Campus Orange Sophia","https://www.lejournaldesentreprises.com/breve/un-nouveau-site-pour-le-campus-orange-sophia-2062867"],["Bruno Zerbib, CTIO","https://www.orange.com/en/press-release/bruno-zerbib-is-appointed-chief-technology-amp-innovation-officer-of-the-orange-group-233708"],["Usman Javaid, Chief AI Officer","https://www.orange.com/en/press-release/orange-nomme-usman-javaid-chief-ai-officer-pour-accelerer-la-creation-de-valeur-par-lintelligence-artificielle-479159-479159"]],
+  dec:2,cible:12,cad:"bimensuel",mode:"direct",ref:5,
+  meth:"Sur site une demi-journée par semaine et 2 fois par mois en rdv. Rapprochement avec les partenaires rang 2.",
+  org:[
+   {t:"Groupe",n:[["Bruno Zerbib","Chief Technology and Innovation Officer","web"],["Usman Javaid","Chief AI Officer","web"]]},
+   {t:"Départements à Sophia",g:[
+    ["CHFY",[["Stéphane Pierronne","Manager et directeur de projet · rdv bimensuel","rel",3,3],["Jennylee","Cheffe de projet","contact",2,2],["Jason Leo","Consultant Inov Team · IDEAL","interne"],["Gregory Merlet","Consultant Inov Team · DC","interne"]]],
+    ["Data IA",[["Serge Gallego","À travailler","contact",3,2],["Antoine Robin","Consultant Inov Team · PNS","interne"],["Romain Algret","Consultant Inov Team · via SII, janvier","interne"]]],
+    ["DFY",[["Valentin Clerisse","À travailler","contact",2,2]]],
+    ["DTOF / PFS",[["Sébastien Ebersviller","Échanges candidats 2026","contact",2,3],["Sébastien Gillet","Échanges candidats 2026","contact",2,3]]],
+    ["Nouveau département S2",[["Responsable","À identifier","todo"]]]
+   ]}],
+  rdv:[["Stéphane Pierronne","CHFY","Rdv bimensuel","Bimensuel","Démarrage Romain Algret, +1 Data IA"],["Serge Gallego","Data IA","Rdv de rentrée","T1","Faire le +1 chez Data IA"],["Valentin Clerisse","DFY","Rdv de rentrée","T1","Ouvrir le DFY"],["Ebersviller et Gillet","PFS","Rdv sur site","T2","Besoins PFS"],["Atos, Ausy, Squad, SII","Partenaires","Rdv partenaires","Mensuel","Accès rang 2 aux besoins Orange"],["Responsable nouveau département","À identifier","Rdv découverte","T3","Ouvrir un département au S2"]],
+  lob:{obj:"Faire de Stéphane Pierronne le relais d'Inov Team vers Data IA, DFY et un nouveau département",
+   lev:["4 consultants en place en janvier : Antoine Robin, Gregory Merlet, Jason Leo, Romain Algret","Relation bimensuelle avec Stéphane Pierronne","Feedbacks candidats structurés, appréciés côté PFS"],
+   act:["Réussir le démarrage de Romain Algret et en faire une référence interne","Rencontrer Serge Gallego pour tenter le +1 chez Data IA","Ouvrir le DFY avec Valentin Clerisse","Demander à Stéphane Pierronne une introduction vers un nouveau département","Garder les partenaires rang 2 informés des profils disponibles"]}},
+ "amadeus":{
+  id:["Principal centre de R&D d'Amadeus à Sophia Antipolis","CBS adressés via CGI : Next Wave, Airlines, Hospitality, Travel Channel, et la plateforme SURF","Accès rang 2 via CGI, en consulting"],
+  src:[["Fichier stratégique, plan de rdv à jour",null],["Sylvain Roy, CTO et président d'Amadeus France","https://amadeus.com/fr/newsroom/communique-presse/amadeus-nomme-sylvain-roy-president-damadeus-france-a-la-suite-du-depart-de-denis-lacroix"]],
+  dec:1,cible:8,cad:"hebdo",mode:"rang2",ref:5,
+  meth:"Rdv hebdomadaire avec CGI. Proximité avec Samir Zennani, renouvellements et négociation anticipés pour janvier.",
+  org:[
+   {t:"Groupe",n:[["Sylvain Roy","CTO · président d'Amadeus France","web"]]},
+   {t:"Partenaire rang 1",n:[["Samir Zennani","CGI · rdv hebdo sur tous les CBS","rel",3,3]]},
+   {t:"Centres de services (CBS)",g:[
+    ["Next Wave",[["Manager CBS","À identifier","todo"]]],["Airlines",[["Manager CBS","À identifier","todo"]]],["Hospitality",[["Manager CBS","À identifier","todo"]]],["Travel Channel",[["Manager CBS","À identifier","todo"]]],["SURF",[["Achats","Plateforme d'appels d'offres","todo"]]],
+    ["Consultants Inov Team",[["Brice Martinez","Consultant","interne"],["Lyes Djerada","Consultant","interne"],["Maxime Carlier","Démarrage le 15/01/2027","interne"]]]
+   ]}],
+  rdv:[["Samir Zennani","CGI","Rdv hebdo","Hebdo","Besoins des CBS, positionnement profils"],["Samir Zennani","CGI","Rdv de négociation","T1","Renouvellements et négociation de janvier"],["Managers CBS","Amadeus","Rdv découverte via CGI","T2","Connaître les besoins par CBS"],["SII, Akkodis, Atos","Partenaires","Rdv partenariat","T1 à T2","Diversifier l'accès à Amadeus"]],
+  lob:{obj:"Sécuriser CGI et ouvrir une deuxième voie d'accès à Amadeus",
+   lev:["Relation hebdo avec Samir Zennani","Consultants en place qui connaissent les CBS","Viviers Java-Angular, DevOps, QA, PDA, Ingénieur IA"],
+   act:["Anticiper les renouvellements et la négociation de janvier avec Samir Zennani","Cartographier les managers CBS grâce aux consultants en place","Ouvrir SII ou Akkodis comme deuxième voie d'accès","Préparer des profils avec un anglais validé"]}},
+ "docaposte":{
+  id:["Filiale numérique du Groupe La Poste","Fatima Berral PDG depuis le 1er novembre 2026","Accès via Softeam et LBC · départements : Innovation (Wallet), ID360, Test et Validation"],
+  src:[["Fichier stratégique, plan de rdv à jour",null],["Nomination de Fatima Berral","https://www.lapostegroupe.com/en/news/fatima-berral-appointed-chief-executive-officer-of-docaposte-and-deputy-managing-director-of-la-poste-groupes-consumer-and-digital-business-line"]],
+  dec:1,cible:6,cad:"hebdo",mode:"rang2",ref:5,
+  meth:"Rdv hebdomadaire avec Softeam. Proximité avec Matthieu Fossat, anticipation de janvier. Points de synchro avec les managers Docaposte.",
+  org:[
+   {t:"Docaposte",n:[["Fatima Berral","PDG de Docaposte","web"]]},
+   {t:"Partenaire rang 1",n:[["Matthieu Fossat","Softeam · rdv hebdo","rel",3,3]]},
+   {t:"Départements",g:[
+    ["Innovation",[["Valérie Bruna","Point de synchro à travailler","contact",3,2],["Damien Cochard","Consultant Inov Team · Wallet","interne"]]],
+    ["Test et Validation",[["Pierre Monfort","Point de synchro à travailler","contact",2,2]]],
+    ["ID360",[["Yann Courbière","Consultant Inov Team","interne"]]],
+    ["Autres consultants",[["Jean Tindel","Consultant Inov Team","interne"],["Andreas Mouzong","Consultant Inov Team","interne"],["Sébastien Bouton","Consultant Inov Team","interne"]]]
+   ]}],
+  rdv:[["Matthieu Fossat","Softeam","Rdv hebdo","Hebdo","Besoins, 3 nouveaux placements en 2027"],["Valérie Bruna","Innovation","Point de synchro","T1","Besoins Innovation et Wallet"],["Pierre Monfort","Test et Validation","Point de synchro","T1","Besoins QA"],["Consultants en place","Docaposte","Point mensuel","Mensuel","Sécuriser les 6 consultants"]],
+  lob:{obj:"Passer de fournisseur de Softeam à partenaire connu des managers Docaposte",
+   lev:["6 consultants en place, premier compte en marge","Relation hebdo avec Matthieu Fossat","Managers identifiés : Valérie Bruna, Pierre Monfort"],
+   act:["Mettre en place des points de synchro avec Valérie Bruna et Pierre Monfort","Anticiper les renouvellements de janvier avec Matthieu Fossat","Suivre les arbitrages de la nouvelle direction Docaposte"]}},
+ "air-france":{
+  id:["Site informatique de Valbonne, en synergie avec Toulouse et Amsterdam","11 consultants Inov Team sur le compte, aucun sur mon portefeuille","Accès rang 2 : CGI, Infotel, Atos, LBC · TOEIC supérieur à 850"],
+  src:[["Fichier stratégique, plan de rdv à jour",null],["Site de Valbonne","https://corporate.airfrance.com/fr/node/1186"]],
+  dec:1,cible:6,cad:"hebdo",mode:"rang2",ref:5,
+  meth:"Relation rang 2 et sourcing. Rdv toutes les 3 semaines avec Atos, rdv hebdo avec la MDC CGI.",
+  org:[
+   {t:"Site de Valbonne",n:[["Olivier du Merle","Directeur du centre informatique (article ancien, à valider)","web"]]},
+   {t:"Partenaires rang 1",g:[
+    ["MDC CGI",[["Alexis Goarant","Rdv hebdo","rel",3,3]]],
+    ["MDC Atos",[["Max Chazarra","À travailler","contact",3,3],["Pascal Estanguet","Atos","contact",2,2],["Océane Piazza","Atos","contact",2,2]]],
+    ["Infotel",[["Simon Semaan","Consultant Inov Team · janvier","interne"]]],
+    ["LBC",[["Interlocuteur","À identifier","todo"]]]
+   ]}],
+  rdv:[["Alexis Goarant","MDC CGI","Rdv hebdo","Hebdo","Besoins Java-Angular, Scrum Master"],["Max Chazarra","MDC Atos","Rdv de rentrée","T1","Premier consultant sur mon portefeuille"],["Ressource manager Atos","Atos","Rdv toutes les 3 semaines","Continu","Besoins ouverts"],["LBC","Partenaire","Rdv découverte","T2","Voie d'accès supplémentaire"]],
+  lob:{obj:"Placer un premier consultant sur mon portefeuille via CGI ou Atos",
+   lev:["Rdv hebdo avec Alexis Goarant (MDC CGI)","11 consultants Inov Team sur le compte","Simon Semaan démarre via Infotel"],
+   act:["Préparer des profils Java-Angular avec TOEIC validé","Pousser les profils chaque semaine auprès d'Alexis Goarant","Relancer la relation avec Max Chazarra à la rentrée"]}},
+ "eps":{
+  id:["Leader de la télésurveillance en France, filiale du Crédit Mutuel","Marques Homiris et Protection 24","Contrat cadre et référencement DSI en direct"],
+  src:[["Fichier stratégique, plan de rdv à jour",null],["Dirigeants EPS","https://www.lejournaldesentreprises.com/entreprise/euro-protection-surveillance"]],
+  dec:2,cible:6,cad:"bimestriel",mode:"direct",ref:10,
+  meth:"Rdv tous les 2 mois et une venue sur site par mois. Rester en proximité, staffer le CPM, sourcing Java.",
+  org:[
+   {t:"Direction",n:[["François Haessler","Président","web"],["Frédéric Forriar","Directeur général délégué","web"]]},
+   {t:"DSI",n:[["CTO","Interlocuteur direct","contact",3,3]]},
+   {t:"Équipes",g:[
+    ["Analyse et Développement",[["Cédric Hornecker","Responsable Analyse et Dev · à travailler","contact",3,2]]],
+    ["Recrutement",[["Marie Dagens","Chargée de recrutement · à travailler","contact",2,3]]],
+    ["Consultant",[["Florian Demoulin","Consultant Inov Team · sortie","interne"]]]
+   ]}],
+  rdv:[["Cédric Hornecker","Analyse et Dev","Rdv sur site","Tous les 2 mois","2 développeurs Java Microservices, staffer le CPM"],["Marie Dagens","Recrutement","Venue sur site","Mensuel","Besoins ouverts"],["CTO","DSI","Rdv de compte","T2","Bilan après la sortie de Florian"]],
+  lob:{obj:"Reprendre une position après la sortie de Florian Demoulin",
+   lev:["Contrat cadre en place","Bonne fin de mission de Florian Demoulin"],
+   act:["Staffer le CPM","Présenter 2 profils Back End Java Microservices au T2","Garder le lien avec le CTO par un rdv de compte"]}},
+ "kappa":{
+  id:["Éditeur de logiciels pour l'exploration et la production pétrolière, fondé en 1987","Centre de développement principal à Sophia, siège à Paris","Stack React et C#"],
+  src:[["Fichier stratégique, plan de rdv à jour",null],["Kappa Engineering, Pôle Avenia","https://annuaire.pole-avenia.com/en/adherent/kappa-engineering"]],
+  dec:2,cible:5,cad:"bimensuel",mode:"direct",ref:5,
+  meth:"Sur site 2 fois par mois. Rdv tous les 2 mois et une venue sur site par mois.",
+  org:[
+   {t:"Direction",n:[["Olivier Houzé","CEO","web"]]},
+   {t:"Direction Sophia",n:[["Olivier Allain","Direction","rel",3,3],["Eric Tauzin","Direction","rel",3,3],["Fabrice Lamy","Direction","rel",3,3]]},
+   {t:"Équipes",g:[["Technique",[["Xavier Legalles","À travailler","contact",2,2]]],["Infra",[["Jean-Claude Provençal","Consultant Inov Team","interne"]]]]}],
+  rdv:[["Olivier Allain","Direction","Déjeuner","T1","Relancer la relation et les besoins 2027"],["Xavier Legalles","Technique","Rdv sur site","T1","Besoins React et C#"],["Eric Tauzin et Fabrice Lamy","Direction","Rdv","Tous les 2 mois","Entretenir la relation"],["Jean-Claude Provençal","Consultant","Point sur site","Bimensuel","Sécuriser la mission"]],
+  lob:{obj:"Passer d'un seul consultant à une relation de direction qui remonte des besoins",
+   lev:["Relation OK avec les 3 directeurs","Mission de Jean-Claude Provençal"],
+   act:["Déjeuner avec Olivier Allain au T1","Travailler Xavier Legalles comme prescripteur technique"]}},
+ "arkopharma":{
+  id:["Laboratoire de compléments alimentaires naturels basé à Carros","Groupe Dermapharm depuis 2023","TMA Octopus au forfait sur 3 ans"],
+  src:[["Christophe Mossé, DG","https://www.lejournaldesentreprises.com/breve/christophe-mosse-est-le-nouveau-directeur-general-du-groupe-arkopharma-2097715"]],
+  dec:3,cible:5,cad:"mensuel",mode:"direct",ref:10,
+  org:[
+   {t:"Direction",n:[["Christophe Mossé","Directeur général","web"]]},
+   {t:"DSI",n:[["Virginie Baesberg","DSI","rel",3,3]]},
+   {t:"Équipes",g:[["BI",[["Olivier Gay","BI Manager","contact",2,3]]],["Métier Octopus",[["Utilisateurs clés","À identifier","todo"]]]]}],
+  rdv:[["Virginie Baesberg","DSI","Rdv mensuel","Mensuel","Pilotage de la TMA"],["Comité de pilotage","DSI et métier","Copil","Mensuel","Qualité et délais"],["Olivier Gay","BI","Rdv découverte","T2","Autres besoins DSI"],["Virginie Baesberg","DSI","Bilan","T2","Bilan TMA à fin S1, extension"]],
+  lob:{obj:"Réussir la TMA pour étendre le contrat cadre à d'autres besoins",
+   lev:["TMA gagnée face à un cabinet concurrent","Relation directe avec la DSI"],
+   act:["Copils réguliers et reporting clair","Présenter un bilan chiffré à fin S1","Proposer des besoins BI avec Olivier Gay"]}},
+ "softeam":{
+  id:["Marque Conseil et Services de Docaposte","Agence à Valbonne, route des Crêtes","Porte nos 5 consultants chez Docaposte"],
+  src:[["Softeam, marque de Docaposte","https://fr.indeed.com/cmp/Softeam"],["Établissement Softeam Valbonne","https://www.societe.com/societe/softeam-493241897.html"]],
+  dec:2,cible:4,cad:"hebdo",mode:"direct",ref:10,
+  org:[
+   {t:"Docaposte",n:[["Fatima Berral","PDG de Docaposte","web"]]},
+   {t:"Agence Sophia",n:[["Directeur d'agence","À identifier","todo"]]},
+   {t:"Équipe commerciale",g:[["Business",[["Matthieu Fossat","Interlocuteur Inov Team","rel",3,3]]],["Achats",[["Référent sous-traitance","À identifier","todo"]]]]}],
+  rdv:[["Matthieu Fossat","Softeam","Rdv hebdo","Hebdo","Liste des besoins Docaposte"],["Directeur d'agence","Softeam","Déjeuner","T1","Bilan 2026, objectifs 2027"],["Référent sous-traitance","Softeam","Rdv","T2","Conditions et marges"]],
+  lob:{obj:"Devenir le premier sous-traitant de Softeam sur Docaposte",
+   lev:["5 consultants placés en 2026","Relation hebdo"],
+   act:["Présenter un bilan 2026 au directeur d'agence","Négocier les marges sur les nouveaux placements"]}},
+ "atos":{
+  id:["Atos France, site Le Millenium à Valbonne","Franck Chartier, directeur général d'Atos France","Porte l'accès à Air France (MDC)"],
+  src:[["Atos France, comité scientifique","https://atos.net/fr/2026/communiques-de-presse_2026_09_22/atos-annonce-la-creation-de-son-comite-scientifique-en-france-pour-renforcer-sa-strategie-en-ia-ouverte-et-souveraine"],["Établissement Atos Sophia","https://api-avis-situation-sirene.insee.fr/identification/pdf/40802471900390"]],
+  dec:2,cible:6,cad:"bimensuel",mode:"direct",ref:10,
+  org:[
+   {t:"Atos France",n:[["Franck Chartier","Directeur général Atos France","web"]]},
+   {t:"MDC Air France",n:[["Max Chazarra","MDC Atos · à travailler","contact",3,3]]},
+   {t:"Équipes",g:[["MDC",[["Pascal Estanguet","Atos","contact",2,2],["Océane Piazza","Atos","contact",2,2]]],["Staffing",[["Ressource manager","Rdv bimensuel","todo"]]],["Commerce",[["Commerciaux Atos","Rdv mensuel","todo"]]]]}],
+  rdv:[["Max Chazarra","MDC","Déjeuner","T1","Premier consultant sur mon portefeuille"],["Ressource manager","Staffing","Rdv bimensuel","Bimensuel","Besoins ouverts"],["Commerciaux Atos","Commerce","Rdv mensuel","Mensuel","Autres comptes Atos, dont Orange"]],
+  lob:{obj:"Utiliser Atos pour Air France puis Orange",
+   lev:["11 consultants Inov Team déjà sur le compte","Relation avec Max Chazarra"],
+   act:["Déjeuner Max Chazarra et Sandrine au T1","Nommer la ressource manager et la voir toutes les 2 semaines"]}},
+ "sii":{
+  id:["Agence SII Sophia Antipolis créée en 1984","Groupe de plus de 16 000 collaborateurs","Relation contractuelle créée en 2026 · porte Romain Algret chez Orange"],
+  src:[["Agence SII Sophia","https://www.welcometothejungle.com/en/companies/sii/jobs/expert-cybersecurite-f-h_sophia-antipolis_GS_04OXP6x"]],
+  dec:1,cible:4,cad:"mensuel",mode:"direct",ref:10,
+  org:[
+   {t:"Agence Sophia",n:[["Directeur d'agence","À identifier","todo"]]},
+   {t:"Équipes",g:[["Business Orange",[["Ingénieur d'affaires","À identifier","todo"]]],["Achats",[["Référent sous-traitance","À identifier","todo"]]]]}],
+  rdv:[["Ingénieur d'affaires Orange","SII","Point","Mensuel","Démarrage Romain Algret, nouveaux besoins"],["Directeur d'agence","SII","Rdv","T1","Élargir à Amadeus et autres comptes"]],
+  lob:{obj:"Faire de SII une deuxième voie d'accès à Orange et à Amadeus",
+   lev:["Contrat signé en 2026","Romain Algret démarre le 04/01/2027"],
+   act:["Nommer les interlocuteurs SII dans la fiche","Présenter nos viviers Java-Angular et DevOps"]}}
+};
+const partLogo=k=>PARTS[k].logo&&PARTNERS[PARTS[k].logo]?`<span class="xlogo"><img src="${PARTNERS[PARTS[k].logo]}" alt=""></span>`:`<span class="xlogo txt">${esc(PARTS[k].name.slice(0,2).toUpperCase())}</span>`;
+const accName=id=>(ACC[id]||PARTS[id]||{name:id}).name;
+function proxScore(id){
+  const f=FICHE[id]; if(!f) return null;
+  const all=[];f.org.forEach(l=>{(l.n||[]).forEach(x=>all.push(x));(l.g||[]).forEach(g=>g[1].forEach(x=>all.push(x)))});
+  const seen=new Set(), known=all.filter(x=>["rel","contact","ident"].includes(x[2])&&!seen.has(x[0])&&seen.add(x[0]));
+  const consId=PARTS[id]?PARTS[id].via:id, ncons=id==="atos"?11:F27.filter(r=>r[1]===consId&&(!PARTS[id]||!PARTS[id].only||PARTS[id].only.includes(r[0]))).length;
+  const parts=[["Accès aux décideurs",Math.round(f.dec/3*25),25],["Couverture de l'organigramme",Math.round(Math.min(known.length/f.cible,1)*20),20],["Fréquence des rdv",CAD[f.cad]||0,20],["Mode d'accès",f.mode==="direct"?15:8,15],["Consultants en place",Math.round(Math.min(ncons/3,1)*10),10],["Contrat et référencement",f.ref,10]];
+  return {total:parts.reduce((s,p)=>s+p[1],0),parts,known:known.length,all};
+}
+const proxLvl=v=>v>=70?["Forte","p-ok"]:v>=50?["Moyenne","p-acc"]:["À construire","p-warn"];
+function fcGauge(v,sz=132){const r=sz/2-10,c=Math.PI*r;return `<svg class="fcg" width="${sz}" height="${sz/2+14}" viewBox="0 0 ${sz} ${sz/2+14}" aria-hidden="true"><path d="M10 ${sz/2} A ${r} ${r} 0 0 1 ${sz-10} ${sz/2}" class="fcg-b"/><path d="M10 ${sz/2} A ${r} ${r} 0 0 1 ${sz-10} ${sz/2}" class="fcg-f" stroke-dasharray="${c*v/100} ${c}"/></svg>`}
+function fcNode(x){const [n,r,s]=x;return `<div class="fcn st-${s}"><span class="av sm ${s==="todo"?"":hv(n)}">${s==="todo"?"?":esc(initials(n))}</span><div><b>${esc(n)}</b><span>${esc(r)}</span></div><em>${esc(ST_L[s])}</em></div>`}
+function ficheBlocks(id,n0){
+  const f=FICHE[id]; if(!f) return "";
+  const p=proxScore(id), lv=proxLvl(p.total), N=k=>String(n0+k).padStart(2,"0");
+  const org=f.org.map(l=>`<div class="fco-l"><span class="fco-t">${esc(l.t)}</span>${l.n?`<div class="fco-row">${l.n.map(fcNode).join("")}</div>`:""}${l.g?`<div class="fco-g">${l.g.map(([d,ns])=>`<div class="fco-d"><span class="fco-dh">${esc(d)}</span>${ns.map(fcNode).join("")}</div>`).join("")}</div>`:""}</div>`).join(`<div class="fco-link"></div>`);
+  const pl=p.all.filter(x=>x[3]), cell=(i,s)=>pl.filter(x=>x[3]===i&&x[4]===s);
+  const mx=[[3,1,"Décideurs à convaincre"],[3,2,"Décideurs neutres"],[3,3,"Sponsors"],[2,1,"Influenceurs à convaincre"],[2,2,"Influenceurs neutres"],[2,3,"Relais"],[1,1,"Utilisateurs à convaincre"],[1,2,"Utilisateurs neutres"],[1,3,"Alliés terrain"]];
+  const seenL=new Set();
+  const matrix=`<div class="fcm"><span class="fcm-y">Influence sur l'achat</span><div class="fcm-grid">${mx.map(([i,s,t])=>{const ps=cell(i,s).filter(x=>{const k=x[0]+i+s;if(seenL.has(k))return false;seenL.add(k);return true});return `<div class="fcm-c i${i} s${s}"><span class="fcm-ct">${t}</span>${ps.map(x=>`<span class="fcm-p"><span class="av xs ${hv(x[0])}">${esc(initials(x[0]))}</span>${esc(x[0])}</span>`).join("")}</div>`}).join("")}</div><span class="fcm-x">Soutien à Inov Team</span></div>`;
+  return `
+  <section class="card fc-id"><div class="ch"><div class="tt"><span class="num">${N(0)}</span><h2>Identité du client</h2></div></div><div class="cb">
+    <div class="fci">${f.id.map(t=>`<div class="fci-i"><span class="axck">${IC2.check}</span><span>${esc(t)}</span></div>`).join("")}</div>
+    <div class="fcs"><span>Sources</span>${f.src.map(([t,u])=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:`<em class="fcs-t">${esc(t)}</em>`).join("")}</div>
+  </div></section>
+  <section class="card"><div class="ch"><div class="tt"><span class="num">${N(1)}</span><h2>Proximité client</h2></div><span class="pill ${lv[1]}">${lv[0]}</span></div><div class="cb fcp">
+    <div class="fcp-g">${fcGauge(p.total)}<b>${p.total} %</b><span>${p.known} contact${p.known>1?"s":""} connu${p.known>1?"s":""} sur ${f.cible} visés</span></div>
+    <div class="fcp-b">${p.parts.map(([t,v,m])=>`<div class="fcp-r"><span>${esc(t)}</span><span class="fcp-t"><i style="width:${v/m*100}%"></i></span><b>${v}<small>/${m}</small></b></div>`).join("")}</div>
+  </div></section>
+  <section class="card"><div class="ch"><div class="tt"><span class="num">${N(2)}</span><h2>Organigramme</h2></div><div class="fc-leg">${["rel","contact","ident","orga","interne","web","todo"].map(s=>`<span class="st-${s}"><i></i>${ST_L[s]}</span>`).join("")}</div></div><div class="cb"><div class="fco">${org}</div></div></section>
+  <section class="card"><div class="ch"><div class="tt"><span class="num">${N(3)}</span><h2>Plan de rendez-vous 2027</h2></div><span class="pill">${f.rdv.length} rdv</span></div><div class="cb">
+    ${f.meth||f.trame?`<div class="fcmeth">${f.meth?`<div><span class="eyebrow">Méthode</span><p>${esc(f.meth)}</p></div>`:""}${f.trame?`<div><span class="eyebrow">Trame de chaque rdv</span><div class="fctr">${f.trame.map((t,i)=>`<span><b>${i+1}</b>${esc(t)}</span>`).join("")}</div></div>`:""}</div>`:""}
+    <div class="fcr"><div class="fcr-h"><span>Qui</span><span>Format</span><span>Quand</span><span>Objectif</span></div>${f.rdv.map(([w,d,fm,q,o])=>`<div class="fcr-r"><span class="fcr-w"><span class="av sm ${hv(w)}">${esc(initials(w))}</span><span><b>${esc(w)}</b><em>${esc(d)}</em></span></span><span>${esc(fm)}</span><span><span class="pill ${/T\d/.test(q)?"p-com":"p-acc"}">${esc(q)}</span></span><span>${esc(o)}</span></div>`).join("")}</div>
+  </div></section>
+  <section class="card"><div class="ch"><div class="tt"><span class="num">${N(4)}</span><h2>Plan de lobbying</h2></div></div><div class="cb fcl">
+    <div class="fcl-o"><span class="eyebrow">Objectif</span><b>${esc(f.lob.obj)}</b></div>
+    <div class="fcl-c">${pl.length?matrix:`<p class="muted">Les interlocuteurs sont encore à identifier : la carte se remplira avec l'organigramme.</p>`}
+      <div class="fcl-a"><h3>Leviers</h3>${f.lob.lev.map(t=>`<div class="fcl-i"><span class="axck">${IC2.check}</span><span>${esc(t)}</span></div>`).join("")}<h3>Actions d'influence</h3>${f.lob.act.map((t,i)=>`<div class="fcl-i"><span class="fcl-n">${i+1}</span><span>${esc(t)}</span></div>`).join("")}</div></div>
+  </div></section>`;
+}
+function planPartner(id){
+  const P=PARTS[id], f=FICHE[id], p=proxScore(id), cons=id==="atos"?[]:F27.filter(r=>r[1]===P.via&&(!P.only||P.only.includes(r[0])));
+  const lg=P.logo&&PARTNERS[P.logo]?`<span class="alogo"><img src="${PARTNERS[P.logo]}" alt="${esc(P.name)}"></span>`:`<span class="ai">${esc(P.name.slice(0,2).toUpperCase())}</span>`;
+  return `<section class="pa-hero"><div class="pa-hero-bg"></div>
+    <div class="pa-id">${lg}<div><span class="eyebrow">Client partenaire · accès ${esc(accName(P.via))}</span><h2>${esc(P.name)}</h2></div>
+      <div class="pa-fill">${miniRing(p.total,52)}<div><b>${p.total} %</b><span>proximité</span></div></div></div>
+    <div class="pa-kpis">
+      <div class="pk"><span class="pk-l">Compte servi</span><div class="pk-v">${logoXs(P.via)}<b>${esc(accName(P.via))}</b></div></div>
+      <div class="pk"><span class="pk-l">Consultants portés</span><div class="pk-v"><b>${id==="atos"?"11":cons.length}</b><span>${id==="atos"?"Inov Team sur le compte, aucun sur mon portefeuille":"sur mon portefeuille"}</span></div></div>
+      <div class="pk pk-gap"><span class="pk-l">Rituel</span><b class="big">${esc(f.cad.charAt(0).toUpperCase()+f.cad.slice(1))}</b><span>${esc(f.rdv[0][0])}</span></div>
+    </div>
+    ${cons.length?`<div class="pa-cons">${cons.map(c=>`<span class="pchip"><span class="av sm ${hv(c[0])}">${esc(initials(c[0]))}</span>${esc(c[0])}</span>`).join("")}</div>`:""}
+  </section>${ficheBlocks(id,1)}`;
+}
+function proxRanking(){
+  const ids=[...PLAN.map(p=>p.id),...Object.keys(PARTS)], rows=ids.map(id=>({id,p:proxScore(id)})).filter(r=>r.p).sort((a,b)=>b.p.total-a.p.total);
+  return `<section class="card"><div class="ch"><div class="tt"><span class="num">05</span><h2>Proximité par client</h2></div><span class="pill">${rows.length} clients</span></div><div class="cb"><div class="fpr">${rows.map(r=>{const lv=proxLvl(r.p.total);return `<button class="fpr-r" data-pa="${r.id}"><span class="cell-acc">${PARTS[r.id]?partLogo(r.id):logoXs(r.id)}<b>${esc(accName(r.id))}</b>${PARTS[r.id]?`<em class="fpr-tag">partenaire</em>`:""}</span><span class="fcp-t"><i style="width:${r.p.total}%"></i></span><b>${r.p.total} %</b><span class="pill ${lv[1]}">${lv[0]}</span></button>`}).join("")}</div>
+  <p class="muted fpr-n">Score sur 100 : accès aux décideurs 25, couverture de l'organigramme 20, fréquence des rdv 20, mode d'accès 15, consultants en place 10, contrat et référencement 10.</p></div></section>`;
+}
+
 /* ---------- Plan d'action opérationnel ---------- */
 const TODO = t => `<span class="todo">${esc(t||"À compléter ensemble")}</span>`;
 function planFill(p){
@@ -1891,7 +2225,7 @@ function planAcc(p){
    ${card("03","Profils à sourcer",p.profils.length?`<div class="pros">${p.profils.map(t=>`<span class="pro">${proIc(t)}${esc(t)}</span>`).join("")}</div>`:TODO())}
    ${card("04","Points de vigilance",p.risques.length?`<div class="tiles">${p.risques.map(t=>`<div class="tile warn"><span class="ti">${PIC.warn}</span><span>${esc(t)}</span></div>`).join("")}</div>`:TODO())}
   </div>
-  ${card("05","Contacts clés",(p.contacts.length?`<div class="cgrid">${p.contacts.map(([n,r,d],i)=>`<div class="ccard reveal" style="--d:${i*50}ms">${d?`<span class="cdir">${esc(d)}</span>`:""}<span class="av ${hv(n)}">${esc(initials(n))}</span><b>${esc(n)}</b><span>${esc(r)}</span></div>`).join("")}${p.contactsCible&&p.contacts.length<p.contactsCible?`<div class="ccard ghost"><span class="av">+${p.contactsCible-p.contacts.length}</span><b>À compléter</b><span>contacts de l'organigramme</span></div>`:""}</div>`:TODO()),`<span class="cprog">${p.contactsCible?miniRing(p.contacts.length/p.contactsCible*100,30):""}<b>${p.contacts.length}${p.contactsCible?" / "+p.contactsCible:""}</b></span>`)}`;
+  ${ficheBlocks(p.id,5)}`;
 }
 
 /* ---------- Plan d'action par axe ---------- */
@@ -1972,14 +2306,15 @@ function planGlobal(){
   <div class="grid g2">
    ${card("03","Profils à sourcer en 2027",`<div class="gprof">${prof.map(([t,ids])=>`<div class="gp"><span class="pro">${proIc(t)}${esc(t)}</span><span class="gp-l">${ids.map(logoXs).join("")}</span><em>${ids.length} compte${ids.length>1?"s":""}</em></div>`).join("")}</div>`)}
    ${card("04","Points de vigilance",`<div class="tiles">${PLAN.filter(p=>p.risques.length).map(p=>`<div class="tile warn"><span class="ti">${PIC.warn}</span><span><b>${esc(ACC[p.id].name)}</b> · ${p.risques.map(esc).join(" · ")}</span></div>`).join("")}</div>`)}
-  </div>`;
+  </div>
+  ${proxRanking()}`;
 }
 function plan(){
   const tot=Math.round(PLAN.reduce((s,p)=>s+planFill(p),0)/PLAN.length);
   const p=PLAN.find(x=>x.id===PA_CUR);
-  return `<div class="phead pa-ph"><div><h1>Plan d'action opérationnel 2027</h1><p>La stratégie traduite en actions, compte par compte. Choisissez un compte : objectif, feuille de route par trimestre, rituel, profils, vigilance et contacts. Plan rempli à ${tot} %.</p></div><button class="playbtn grad" data-deck="${p?8+PLAN.indexOf(p):PA_CUR==="axes"?1:0}" data-kind="plan"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>${p?"Présenter ce compte":PA_CUR==="axes"?"Présenter les 4 axes":"Lancer la présentation"}</button></div>
-  <div class="patabs" role="tablist"><button role="tab" class="patab pglob" data-pa="global" aria-selected="${!p&&PA_CUR!=="axes"}"><span class="gi">${IC.dash}</span><span>Vue globale</span><span class="tring">${miniRing(tot,26)}<em>${tot}</em></span></button><button role="tab" class="patab pglob" data-pa="axes" aria-selected="${PA_CUR==="axes"}"><span class="gi">${IC2.target}</span><span>Par axe</span></button>${PLAN.map(x=>`<button role="tab" class="patab" data-pa="${x.id}" aria-selected="${!!p&&x.id===p.id}">${logoXs(x.id)}<span>${esc(ACC[x.id].name)}</span><span class="tring">${miniRing(planFill(x),26)}<em>${planFill(x)}</em></span></button>`).join("")}</div>
-  ${p?planAcc(p):PA_CUR==="axes"?planAxes():planGlobal()}`;
+  return `<div class="phead pa-ph"><div><h1>Plan d'action opérationnel 2027</h1><p>La stratégie traduite en actions, compte par compte. Choisissez un compte : objectif, feuille de route, rituel, profils, vigilance, puis la fiche client avec proximité, organigramme, plan de rdv et plan de lobbying. Atos, SII et Softeam ont leur fiche. Plan rempli à ${tot} %.</p></div><button class="playbtn grad" data-deck="${p?8+PLAN.indexOf(p):PA_CUR==="axes"?1:0}" data-kind="plan"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>${p?"Présenter ce compte":PA_CUR==="axes"?"Présenter les 4 axes":"Lancer la présentation"}</button></div>
+  <div class="patabs" role="tablist"><button role="tab" class="patab pglob" data-pa="global" aria-selected="${!p&&PA_CUR!=="axes"}"><span class="gi">${IC.dash}</span><span>Vue globale</span><span class="tring">${miniRing(tot,26)}<em>${tot}</em></span></button><button role="tab" class="patab pglob" data-pa="axes" aria-selected="${PA_CUR==="axes"}"><span class="gi">${IC2.target}</span><span>Par axe</span></button>${PLAN.map(x=>`<button role="tab" class="patab" data-pa="${x.id}" aria-selected="${!!p&&x.id===p.id}">${logoXs(x.id)}<span>${esc(ACC[x.id].name)}</span><span class="tring">${miniRing(planFill(x),26)}<em>${planFill(x)}</em></span></button>`).join("")}${Object.keys(PARTS).map(k=>`<button role="tab" class="patab ppart" data-pa="${k}" aria-selected="${PA_CUR===k}">${partLogo(k)}<span>${esc(PARTS[k].name)}</span><span class="tring">${miniRing(proxScore(k).total,26)}<em>${proxScore(k).total}</em></span></button>`).join("")}</div>
+  ${PARTS[PA_CUR]?planPartner(PA_CUR):p?planAcc(p):PA_CUR==="axes"?planAxes():planGlobal()}`;
 }
 document.addEventListener("click",e=>{const t=e.target.closest("[data-pa]");if(!t)return;PA_CUR=t.dataset.pa;document.getElementById("main").innerHTML=plan();initFx();});
 
