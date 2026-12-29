@@ -1540,12 +1540,12 @@ const PLAN = [
   profils:["Java-Angular","PMO","Ingénieur IA","Scrum Master","CP MOA","BA métier"],
   risques:["Concurrence des ESN déjà en place","Fin du contrat Thalès au T2 : garder Merieme en direct","Présence obligatoire sur place"]},
  {id:"orange",mode:"Direct",axe:3,
-  obj:{etp:4,marge:10000,note:"Dont les 3 en place : +1 et les remplacements à anticiper"},
+  obj:{etp:4,marge:10000,note:"+4 consultants en plus des 3 en place, remplacements à anticiper"},
   rituel:"Sur site 2 fois par mois. Rdv mensuel avec Stéphane Pierronne. Point mensuel avec mes consultants. Point régulier avec les partenaires rang 2",
   contacts:[["Stéphane Pierronne","CHFY","Data IA"]],
   actions:[
    {t:"Réussir le démarrage de Romain Algret (04/01/2027)",q:"T1",s:"À lancer"},
-   {t:"Faire le +1 en priorité chez Data IA (STEP ou SPADE), en parallèle à la DTOF, et prendre le premier qui s'ouvre",q:"T2 à T3",s:"À lancer"},
+   {t:"Placer +4 consultants : Data IA en priorité (STEP, SPADE, PNS), DTOF en parallèle, prendre le premier qui s'ouvre",q:"T2 à T4",s:"À lancer"},
    {t:"Anticiper les alertes du T2 : questionner budget 2027 et évolutions avec Stéphane Pierronne et Serge Gallego",q:"T1",s:"À lancer"},
    {t:"Dérouler un plan de rdv par direction",q:"T1 à T4",s:"À lancer"},
    {t:"Ouvrir un nouveau département au second semestre",q:"T3 à T4",s:"À lancer"},
@@ -1553,7 +1553,7 @@ const PLAN = [
   profils:["SysOps","Node-React","PPO"],
   risques:["Alertes budget et évolutions côté client au T2, rien d'acté. Les missions se passent bien","Réussir le démarrage de Romain Algret","Pression sur les TJM","Référencement via les partenaires","Pas de croissance attendue sur Mougins, adressage compliqué par le rang 3"]},
  {id:"amadeus",mode:"Rang 2 via CGI",axe:2,
-  obj:{etp:5,marge:12500,note:"Dont les 3 en place : +2 consultants à environ 2 500 € de marge chacun"},
+  obj:{etp:5,marge:12500,note:"+5 consultants en plus des 3 en place, environ 2 500 € de marge chacun"},
   rituel:"Rdv hebdomadaire avec Samir Zennani (CGI). Point mensuel avec mes consultants",
   contacts:[["Samir Zennani","Partenaire rang 1","CGI"]],
   actions:[
@@ -1941,18 +1941,18 @@ function faits(){
 /* ---------- Plan d'action opérationnel par compte : objectif, jalons, axes, semaines, rituels, indicateurs ---------- */
 const PA_OPS = {
  "orange":{
-  obj:"4 consultants et 10 000 € de marge mensuelle fin 2027, dont les 3 en place",
+  obj:"+4 consultants et +10 000 € de marge mensuelle fin 2027, en plus des 3 en place",
   jalons:[
-   ["T1","Janvier à mars",["3 consultants, environ 7 600 € de marge mensuelle : Romain Algret démarré et sécurisé","Budget 2027 et évolutions clarifiés avec Stéphane Pierronne et Serge Gallego","Responsables de STEP et SPADE identifiés"]],
-   ["T2","Avril à juin",["Passer les alertes budget sans perte : 3 consultants maintenus ou remplacés","+1 positionné chez Data IA, DTOF en parallèle","Rencontres IA (Quentin Bezat) et cyber (Laurent Butti) tenues"]],
-   ["T3","Juillet à septembre",["+1 signé : 4 consultants, 10 000 € de marge mensuelle","Data IA en priorité, DTOF si elle s'ouvre avant"]],
-   ["T4","Octobre à décembre",["4 consultants maintenus","Remplacements 2028 anticipés","Bilan annuel avec Stéphane Pierronne et Serge Gallego"]]],
+   ["T1","Janvier à mars",["Base sécurisée : 3 consultants en place, environ 7 600 € de marge mensuelle, Romain Algret démarré","Budget 2027 et évolutions clarifiés avec Stéphane Pierronne et Serge Gallego","Responsables de STEP et SPADE identifiés"]],
+   ["T2","Avril à juin",["+1 consultant, +2 500 € : premier placement chez Data IA ou à la DTOF","Passer les alertes budget sans perte : 3 consultants maintenus ou remplacés","Rencontres IA (Quentin Bezat) et cyber (Laurent Butti) tenues"]],
+   ["T3","Juillet à septembre",["+2 consultants en septembre : +3 au total, +7 500 €","Besoins de la rentrée préparés dès juin avec Serge Gallego et Stéphane Pierronne"]],
+   ["T4","Octobre à décembre",["+1 consultant : +4 au total, +10 000 € de marge mensuelle","Remplacements 2028 anticipés","Bilan annuel avec Stéphane Pierronne et Serge Gallego"]]],
   mois:[
    ["Janvier",["Romain Algret démarré, point à 2 semaines avec lui et SII","Rdv avec Stéphane Pierronne et Serge Gallego sur le budget 2027"]],
    ["Février",["Responsables de STEP et SPADE identifiés via Antoine Robin","Rdv avec Valentin Clerisse, rencontre IA calée avec Quentin Bezat","Point avec les partenaires rang 2"]],
    ["Mars",["Rdv STEP, SPADE et PNS : besoins Data IA du T2 identifiés","Bilan du T1 et scénario si les alertes du T2 se confirment"]]],
   axes:[
-   ["Faire le +1 chez Data IA","STEP, SPADE, PNS via Serge Gallego"],
+   ["Placer +4, Data IA en priorité","STEP, SPADE, PNS via Serge Gallego"],
    ["Développer la DTOF en parallèle","CHFY avec Stéphane Pierronne et Valentin Clerisse"],
    ["Anticiper les alertes du T2","Budget 2027 et évolutions côté client"],
    ["Sécuriser les 3 consultants","Antoine Robin, Gregory Merlet, Romain Algret"]],
@@ -1970,8 +1970,8 @@ const PA_OPS = {
    ["25/03","Sur site · rdv bimensuel Pierronne. Points avec Gregory Merlet et Jason Leo","DTOF","Missions sécurisées",3],
    ["29/03","Bilan du T1 et scénario T2","Interne","Plan du T2 prêt",4]],
   rit:[["Jeudi après-midi","Sur site toutes les 2 semaines, 1 à 2 h : au moins 1 rdv organisé par passage, à développer"],["Bimensuel","Rdv avec Stéphane Pierronne, calé sur les jeudis sur site"],["Mensuel","Point avec chaque consultant et avec les partenaires rang 2"],["Vendredi","Revue du plan avec les autres comptes"]],
-  kpi:{act:[["Passages sur site","2 par mois, le jeudi après-midi"],["Rdv organisés","2 par mois minimum, 1 par passage"],["Mails de rdv envoyés","4 par mois"],["Profils présentés","2 par mois à partir du T2"]],
-       res:[["Consultants en place","3 fin T1 et T2, 4 fin T3 et T4"],["Marge mensuelle","7 600 € fin T1, 10 000 € fin T3"],["Alertes budget","Clarifiées fin T1"],["Contacts en relation OK","+2 par trimestre"]]}
+  kpi:{act:[["Passages sur site","2 par mois, le jeudi après-midi"],["Rdv organisés","2 par mois minimum, 1 par passage"],["Mails de rdv envoyés","4 par mois"],["Profils présentés","2 par mois dès le T1"]],
+       res:[["Consultants en plus des 3 en place","+1 fin T2, +3 fin T3, +4 fin T4"],["Marge mensuelle en plus","+2 500 € fin T2, +7 500 € fin T3, +10 000 € fin T4"],["Base à maintenir","3 consultants, environ 7 600 €"],["Alertes budget","Clarifiées fin T1"],["Contacts en relation OK","+2 par trimestre"]]}
  },
  "pro-btp":{
   obj:"5 consultants ou plus et 12 500 € de marge mensuelle fin 2027, hors Merieme",
