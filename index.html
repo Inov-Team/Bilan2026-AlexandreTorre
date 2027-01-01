@@ -2846,7 +2846,7 @@ function remuView(){
   ${card("06","Simulateur : nombre de consultants et rémunération",`<p>Faites glisser le curseur : la marge mensuelle, le palier de variable et ma rémunération se mettent à jour. Hypothèse : 2 500 € de marge par consultant ajouté, à partir de 13 consultants et 32,5 k€ de marge.</p>
     <div class="sim">
       <div class="sim-top"><label for="simN">Consultants en mission</label><b id="simNv">13</b></div>
-      <input type="range" id="simN" min="13" max="35" step="1" value="13" aria-label="Nombre de consultants en mission">
+      <input type="range" id="simN" min="13" max="30" step="1" value="13" aria-label="Nombre de consultants en mission">
       <div class="sim-ax"><span>13</span><span>20</span><span>28 (objectif)</span><span>35</span></div>
       <div class="sim-grid">
         <div><span>Marge mensuelle</span><b id="simM"></b><em id="simT"></em></div>
@@ -2919,7 +2919,7 @@ function projSlides(){
   // 8 simulateur interactif
   out.push(`<div class="sl"><div class="st"><span class="eyebrow">07 · Simulateur · À vous de jouer</span><h1>Consultants et rémunération</h1>
     <div class="dsim"><div class="dsim-top"><label for="dsimN">Consultants en mission</label><b id="dsimNv">13</b></div>
-      <input type="range" id="dsimN" min="13" max="35" step="1" value="13" aria-label="Nombre de consultants en mission">
+      <input type="range" id="dsimN" min="13" max="30" step="1" value="13" aria-label="Nombre de consultants en mission">
       <div class="dsim-ax"><span>13</span><span>20</span><span>28, objectif</span><span>35</span></div>
       <div class="pjk"><div><b id="dsimM">–</b><span id="dsimT">marge mensuelle</span></div><div><b id="dsimV">–</b><span>variable du mois</span></div><div class="hl"><b id="dsimNet">–</b><span id="dsimBr">net mensuel</span></div><div><b id="dsimP">–</b><span id="dsimR">package annuel</span></div></div></div>
     ${src("Hypothèse : 2 500 € de marge par consultant ajouté, à partir de 13 consultants et 32,5 k€ de marge. Net estimé à environ 78 % du brut.")}</div></div>`);
