@@ -1355,7 +1355,7 @@ button.gr:hover{background:var(--sunk)}
 
 /* Slides visuelles projection */
 .dslide .vz-ratio{position:relative;margin:22px 0 8px;max-width:1040px;display:flex;flex-direction:column;gap:12px;padding-right:230px}
-.vz-r{display:grid;grid-template-columns:190px 1fr 100px;align-items:center;gap:14px}.vz-r span{font-size:15px;opacity:.9}.vz-r b{font-family:var(--font-display);font-size:24px}
+.vz-r{display:grid;grid-template-columns:190px 1fr 120px;align-items:center;gap:14px}.vz-r span{font-size:15px;opacity:.9}.vz-r b{font-family:var(--font-display);font-size:24px;white-space:nowrap}
 .vz-t{height:30px;border-radius:8px;background:rgba(255,255,255,.12);overflow:hidden}
 .vz-t i{display:block;height:100%;width:0;border-radius:8px;transition:width 1.1s cubic-bezier(.2,.8,.2,1) .2s}
 .vz-t i.c{background:rgba(255,255,255,.55)}.vz-t i.m{background:#fff}
@@ -1416,6 +1416,34 @@ button.gr:hover{background:var(--sunk)}
 #dsimH{display:inline-block;min-width:1.2em;color:#FFD166}
 @media (prefers-reduced-motion:reduce){.vz-t i,.vz-m i,.vz-bt i,.vz-dub i,.vz-sb u{transition:none}}
 @media (max-width:900px){.vz-att{grid-template-columns:1fr}.vz-bench{padding-left:130px}.vz-ratio{padding-right:0}.vz-x{position:static;transform:none;font-size:48px}}
+
+.vz-b1{display:flex;align-items:center;gap:34px;margin:18px 0 0;max-width:1180px}
+.vz-b1 .vz-ratio{flex:1;margin:0;padding:0}
+.vz-b1 .vz-x{position:static;transform:none;display:flex;flex-direction:column}.vz-b1 .vz-x b{font-size:76px;line-height:1.05;font-weight:800;margin-bottom:6px}.vz-b1 .vz-x span{font-size:14px;opacity:.85;font-family:var(--font-body,inherit);font-weight:500}
+.vz-t i.e{background:repeating-linear-gradient(135deg,#FFD166 0 10px,#ffe29a 10px 20px)}
+.vz-b2{display:grid;grid-template-columns:1fr 270px;gap:28px;align-items:end;max-width:1180px}
+.vz-b2 .vz-mg{height:170px}
+.vz-start{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.vz-start em{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#FFD166}
+.vz-start>b{font-family:var(--font-display);font-size:30px;line-height:1}
+.vz-start div{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.2);padding-top:7px}.vz-start strong{font-size:20px;font-family:var(--font-display)}.vz-start span{font-size:12.5px;opacity:.85}
+.vz-bench2{margin-top:14px;max-width:1180px;padding-left:230px;padding-right:90px;position:relative}
+.vz-orows{position:relative;display:flex;flex-direction:column;gap:3px;padding:4px 0 58px;margin-top:22px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0 1px,transparent 1px calc(100%/7))}
+.vz-band{position:absolute;top:0;bottom:50px;background:rgba(255,209,102,.16);border-left:1px dashed #FFD166;border-right:1px dashed #FFD166}
+.vz-band span{position:absolute;top:-22px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:11.5px;color:#FFD166;font-weight:600}
+.vz-o{position:relative;height:22px;display:flex;align-items:center}
+.vz-on{position:absolute;right:calc(100% + 14px);white-space:nowrap;font-size:13px;font-weight:600;text-align:right}.vz-on small{font-weight:400;opacity:.7;margin-left:6px;font-size:11px}
+.vz-ot{position:relative;flex:1;height:100%}
+.vz-ot i{position:absolute;top:5px;bottom:5px;border-radius:999px;background:rgba(255,255,255,.88);transform-origin:left;transform:scaleX(0);transition:transform .7s cubic-bezier(.2,.8,.2,1) calc(.15s + var(--d))}
+.dslide.act .vz-ot i{transform:scaleX(1)}
+.vz-o>b{position:absolute;left:calc(100% + 12px);white-space:nowrap;font-size:12px;opacity:.85;font-weight:600}
+.vz-jb{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px;max-width:1180px}
+.vz-jb figure{margin:0;background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 12px 30px -14px rgba(17,22,58,.5);cursor:zoom-in}
+.vz-jb figure.w2{grid-row:span 2}
+.vz-jb figcaption{padding:9px 12px;color:#1c2050;display:flex;flex-direction:column;border-bottom:1px solid #e6e8f5}.vz-jb figcaption b{font-size:14px}.vz-jb figcaption span{font-size:12px;color:#5b5f86}
+.vz-jb img{display:block;width:100%;height:230px;object-fit:contain;object-position:center;background:#fff;padding:6px}
+.vz-jb figure.w2 img{max-height:500px}
+.vz-zoom{position:fixed;inset:0;z-index:9999;background:rgba(10,12,40,.82);display:flex;align-items:center;justify-content:center;padding:30px;cursor:zoom-out}.vz-zoom img{max-width:100%;max-height:100%;border-radius:12px;background:#fff}
 </style></head>
 <body>
 <div class="app">
@@ -2766,7 +2794,7 @@ function projView(){
     <tr><th>Marge du mois</th>${rows.map(o=>`<td>${Math.round(o.m/1000)} k€</td>`).join("")}<td><b>${eurK(d.mbP)}</b></td></tr>
     <tr><th>Taux</th>${rows.map(o=>`<td><span class="tg pz${PI(o.r)}">${pf(o.r)}</span></td>`).join("")}<td></td></tr>
     <tr><th>Variable</th>${rows.map(o=>`<td>${eur(Math.round(o.v))}</td>`).join("")}<td><b>${eurK(d.vPal)}</b></td></tr>
-    <tr class="hl"><th>Net du mois</th>${rows.map(o=>`<td>${eur(Math.round(o.net))}</td>`).join("")}<td><b>${eur(Math.round(d.net27))}</b><small>en moyenne</small></td></tr>
+    <tr class="hl"><th>Brut du mois</th>${rows.map(o=>`<td>${eur(Math.round(FIXM+o.v))}</td>`).join("")}<td><b>${eurK(d.pkPal)}</b><small>sur l'année</small></td></tr>
   </tbody></table></div>`;
   // 2026 en rappel
   const W6=760,H6=200,pl6=44,pb6=26,bw6=(W6-pl6)/12,mx6=Math.max(...P26.map(r=>r[1])),y6=v=>H6-pb6-(v/mx6)*(H6-pb6-10);
@@ -2782,18 +2810,18 @@ function projView(){
     ["Direction de BU","Équipe de Business Managers","80 consultants et plus","Non publiée",[["digiRocks","https://www.digirocks.fr/recruter-un-business-manager-esn/"]]]];
   const duo=(l,a,b,na,nb)=>`<div class="ba"><span class="ba-l">${l}</span><div class="ba-v"><div><em>2026</em><b>${a}</b>${na?`<small>${na}</small>`:""}</div><span class="ba-ar">→</span><div class="to"><em>2027</em><b>${b}</b>${nb?`<small>${nb}</small>`:""}</div></div></div>`;
   return `<section class="hero">${SUN}<div><span class="eyebrow">Projection · 2027</span><h1>Ce que le plan d'action rapporte, et ce que je propose</h1><p>Si le plan 2027 est atteint, je passe de ${N0} à 28 consultants. Mon fixe reste à 30 000 €, mon variable suit la marge avec 4 paliers.</p></div>
-    <div class="hcount"><b>${eur(Math.round(d.net27))}</b><span>net par mois en moyenne en 2027, contre ${eur(Math.round(d.net26))} en 2026</span></div></section>
+    <div class="hcount"><b>${eurK(d.pkPal)}</b><span>de rémunération brute annuelle en 2027 si le plan est atteint, contre 37 k€ en 2026</span></div></section>
   <!--PJTABS-->
   ${card("01","En bref : 2026 comparé à 2027 si le plan est atteint",`<div class="bagrid">
     ${duo("Marge générée",eurK(CUM26.mb),eurK(d.mbP),"réel","projection")}
     ${duo("Consultants",`${N0}`,"28","en janvier 2027","en décembre 2027")}
     ${duo("Ma rémunération brute",eurK(d.PKG),eurK(d.pkPal),"package","fixe + variable")}
-    ${duo("Net par mois",eur(Math.round(d.net26)),eur(Math.round(d.net27)),"moyenne","moyenne")}
-  </div><p class="cnote">Ma rémunération représente ${pct0(d.ratio26)} de la marge générée en 2026, et ${pct0(d.ratio27)} en 2027 si le plan est atteint.</p>`)}
+    ${duo("Part de la marge",pct0(d.ratio26),pct0(d.ratio27),"reversée en rémunération","reversée en rémunération")}
+  </div>`)}
   ${card("02","Mon variable : 4 paliers de marge mensuelle",`<p>Chaque mois, le taux du palier atteint s'applique à toute la marge du mois.</p>${scale}
-    <div class="pjex"><span class="ti">${IC2.euro}</span><div><b>Exemple en juillet</b><span>${eur(Math.round(ex.m))} de marge × ${pf(ex.r)} = <strong>${eur(Math.round(ex.v))}</strong> de variable, soit environ ${eur(Math.round(ex.net))} net ce mois-là.</span></div></div>`)}
+    <div class="pjex"><span class="ti">${IC2.euro}</span><div><b>Exemple en juillet</b><span>${eur(Math.round(ex.m))} de marge × ${pf(ex.r)} = <strong>${eur(Math.round(ex.v))}</strong> de variable, soit ${eur(Math.round(FIXM+ex.v))} brut ce mois-là avec le fixe.</span></div></div>`)}
   ${card("03","2027 mois par mois, si le plan est atteint",`<div class="alg">${PALIERS.map(([a,r],i)=>`<span><i class="pzl pz${i}"></i>${pf(r)}${i?` dès ${Math.round(a/1000)} k€`:""}</span>`).join("")}<span>Pointillés : seuils des paliers</span></div>${chart}${tbl}
-    <p class="cnote">Hypothèses : portefeuille de janvier maintenu, puis environ ${eur(Math.round(d.mbU))} de marge par consultant ajouté. Net estimé à 78 % du brut, avant impôt.</p>`)}
+    <p class="cnote">Hypothèses : portefeuille de janvier maintenu, puis environ ${eur(Math.round(d.mbU))} de marge par consultant ajouté. Fixe de 2 500 € brut par mois.</p>`)}
   ${card("04","Pour rappel : 2026, le réel",`<div class="alg"><span><i class="b-ca"></i>CA HT</span><span><i class="b-mb"></i>Marge brute</span></div>${g26}
     <div class="split s3"><div><b>${eurK(CUM26.mb)}</b><span>de marge brute sur l'année</span></div><div><b>1 → 13</b><span>consultants facturés</span></div><div><b>× ${roi.toLocaleString("fr-FR",{maximumFractionDigits:1})}</b><span>de marge pour 1 € de coût chargé</span></div></div>`)}
   ${card("05","Où se situe un portefeuille de 28 consultants",`<div class="lv">${ST.map((t,i)=>`<div class="lv-i${i===1?" now":""}${i===2||i===3?" goal":""}"><b>${t[0]}</b><em>${t[1]}</em><strong>${t[2]}</strong><span>${t[3]}</span><a href="${t[4][0][1]}" target="_blank" rel="noopener">${t[4][0][0]}</a></div>`).join("")}</div>
@@ -2916,7 +2944,7 @@ function remuView(){
       <div class="sim-grid">
         <div><span>Marge mensuelle</span><b id="simM"></b><em id="simT"></em></div>
         <div><span>Variable du mois</span><b id="simV"></b><em>fixe : 2 500 € brut par mois</em></div>
-        <div class="hl"><span>Mon net mensuel</span><b id="simNet"></b><em id="simBr"></em></div>
+        <div class="hl"><span>Mon brut mensuel</span><b id="simNet"></b><em id="simBr"></em></div>
         <div><span>Package annuel</span><b id="simP"></b><em id="simR"></em></div>
       </div>
     </div>`)}
@@ -2947,64 +2975,81 @@ function remuView(){
 function projSlides(){
   const d=remuData(), out=[], roi=(CUM26.mb/CUM26.charge).toLocaleString("fr-FR",{maximumFractionDigits:1});
   const src=t=>`<p class="pj-src">${t}</p>`;
-  // 1 Bilan : coût contre marge + marge mensuelle + consultants
+  const caE=J27T.ca*12, mbE=J27T.mb*12;
+  // 1 Bilan + démarrage 2027
   const mxb=Math.max(...P26.map(r=>r[2]));
   const bars=P26.map((r,i)=>`<div class="vz-m"><i style="--h:${(r[2]/mxb*100).toFixed(1)}%;--d:${i*60}ms"><em>${Math.round(r[2]/1000)}k</em></i><b>${r[0].replace(".","")}</b><span>${r[5]}</span></div>`).join("");
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">01 · Bilan 2026 · Ce que j'ai rapporté</span><h1>Pour 1 € de coût,<br>${roi.replace(",",",")} € de marge</h1>
-    <div class="vz-ratio">
-      <div class="vz-r"><span>Mon coût chargé</span><div class="vz-t"><i class="c" style="--w:${(CUM26.charge/CUM26.mb*100).toFixed(1)}%"></i></div><b>${eurK(CUM26.charge)}</b></div>
-      <div class="vz-r"><span>Marge brute générée</span><div class="vz-t"><i class="m" style="--w:100%"></i></div><b>${eurK(CUM26.mb)}</b></div>
-      <div class="vz-x">× ${roi}</div>
-    </div>
-    <div class="vz-months"><div class="vz-mh"><span>Marge brute par mois</span><span>Consultants facturés sous chaque mois</span></div><div class="vz-mg">${bars}</div></div>
-    ${src(`${eurK(CUM26.ca)} de CA en 2026 · ma rémunération représente ${pct0(d.ratio26)} de la marge générée · source : fichier périmètre Alexandre.`)}</div></div>`);
-  // 2 Benchmark : intervalles sur un axe
-  const A0=30000,A1=100000,X=v=>((Math.min(Math.max(v,A0),A1)-A0)/(A1-A0)*100).toFixed(2)+"%";
-  const rows=[["Offres locales","15 annonces Côte d'Azur",35000,100000],["Confirmé 2 à 5 ans","ESN en province",45000,65000],["Hellowork","bas, médian, haut",41200,70000,50000],["Apec PACA","moyenne des offres",null,null,49600],["Glassdoor Nice","1 à 3 ans, base + variable",35000,50000,null,40000]];
-  const rng=rows.map(([t,s,a,b,dot,split])=>`<div class="vz-b"><div class="vz-bl"><b>${t}</b><span>${s}</span></div><div class="vz-bt">${a?`<i style="left:${X(a)};width:calc(${X(b)} - ${X(a)})"${split?` class="sp" data-s="${((split-a)/(b-a)*100).toFixed(0)}"`:""}><em class="l">${Math.round(a/1000)}</em><em class="r">${Math.round(b/1000)}</em></i>`:""}${dot?`<u style="left:${X(dot)}"><em>${(dot/1000).toLocaleString("fr-FR")}</em></u>`:""}</div></div>`).join("");
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">02 · Benchmark · Ce qui est proposé sur le marché</span><h1>Je suis sous le marché</h1>
-    <div class="vz-bench">
-      <div class="vz-bax">${[30,40,50,60,70,80,90,100].map(k=>`<span style="left:${X(k*1000)}">${k} k€</span>`).join("")}</div>
-      <div class="vz-brows">${rng}
-        <div class="vz-me a" style="left:${X(d.PKG)}"><span>Mon package 2026<b>37 k€</b></span></div>
-        <div class="vz-me b" style="left:${X(d.pkPal)}"><span>Ma proposition 2027<b>${eurK(d.pkPal)}</b></span></div>
+  const W=x=>(x/mbE*100).toFixed(1)+"%";
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">01 · Bilan 2026 · Ce que j'ai rapporté</span><h1>Pour 1 € de coût,<br>${roi} € de marge</h1>
+    <div class="vz-b1">
+      <div class="vz-ratio">
+        <div class="vz-r"><span>Mon coût chargé 2026</span><div class="vz-t"><i class="c" style="--w:${W(CUM26.charge)}"></i></div><b>${eurK(CUM26.charge)}</b></div>
+        <div class="vz-r"><span>Marge brute 2026</span><div class="vz-t"><i class="m" style="--w:${W(CUM26.mb)}"></i></div><b>${eurK(CUM26.mb)}</b></div>
+        <div class="vz-r"><span>Marge embarquée 2027</span><div class="vz-t"><i class="e" style="--w:100%"></i></div><b>${eurK(mbE)}</b></div>
       </div>
+      <div class="vz-x"><b>× ${roi}</b><span>de marge pour 1 € de coût</span></div>
     </div>
-    ${src("Les ESN publient 6 % de la marge sur l'existant et 10 % sur l'acquisition · offres et repères consultés en décembre 2026, détail dans le sous-onglet Rémunération.")}</div></div>`);
-  // 3 Attentes : paliers et marge 2027
+    <div class="vz-b2">
+      <div class="vz-months"><div class="vz-mh"><span>Marge brute par mois en 2026</span><span>Consultants facturés</span></div><div class="vz-mg">${bars}</div></div>
+      <div class="vz-start"><em>Démarrage 2027</em><b>${J27.length} consultants</b><div><strong>${eurK(J27T.mb)}</strong><span>de marge par mois</span></div><div><strong>${(caE/1e6).toLocaleString("fr-FR",{maximumFractionDigits:2})} M€</strong><span>de CA embarqué sur l'année</span></div><div><strong>${eurK(mbE)}</strong><span>de marge embarquée, ${(J27T.mb/J27T.ca*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} %</span></div></div>
+    </div>
+    ${src(`${eurK(CUM26.ca)} de CA en 2026. Embarqué 2027 annualisé sur 18,16 jours facturés par mois, portefeuille de janvier 2027. Source : fichier périmètre Alexandre et fichier stratégique.`)}</div></div>`);
+  // 2 Benchmark ESN nommées
+  const A0=30000,A1=100000,X=v=>((Math.min(Math.max(v,A0),A1)-A0)/(A1-A0)*100).toFixed(2)+"%";
+  const offs=[...MKT_OFFERS].sort((a,b)=>a[2]-b[2]||a[3]-b[3]);
+  const rows=offs.map((o,i)=>`<div class="vz-o"><span class="vz-on">${esc(o[0]==="BM senior ESN, centre de profit"?"ESN non nommée, Jobposting":o[0].replace(/, ESN$/,""))}<small>${esc(o[1])}</small></span><div class="vz-ot"><i style="left:${X(o[2])};width:calc(${X(o[3])} - ${X(o[2])});--d:${i*40}ms"></i></div><b>${Math.round(o[2]/1000)} à ${Math.round(o[3]/1000)} k€</b></div>`).join("");
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">02 · Benchmark · Les offres des ESN sur la Côte d'Azur</span><h1>15 offres, de 35 à 100 k€</h1>
+    <div class="vz-bench2">
+      <div class="vz-bax">${[30,40,50,60,70,80,90,100].map(k=>`<span style="left:${X(k*1000)}">${k} k€</span>`).join("")}</div>
+      <div class="vz-orows"><div class="vz-band" style="left:${X(45000)};width:calc(${X(65000)} - ${X(45000)})"><span>Confirmé 2 à 5 ans : 45 à 65 k€</span></div>${rows}
+        <div class="vz-me a" style="left:${X(d.PKG)}"><span>Mon package 2026<b>37 k€</b></span></div>
+        <div class="vz-me b" style="left:${X(d.pkPal)}"><span>Ma proposition 2027<b>${eurK(d.pkPal)}</b></span></div></div>
+    </div>
+    ${src("Offres publiées en 2025 et 2026 à Sophia Antipolis, Valbonne, Biot, Antibes, Nice et Monaco (Hellowork, Indeed, France Travail, sites employeurs). Les ESN publient 6 % de la marge sur l'existant et 10 % sur l'acquisition.")}</div></div>`);
+  // 3 Jobboards
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">03 · Benchmark · Ce que disent les jobboards</span><h1>Le marché paie 45 à 50 k€</h1>
+    <div class="vz-jb">
+      <figure><figcaption><b>Hellowork</b><span>médian 50 000 €, mon salaire à 37 000 €</span></figcaption><img src="${SHOT_HW1}" alt="Hellowork, salaire Ingénieur d'affaires en informatique : bas 41 200 €, médian 50 000 €, haut 70 000 €, mon salaire 37 000 €"></figure>
+      <figure><figcaption><b>Hellowork</b><span>selon l'expérience</span></figcaption><img src="${SHOT_HW2}" alt="Hellowork, évolution selon l'expérience : junior 45 000 €, confirmé 57 499 €, senior 66 500 €"></figure>
+      <figure><figcaption><b>Apec Datacadres</b><span>PACA, moyenne 49,6 k€</span></figcaption><img src="${SHOT_APEC}" alt="Apec Datacadres, Ingénieur d'affaires en informatique en PACA : moyenne des salaires publiés 49,6 k€"></figure>
+      <figure><figcaption><b>Glassdoor</b><span>Nice, 1 à 3 ans, 35 à 40 k€ + 10 k€</span></figcaption><img src="${SHOT_GD}" alt="Glassdoor, Ingénieur d'affaires IT à Nice, 1 à 3 ans : 35 à 40 k€ de base, 10 k€ de rémunération supplémentaire"></figure>
+    </div>
+    ${src("Captures consultées en décembre 2026. Cliquez sur une capture pour l'agrandir.")}</div></div>`);
+  // 4 Attentes
   const SM=90000,XP=v=>(Math.min(v,SM)/SM*100).toFixed(2)+"%";
   const steps=PALIERS.map(([a,r],i)=>{const b=i<PALIERS.length-1?PALIERS[i+1][0]:SM;return `<div class="vz-st s${i}" style="left:${XP(a)};width:calc(${XP(b)} - ${XP(a)});--h:${30+i*22}%"><b>${(r*100).toLocaleString("fr-FR")} %</b><span>${i===0?"jusqu'à 40 k€":i===PALIERS.length-1?"dès 70 k€":`${Math.round(a/1000)} à ${Math.round(b/1000)} k€`}</span></div>`;}).join("");
   const duo=(l,a,b,fa,fb)=>`<div class="vz-du"><span>${l}</span><div class="vz-dub"><i style="--w:${(fa/fb*100).toFixed(1)}%"><em>${a}</em></i></div><div class="vz-dub n"><i style="--w:100%"><em>${b}</em></i></div></div>`;
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">03 · Mes attentes pour 2027</span><h1>Fixe 30 k€ + variable<br>qui monte avec la marge</h1>
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">04 · Mes attentes pour 2027</span><h1>Fixe 30 k€ + variable<br>qui monte avec la marge</h1>
     <div class="vz-att">
       <div class="vz-stairs"><div class="vz-sw">${steps}
         <div class="vz-pin" style="left:${XP(d.mb0)}"><span>Janvier<b>${eurK(d.mb0)}</b></span></div>
         <div class="vz-pin e" style="left:${XP(d.proj[11])}"><span>Décembre<b>${eurK(d.proj[11])}</b></span></div></div>
-        <div class="vz-sax"><span>0</span><span style="left:44.44%">40 k€</span><span style="left:61.11%">55 k€</span><span style="left:77.78%">70 k€</span></div><div class="vz-sax2">Marge brute du mois</div><div></div></div>
+        <div class="vz-sax"><span>0</span><span style="left:44.44%">40 k€</span><span style="left:61.11%">55 k€</span><span style="left:77.78%">70 k€</span></div><div class="vz-sax2">Marge brute du mois</div></div>
       <div class="vz-duos"><div class="vz-dul"><span><i class="o"></i>2026</span><span><i class="n"></i>2027 si le plan est atteint</span></div>
-        ${duo("Package",eurK(d.PKG),eurK(d.pkPal),d.PKG,d.pkPal)}
-        ${duo("Net par mois",eur(Math.round(d.net26)),eur(Math.round(d.net27)),d.net26,d.net27)}
+        ${duo("Marge générée",eurK(CUM26.mb),eurK(d.mbP),CUM26.mb,d.mbP)}
+        ${duo("Ma rémunération brute annuelle",eurK(d.PKG),eurK(d.pkPal),d.PKG,d.pkPal)}
         <p class="vz-note">Ma rémunération passe de ${pct0(d.ratio26)} à ${pct0(d.ratio27)} de la marge générée.</p></div>
     </div>
     <div class="vz-plus">${[[IC2.hand,"Négociation et closing"],[IC.users,"Équipe recrutement mobilisée"],[IC2.euro,"Budget relation client"],[IC2.star,"Revue salariale si l'objectif est atteint tôt"]].map(([ic,t])=>`<span>${ic}${t}</span>`).join("")}</div></div></div>`);
-  // 4 Simulateur
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">04 · Simulateur · À vous de jouer</span><h1>Et si j'avais <span id="dsimH">13</span> consultants ?</h1>
+  // 5 Simulateur
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">05 · Simulateur · À vous de jouer</span><h1>Et si j'avais <span id="dsimH">13</span> consultants ?</h1>
     <div class="dsim">
       <div class="vz-dots" id="dsimDots">${Array.from({length:30},(_,i)=>`<i class="${i<13?"on":""}${i===27?" goal":""}"></i>`).join("")}</div>
       <input type="range" id="dsimN" min="13" max="30" step="1" value="13" aria-label="Nombre de consultants en mission">
       <div class="dsim-ax"><span>13 aujourd'hui</span><span>28, objectif fin 2027</span><span>30</span></div>
       <div class="vz-simbar"><div class="vz-sb">${PALIERS.map(([a,r],i)=>{const b=i<PALIERS.length-1?PALIERS[i+1][0]:SM;return `<i class="s${i}" style="left:${XP(a)};width:calc(${XP(b)} - ${XP(a)})"><b>${(r*100).toLocaleString("fr-FR")} %</b></i>`;}).join("")}<u id="dsimPin"><span id="dsimM">–</span></u></div></div>
-      <div class="pjk"><div><b id="dsimV">–</b><span id="dsimT">variable du mois</span></div><div class="hl"><b id="dsimNet">–</b><span id="dsimBr">net mensuel</span></div><div><b id="dsimP">–</b><span id="dsimR">package annuel</span></div></div></div>
-    ${src("Hypothèse : 2 500 € de marge par consultant ajouté, à partir de 13 consultants et 32,5 k€ de marge. Net estimé à environ 78 % du brut.")}</div></div>`);
+      <div class="pjk"><div><b id="dsimV">–</b><span id="dsimT">variable du mois</span></div><div class="hl"><b id="dsimP">–</b><span id="dsimR">package annuel</span></div><div><b id="dsimS">–</b><span>de la marge reversée en rémunération</span></div></div></div>
+    ${src("Hypothèse : 2 500 € de marge par consultant ajouté, à partir de 13 consultants et 32,5 k€ de marge. Fixe de 30 000 € brut par an.")}</div></div>`);
   return out;
 }
+document.addEventListener("click",e=>{const z=e.target.closest(".vz-zoom");if(z){z.remove();return;}const f=e.target.closest(".vz-jb figure");if(!f)return;const im=f.querySelector("img");const o=document.createElement("div");o.className="vz-zoom";o.innerHTML=`<img src="${im.src}" alt="${im.alt}">`;document.body.appendChild(o);});
 function dsimUpdate(){
   const el=document.getElementById("dsimN"); if(!el) return;
-  const n=+el.value, m=32500+(n-13)*2500, r=tauxPalier(m), v=m*r, br=2500+v, net=br*.78, pk=30000+v*12;
+  const n=+el.value, m=32500+(n-13)*2500, r=tauxPalier(m), v=m*r, pk=30000+v*12;
   const set=(id,t)=>{const x=document.getElementById(id); if(x) x.textContent=t;};
-  set("dsimH",n); set("dsimM",`${eurK(m)} de marge`); set("dsimT",`de variable ce mois, palier ${(r*100).toLocaleString("fr-FR")} %`);
-  set("dsimV",eur(Math.round(v))); set("dsimNet",eur(Math.round(net))); set("dsimBr",`net par mois, ${eur(Math.round(br))} brut`);
-  set("dsimP",eurK(pk)); set("dsimR","de package si tenu 12 mois");
+  set("dsimH",n); set("dsimM",`${eurK(m)} de marge`); set("dsimT",`de variable par mois, palier ${(r*100).toLocaleString("fr-FR")} %`);
+  set("dsimV",eur(Math.round(v))); set("dsimP",eurK(pk)); set("dsimR","de package brut si tenu 12 mois");
+  set("dsimS",(pk/(m*12)*100).toLocaleString("fr-FR",{maximumFractionDigits:1})+" %");
   const pin=document.getElementById("dsimPin"); if(pin) pin.style.left=(Math.min(m,90000)/90000*100)+"%";
   document.querySelectorAll("#dsimDots i").forEach((x,i)=>x.classList.toggle("on",i<n));
   el.style.setProperty("--p",((n-13)/(30-13)*100)+"%");
@@ -3012,13 +3057,13 @@ function dsimUpdate(){
 document.addEventListener("input",e=>{if(e.target&&e.target.id==="dsimN") dsimUpdate();});
 function projRapide(){
   const d=remuData();
-  const items=[["01","Bilan 2026 : ce que j'ai rapporté",`${eurK(CUM26.mb)} de marge brute, × ${(CUM26.mb/CUM26.charge).toLocaleString("fr-FR",{maximumFractionDigits:1})} pour 1 € de coût`,0],["02","Benchmark : ce qui est proposé","Mon package à 37 k€, le marché entre 45 et 65 k€",1],["03","Mes attentes pour 2027",`Fixe 30 k€ + paliers de 2 à 4 %, ${eurK(d.pkPal)} si le plan est atteint`,2],["04","Simulateur","Nombre de consultants et rémunération",3]];
-  return `<section class="stage"><div class="stage-bg"></div><div class="stage-txt"><span class="eyebrow">Projection · Lecture rapide</span><h1>Ma rémunération<br>en 4 slides</h1><p>Ce que j'ai rapporté, ce que propose le marché, ce que j'attends, et le simulateur. Flèches du clavier pour avancer, Échap pour quitter.</p>
+  const items=[["01","Bilan 2026 et démarrage 2027",`${eurK(CUM26.mb)} de marge en 2026, ${eurK(J27T.mb*12)} embarqués pour 2027`,0],["02","Benchmark : les offres des ESN","15 offres nommées, de 35 à 100 k€",1],["03","Benchmark : les jobboards","Hellowork, Apec, Glassdoor",2],["04","Mes attentes pour 2027",`Fixe 30 k€ + paliers de 2 à 4 %, ${eurK(d.pkPal)} si le plan est atteint`,3],["05","Simulateur","Nombre de consultants et rémunération",4]];
+  return `<section class="stage"><div class="stage-bg"></div><div class="stage-txt"><span class="eyebrow">Projection · Lecture rapide</span><h1>Ma rémunération<br>en 5 slides</h1><p>Ce que j'ai rapporté, ce que propose le marché, ce que j'attends, et le simulateur. Flèches du clavier pour avancer, Échap pour quitter.</p>
     <div class="stage-kpis"><div><b data-count="${Math.round(CUM26.mb)}" data-fmt="eur">0</b><span>de marge brute en 2026</span></div><div><b data-count="50000" data-fmt="eur">0</b><span>médian du marché, Hellowork</span></div><div><b data-count="${Math.round(d.pkPal)}" data-fmt="eur">0</b><span>de package proposé</span></div></div>
     <button class="playbtn" data-deck="0" data-kind="proj"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Lancer la présentation</button></div>
     <div class="stage-orbit">${orbit(420)}</div></section>
   <!--PJTABS-->
-  <div class="grid g2">${items.map(([n,t,s2,i])=>`<section class="card"><div class="ch"><div class="tt"><span class="num">${n}</span><h2>${t}</h2></div><button class="lnk" data-deck="${i}" data-kind="proj">Présenter</button></div><div class="cb"><p class="pjc">${s2}</p></div></section>`).join("")}</div>`;
+  <div class="grid g3">${items.map(([n,t,s2,i])=>`<section class="card"><div class="ch"><div class="tt"><span class="num">${n}</span><h2>${t}</h2></div><button class="lnk" data-deck="${i}" data-kind="proj">Présenter</button></div><div class="cb"><p class="pjc">${s2}</p></div></section>`).join("")}</div>`;
 }
 
 function simUpdate(){
@@ -3026,7 +3071,7 @@ function simUpdate(){
   const n=+el.value, m=32500+(n-13)*2500, r=tauxPalier(m), v=m*r, br=2500+v, net=br*.78, pk=30000+v*12;
   const set=(id,t)=>{const x=document.getElementById(id); if(x) x.textContent=t;};
   set("simNv",n); set("simM",eur(m)); set("simT",`palier à ${(r*100).toLocaleString("fr-FR")} %`);
-  set("simV",eur(Math.round(v))); set("simNet",eur(Math.round(net))); set("simBr",`${eur(Math.round(br))} brut par mois`);
+  set("simV",eur(Math.round(v))); set("simNet",eur(Math.round(br))); set("simBr","fixe + variable du mois");
   set("simP",eurK(pk)); set("simR",`si ce niveau est tenu 12 mois · ${(pk/(m*12)*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} % de la marge`);
   el.style.setProperty("--p",((n-13)/(30-13)*100)+"%");
 }
