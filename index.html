@@ -1351,6 +1351,7 @@ button.gr:hover{background:var(--sunk)}
 .lv-i.now{border-color:var(--brand-1);box-shadow:0 0 0 1px var(--brand-1) inset}.lv-i.goal{background:var(--accent-soft);border-color:transparent}
 @media (max-width:1000px){.bagrid{grid-template-columns:1fr 1fr}.lv{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.bagrid,.lv{grid-template-columns:1fr}.pz-seg span{display:none}}
+.dslide .pjk+p{margin-top:18px}
 </style></head>
 <body>
 <div class="app">
@@ -2847,7 +2848,7 @@ function remuView(){
     <div class="sim">
       <div class="sim-top"><label for="simN">Consultants en mission</label><b id="simNv">13</b></div>
       <input type="range" id="simN" min="13" max="30" step="1" value="13" aria-label="Nombre de consultants en mission">
-      <div class="sim-ax"><span>13</span><span>20</span><span>28 (objectif)</span><span>35</span></div>
+      <div class="sim-ax"><span>13</span><span>20</span><span>28 (objectif)</span><span>30</span></div>
       <div class="sim-grid">
         <div><span>Marge mensuelle</span><b id="simM"></b><em id="simT"></em></div>
         <div><span>Variable du mois</span><b id="simV"></b><em>fixe : 2 500 € brut par mois</em></div>
@@ -2880,54 +2881,22 @@ function remuView(){
 }
 /* Lecture rapide de la projection */
 function projSlides(){
-  const d=remuData(), out=[], mbEnd=d.proj[11], caP=d.N27.reduce((a,n)=>a+J27T.ca+(n-d.N0)*(d.mbU/(J27T.mb/J27T.ca)),0);
-  const k=(v,l,f)=>`<div><b data-count="${v}"${f?` data-fmt="${f}"`:""}>0</b><span>${l}</span></div>`;
-  const tiles=a=>`<div class="pjk">${a.map(([b,t])=>`<div><b>${b}</b><span>${t}</span></div>`).join("")}</div>`;
+  const d=remuData(), out=[], roi=(CUM26.mb/CUM26.charge).toLocaleString("fr-FR",{maximumFractionDigits:1});
+  const tiles=(a,c)=>`<div class="pjk${c?" "+c:""}">${a.map(([b,t,g])=>`<div>${g?`<em class="pj-tag">${g}</em>`:""}<b>${b}</b><span>${t}</span></div>`).join("")}</div>`;
   const src=t=>`<p class="pj-src">${t}</p>`;
-  // 0 intro
-  out.push(`<div class="sl sl-intro"><div class="st"><span class="eyebrow">Alexandre TORRE · Business Manager · Inov Team</span><h1>Projection 2027<br>et rémunération</h1><p>Le réel 2026, le plan 2027, le marché et ma proposition.</p>
-    <div class="stage-kpis">${k(Math.round(CUM26.mb),"de marge brute en 2026","eur")}${k(d.N0,"consultants en janvier 2027")}${k(28,"consultants visés fin 2027")}</div></div><div class="sl-orbit">${orbit(440)}</div></div>`);
-  // 1 2026
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">01 · 2026 · Le réel cumulé</span><h1>× ${(CUM26.mb/CUM26.charge).toLocaleString("fr-FR",{maximumFractionDigits:1})} de marge<br>pour 1 € de coût</h1>
-    ${tiles([[eurK(CUM26.ca),"de CA"],[eurK(CUM26.mb),`de marge brute, ${(CUM26.mb/CUM26.ca*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} % du CA`],[eurK(CUM26.charge),"de coût chargé"],["1 → 13","consultants facturés"]])}${src("Source : fichier périmètre Alexandre, janvier à décembre 2026.")}</div></div>`);
-  // 2 2027 avec courbe
-  const W=900,H=220,pl=10,pr=10,mx=Math.max(...d.proj)*1.1, X=i=>pl+i*(W-pl-pr)/11, Y=v=>H-24-(v/mx)*(H-50);
-  const M=["J","F","M","A","M","J","J","A","S","O","N","D"];
-  const curve=`<svg viewBox="0 0 ${W} ${H}" class="pj-curve" role="img" aria-label="Marge mensuelle 2027 si le plan est atteint"><polyline points="${d.proj.map((v,i)=>`${X(i)},${Y(v)}`).join(" ")}" /><line x1="${X(0)}" x2="${X(11)}" y1="${Y(d.mb0)}" y2="${Y(d.mb0)}" class="flat"/>${d.proj.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="4"/><text x="${X(i)}" y="${H-6}" text-anchor="middle">${M[i]}</text><text x="${X(i)}" y="${Y(v)-10}" text-anchor="middle" class="n">${d.N27[i]}</text>`).join("")}</svg>`;
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">02 · 2027 · Si le plan d'action est atteint</span><h1>${d.N0} → 28 consultants</h1>${curve}
-    ${tiles([[eurK(d.mb0)+" → "+eurK(mbEnd),"de marge mensuelle, janvier à décembre"],[eurK(d.mbP),"de marge brute en 2027"],[eurK(caP),"de CA en 2027"]])}${src("Nombre de consultants au-dessus de chaque mois · ligne pointillée : maintien du portefeuille de janvier.")}</div></div>`);
-  // 3 niveaux sourcés
-  const LV=[["Démarrage","6 à 12"],["Établi","8 à 20"],["Confirmé","≈ 20"],["Senior","jusqu'à 30"],["Direction de BU","80 et +"]];
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">03 · Les niveaux d'un Business Manager en ESN</span><h1>De 13 à 28 consultants</h1>
-    <div class="pj-lv">${LV.map(([n,c],i)=>`<div class="${i===1?"me1":""}${i===2||i===3?" me2":""}"><b>${n}</b><span>${c} consultants</span></div>`).join("")}</div>
-    <div class="pj-lvk"><span class="a">Janvier 2027 : 13 consultants</span><span class="b">Fin 2027 : 28 consultants si le plan est atteint</span></div>${src("Sources : Skaelia, Cobalt, Clustor, Scalers, Uptoo, digiRocks (2025 et 2026), détail dans le sous-onglet Projection.")}</div></div>`);
-  // 4 offres locales
-  const Xo=v=>(v/100000*100).toFixed(2)+"%";
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">04 · Le marché sur la Côte d'Azur</span><h1>15 offres, de 35 à 100 k€</h1>
-    <div class="pjr">${MKT_OFFERS.map(o=>`<div class="pjr-row"><span>${esc(o[0])}</span><div class="pjr-t"><i style="left:${Xo(o[2])};width:${Xo(o[3]-o[2])}"></i><em style="left:${Xo(30000)}"></em></div><b>${Math.round(o[2]/1000)} à ${Math.round(o[3]/1000)} k€</b></div>`).join("")}</div>${src("Offres publiées en 2025 et 2026 à Sophia, Valbonne, Biot, Antibes, Nice et Monaco · repère vertical : mon fixe actuel de 30 k€.")}</div></div>`);
-  // 5 repères publics
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">05 · Les repères publics</span><h1>Ingénieur d'affaires en informatique</h1>
-    <div class="pjk pj3">
-      <div><em class="pj-tag">Hellowork</em><b>50 000 €</b><span>salaire médian brut · bas 41 200 €, haut 70 000 €</span></div>
-      <div><em class="pj-tag">Apec Datacadres · PACA</em><b>49,6 k€</b><span>moyenne des salaires publiés dans les offres, brut annuel</span></div>
-      <div><em class="pj-tag">Glassdoor · Nice, 1 à 3 ans</em><b>35 à 40 k€</b><span>salaire de base, moyenne 36 k€ · + 10 k€ de rémunération supplémentaire</span></div>
-    </div>${src("Captures et liens dans le sous-onglet Rémunération, consultés en décembre 2026.")}</div></div>`);
-  // 7 paliers
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">06 · Ma proposition · Variable par paliers</span><h1>De 2 % à 4 %<br>de la marge du mois</h1>
-    <div class="pjs">${PALIERS.map(([sl,t],i)=>`<div style="--h:${36+i*16}%"><b>${(t*100).toLocaleString("fr-FR")} %</b><span>${sl?"dès "+Math.round(sl/1000)+" k€":"aujourd'hui"}</span></div>`).join("")}</div>
-    <p>Fixe maintenu à 30 k€. Si le plan est atteint : ${eurK(d.vPal)} de variable en 2027, contre ${eurK(d.v2)} au taux actuel.</p></div></div>`);
-  // 8 simulateur interactif
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">07 · Simulateur · À vous de jouer</span><h1>Consultants et rémunération</h1>
-    <div class="dsim"><div class="dsim-top"><label for="dsimN">Consultants en mission</label><b id="dsimNv">13</b></div>
-      <input type="range" id="dsimN" min="13" max="30" step="1" value="13" aria-label="Nombre de consultants en mission">
-      <div class="dsim-ax"><span>13</span><span>20</span><span>28, objectif</span><span>35</span></div>
-      <div class="pjk"><div><b id="dsimM">–</b><span id="dsimT">marge mensuelle</span></div><div><b id="dsimV">–</b><span>variable du mois</span></div><div class="hl"><b id="dsimNet">–</b><span id="dsimBr">net mensuel</span></div><div><b id="dsimP">–</b><span id="dsimR">package annuel</span></div></div></div>
-    ${src("Hypothèse : 2 500 € de marge par consultant ajouté, à partir de 13 consultants et 32,5 k€ de marge. Net estimé à environ 78 % du brut.")}</div></div>`);
-  // 9 globale
-  out.push(`<div class="sl"><div class="st"><span class="eyebrow">08 · Ma proposition · Rémunération globale</span><h1>37 k€ → ${eurK(d.pkPal)}</h1>
-    ${tiles([[eur(Math.round(d.net26))+" → "+eur(Math.round(d.net27)),"net mensuel moyen"],[pct0(d.ratio26)+" → "+pct0(d.ratio27),"de la marge générée versée en package"],["30 k€","de fixe, maintenu"]])}${src("Package 2027 calculé sur "+eurK(d.mbP)+" de marge si le plan d'action est atteint.")}</div></div>`);
-  // 10 fin
-  out.push(`<div class="sl sl-end"><div class="st"><span class="eyebrow">09 · Pour accompagner le plan</span><h1>Ce que je propose</h1><div class="endgrid">${[[IC2.euro,"Rémunération",`Fixe 30 k€ + variable par paliers, ${eurK(d.pkPal)} si le plan est atteint`],[IC2.trend,"Évolution","Négociation, closing, autonomie, adressage de compte, suivis à chaque point trimestriel"],[IC.users,"Moyens","Équipe recrutement mobilisée, budget relation client, véhicule, télétravail, frais"],[IC2.star,"Reconnaissance","Revue salariale si le résultat est exceptionnel ou l'objectif atteint avant la fin d'année"]].map(([ic,b,t])=>`<div><span class="axi">${ic}</span><b>${b}</b><span>${t}</span></div>`).join("")}</div></div></div>`);
+  // 1 Bilan
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">01 · Bilan 2026 · Ce que j'ai rapporté</span><h1>${eurK(CUM26.mb)} de marge brute<br>pour ${eurK(CUM26.charge)} de coût</h1>
+    ${tiles([[eurK(CUM26.ca),"de chiffre d'affaires"],[eurK(CUM26.mb),`de marge brute, ${(CUM26.mb/CUM26.ca*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} % du CA`],["× "+roi,"de marge pour 1 € de coût chargé"],["1 → 13","consultants facturés"]])}
+    <p>Ma rémunération représente ${pct0(d.ratio26)} de la marge que j'ai générée en 2026.</p>${src("Source : fichier périmètre Alexandre, janvier à décembre 2026.")}</div></div>`);
+  // 2 Benchmark
+  out.push(`<div class="sl"><div class="st"><span class="eyebrow">02 · Benchmark · Ce qui est proposé sur le marché</span><h1>Mon package : 37 k€<br>Le marché : 45 à 65 k€</h1>
+    ${tiles([["35 à 100 k€","15 offres Business Manager sur la Côte d'Azur","Offres locales"],["50 000 €","salaire médian brut, haut à 70 000 €","Hellowork"],["49,6 k€","moyenne des salaires publiés en PACA","Apec"],["35 à 40 k€","de base à Nice, 1 à 3 ans, + 10 k€ de variable","Glassdoor"]])}
+    <p>Les ESN publient 6 % de la marge sur l'existant et 10 % sur l'acquisition. Un confirmé de 2 à 5 ans en province se situe entre 45 et 65 k€.</p>${src("Offres et repères consultés en décembre 2026, détail dans le sous-onglet Rémunération.")}</div></div>`);
+  // 3 Attentes
+  out.push(`<div class="sl sl-end"><div class="st"><span class="eyebrow">03 · Mes attentes pour 2027</span><h1>Fixe 30 k€ + variable<br>par paliers de marge</h1>
+    <div class="pjs">${PALIERS.map(([sl,t],i)=>`<div style="--h:${36+i*16}%"><b>${(t*100).toLocaleString("fr-FR")} %</b><span>${i===0?"jusqu'à 40 k€":i===PALIERS.length-1?"dès 70 k€":`${Math.round(sl/1000)} à ${Math.round(PALIERS[i+1][0]/1000)} k€`}</span></div>`).join("")}</div>
+    ${tiles([["37 k€ → "+eurK(d.pkPal),"de package si le plan est atteint"],[eur(Math.round(d.net26))+" → "+eur(Math.round(d.net27)),"de net mensuel moyen"],[pct0(d.ratio26)+" → "+pct0(d.ratio27),"de la marge générée"]])}
+    <p>En plus : formation en négociation et closing, équipe recrutement mobilisée, budget relation client, point trimestriel et revue salariale si l'objectif est atteint avant la fin de l'année.</p></div></div>`);
   return out;
 }
 function dsimUpdate(){
@@ -2937,14 +2906,14 @@ function dsimUpdate(){
   set("dsimNv",n); set("dsimM",eur(m)); set("dsimT",`de marge mensuelle · palier ${(r*100).toLocaleString("fr-FR")} %`);
   set("dsimV",eur(Math.round(v))); set("dsimNet",eur(Math.round(net))); set("dsimBr",`net par mois · ${eur(Math.round(br))} brut`);
   set("dsimP",eurK(pk)); set("dsimR","package annuel si tenu 12 mois");
-  el.style.setProperty("--p",((n-13)/(35-13)*100)+"%");
+  el.style.setProperty("--p",((n-13)/(30-13)*100)+"%");
 }
 document.addEventListener("input",e=>{if(e.target&&e.target.id==="dsimN") dsimUpdate();});
 function projRapide(){
   const d=remuData();
-  const items=[["01","2026 : le réel cumulé",`× ${(CUM26.mb/CUM26.charge).toLocaleString("fr-FR",{maximumFractionDigits:1})} de marge pour 1 € de coût`,1],["02","2027 : le plan d'action",`${d.N0} → 28 consultants`,2],["03","Niveaux d'un Business Manager","De 13 à 28 consultants",3],["04","Le marché sur la Côte d'Azur","15 offres, de 35 à 100 k€",4],["05","Les repères publics","Hellowork, Apec, Glassdoor",5],["06","Variable par paliers","De 2 % à 4 % de la marge",6],["07","Simulateur interactif","Consultants et rémunération",7],["08","Rémunération globale",`37 k€ → ${eurK(d.pkPal)}`,8],["09","Ce que je propose","Rémunération, évolution, moyens, reconnaissance",9]];
-  return `<section class="stage"><div class="stage-bg"></div><div class="stage-txt"><span class="eyebrow">Projection · Lecture rapide</span><h1>Projection 2027<br>et rémunération</h1><p>10 slides pour présenter le réel 2026, le plan 2027, le marché et ma proposition. Flèches du clavier pour avancer, Échap pour quitter.</p>
-    <div class="stage-kpis"><div><b data-count="${Math.round(CUM26.mb)}" data-fmt="eur">0</b><span>de marge brute en 2026</span></div><div><b data-count="28">0</b><span>consultants visés fin 2027</span></div><div><b data-count="${Math.round(d.pkPal)}" data-fmt="eur">0</b><span>de package proposé</span></div></div>
+  const items=[["01","Bilan 2026 : ce que j'ai rapporté",`${eurK(CUM26.mb)} de marge brute, × ${(CUM26.mb/CUM26.charge).toLocaleString("fr-FR",{maximumFractionDigits:1})} pour 1 € de coût`,0],["02","Benchmark : ce qui est proposé","Mon package à 37 k€, le marché entre 45 et 65 k€",1],["03","Mes attentes pour 2027",`Fixe 30 k€ + paliers de 2 à 4 %, ${eurK(d.pkPal)} si le plan est atteint`,2]];
+  return `<section class="stage"><div class="stage-bg"></div><div class="stage-txt"><span class="eyebrow">Projection · Lecture rapide</span><h1>Ma rémunération<br>en 3 slides</h1><p>Ce que j'ai rapporté, ce que propose le marché, ce que j'attends. Flèches du clavier pour avancer, Échap pour quitter.</p>
+    <div class="stage-kpis"><div><b data-count="${Math.round(CUM26.mb)}" data-fmt="eur">0</b><span>de marge brute en 2026</span></div><div><b data-count="50000" data-fmt="eur">0</b><span>médian du marché, Hellowork</span></div><div><b data-count="${Math.round(d.pkPal)}" data-fmt="eur">0</b><span>de package proposé</span></div></div>
     <button class="playbtn" data-deck="0" data-kind="proj"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Lancer la présentation</button></div>
     <div class="stage-orbit">${orbit(420)}</div></section>
   <!--PJTABS-->
@@ -2958,7 +2927,7 @@ function simUpdate(){
   set("simNv",n); set("simM",eur(m)); set("simT",`palier à ${(r*100).toLocaleString("fr-FR")} %`);
   set("simV",eur(Math.round(v))); set("simNet",eur(Math.round(net))); set("simBr",`${eur(Math.round(br))} brut par mois`);
   set("simP",eurK(pk)); set("simR",`si ce niveau est tenu 12 mois · ${(pk/(m*12)*100).toLocaleString("fr-FR",{maximumFractionDigits:1})} % de la marge`);
-  el.style.setProperty("--p",((n-13)/(35-13)*100)+"%");
+  el.style.setProperty("--p",((n-13)/(30-13)*100)+"%");
 }
 document.addEventListener("input",e=>{if(e.target&&e.target.id==="simN") simUpdate();});
 function attentes(){
