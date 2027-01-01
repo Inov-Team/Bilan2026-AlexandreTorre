@@ -2762,7 +2762,7 @@ const J27T={ca:108215.44,mb:32646.24,prv:652.92};
 // À compléter ensemble : attentes salariales (brut annuel)
 const ATT={fixe:null,variable:null,note:""};
 // Paliers de variable proposés : taux appliqué à toute la marge brute du mois
-const PALIERS=[[0,.02],[40000,.025],[55000,.03],[70000,.04]];
+const PALIERS=[[0,.02],[40000,.033],[55000,.038],[70000,.045]];
 function tauxPalier(m){let r=.02;for(const [seuil,t] of PALIERS){if(m>=seuil)r=t;}return r;}
 function projView(){
   const d=remuData(), mb0=d.mb0, proj=d.proj, N27=d.N27, mbEnd=proj[11], N0=d.N0;
@@ -3057,7 +3057,7 @@ function dsimUpdate(){
 document.addEventListener("input",e=>{if(e.target&&e.target.id==="dsimN") dsimUpdate();});
 function projRapide(){
   const d=remuData();
-  const items=[["01","Bilan 2026 et démarrage 2027",`${eurK(CUM26.mb)} de marge en 2026, ${eurK(J27T.mb*12)} embarqués pour 2027`,0],["02","Benchmark : les offres des ESN","15 offres nommées, de 35 à 100 k€",1],["03","Benchmark : les jobboards","Hellowork, Apec, Glassdoor",2],["04","Mes attentes pour 2027",`Fixe 30 k€ + paliers de 2 à 4 %, ${eurK(d.pkPal)} si le plan est atteint`,3],["05","Simulateur","Nombre de consultants et rémunération",4]];
+  const items=[["01","Bilan 2026 et démarrage 2027",`${eurK(CUM26.mb)} de marge en 2026, ${eurK(J27T.mb*12)} embarqués pour 2027`,0],["02","Benchmark : les offres des ESN","15 offres nommées, de 35 à 100 k€",1],["03","Benchmark : les jobboards","Hellowork, Apec, Glassdoor",2],["04","Mes attentes pour 2027",`Fixe 30 k€ + paliers de 2 à 4,5 %, ${eurK(d.pkPal)} si le plan est atteint`,3],["05","Simulateur","Nombre de consultants et rémunération",4]];
   return `<section class="stage"><div class="stage-bg"></div><div class="stage-txt"><span class="eyebrow">Projection · Lecture rapide</span><h1>Ma rémunération<br>en 5 slides</h1><p>Ce que j'ai rapporté, ce que propose le marché, ce que j'attends, et le simulateur. Flèches du clavier pour avancer, Échap pour quitter.</p>
     <div class="stage-kpis"><div><b data-count="${Math.round(CUM26.mb)}" data-fmt="eur">0</b><span>de marge brute en 2026</span></div><div><b data-count="50000" data-fmt="eur">0</b><span>médian du marché, Hellowork</span></div><div><b data-count="${Math.round(d.pkPal)}" data-fmt="eur">0</b><span>de package proposé</span></div></div>
     <button class="playbtn" data-deck="0" data-kind="proj"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>Lancer la présentation</button></div>
