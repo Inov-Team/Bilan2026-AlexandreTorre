@@ -1646,12 +1646,7 @@ const IC2 = {
 /* ---------- Navigation ---------- */
 const VIEWS = [
  ["rapide","Lecture rapide",IC2.star],
- ["synthese","Synthèse",IC.dash],
- ["business","Objectifs business",IC2.euro],
- ["recrutement","Recrutement et staffing",IC.users],
- ["qualitatif","Objectifs qualitatifs",IC2.check],
- ["transverse","Sujets transverses",IC.spark],
- ["faits","Faits marquants",IC2.star],
+ ["bilan","Bilan 2026",IC.dash],
  ["strategie","Stratégie 2027",IC2.target],
  ["plan","Plan d'action 2027",IC.case],
  ["attentes","Projection",IC2.trend]
@@ -2958,22 +2953,37 @@ function attentes(){
 }
 document.addEventListener("click",e=>{const t=e.target.closest("[data-pj]");if(!t)return;PJ_CUR=t.dataset.pj;document.getElementById("main").innerHTML=attentes();initFx();});
 
+/* ---------- Bilan 2026 : sous-onglets ---------- */
+const BI_SUB=[["synthese","Synthèse",IC.dash,synthese],["business","Objectifs business",IC2.euro,business],["recrutement","Recrutement et staffing",IC.users,recrutement],["qualitatif","Objectifs qualitatifs",IC2.check,qualitatif],["transverse","Sujets transverses",IC.spark,transverse],["faits","Faits marquants",IC2.star,faits]];
+let BI_CUR="synthese";
+function bilan(){
+  const tabs=`<div class="patabs bitabs" role="tablist">${BI_SUB.map(([id,l,ic])=>`<button role="tab" class="patab" data-bi="${id}" aria-selected="${BI_CUR===id}"><span class="gi">${ic}</span><span>${esc(l)}</span></button>`).join("")}</div>`;
+  return tabs+BI_SUB.find(x=>x[0]===BI_CUR)[3]();
+}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-bi]");if(!t)return;BI_CUR=t.dataset.bi;try{history.replaceState(null,"","#bilan-"+BI_CUR);}catch(_){}render();window.scrollTo({top:0});});
+
 /* ---------- Routeur ---------- */
-let cur="synthese";
-const RENDER={rapide,synthese,business,recrutement,qualitatif,transverse,faits,strategie,plan,attentes};
+let cur="rapide";
+const RENDER={rapide,bilan,strategie,plan,attentes};
+function routeHash(h){
+  if(RENDER[h]) return h;
+  const sub=h.startsWith("bilan-")?h.slice(6):h;
+  if(BI_SUB.some(x=>x[0]===sub)){BI_CUR=sub;return "bilan";}
+  return null;
+}
 function render(){
   nav(cur);
-  document.getElementById("crumb").innerHTML=`Bilan 2026 <span>/</span> <b>${esc(VIEWS.find(v=>v[0]===cur)[1])}</b>`;
+  document.getElementById("crumb").innerHTML=`Alexandre TORRE <span>/</span> <b>${esc(VIEWS.find(v=>v[0]===cur)[1])}</b>${cur==="bilan"?` <span>/</span> ${esc(BI_SUB.find(x=>x[0]===BI_CUR)[1])}`:""}`;
   document.getElementById("main").innerHTML=RENDER[cur](); initFx();
 }
 document.addEventListener("click",e=>{
   const g=e.target.closest("[data-go]"); if(!g) return;
-  cur=g.dataset.go;
-  try{history.replaceState(null,"","#"+cur);}catch(_){}
+  const r=routeHash(g.dataset.go); if(!r) return; cur=r;
+  try{history.replaceState(null,"","#"+(cur==="bilan"?"bilan-"+BI_CUR:cur));}catch(_){}
   render(); window.scrollTo({top:0});
 });
-window.addEventListener("hashchange",()=>{const x=location.hash.slice(1);if(RENDER[x]&&x!==cur){cur=x;render();}});
-try{ const h=location.hash.slice(1); if(RENDER[h]) cur=h; }catch(_){}
+window.addEventListener("hashchange",()=>{const x=routeHash(location.hash.slice(1));if(x){cur=x;render();}});
+try{ const h=routeHash(location.hash.slice(1)); if(h) cur=h; }catch(_){}
 render();
 </script>
 </body></html>
